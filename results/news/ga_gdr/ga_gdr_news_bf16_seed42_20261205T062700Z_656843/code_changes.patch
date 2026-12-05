@@ -1,0 +1,42 @@
+diff --git a/baselines/baselines/iterative.py b/baselines/baselines/iterative.py
+index 30e7c3a..0d1f94b 100644
+--- a/baselines/baselines/iterative.py
++++ b/baselines/baselines/iterative.py
+@@ -55,7 +55,7 @@ def unlearn(
+         output_dir=out_dir,
+         per_device_train_batch_size=per_device_batch_size,
+         learning_rate=learning_rate,
+-        save_strategy='epoch',  # Save every epoch
++        save_strategy='no',
+         num_train_epochs=epochs,
+         optim='adamw_torch',
+         lr_scheduler_type='constant',
+diff --git a/baselines/baselines/utils.py b/baselines/baselines/utils.py
+index d6f5925..2d93851 100644
+--- a/baselines/baselines/utils.py
++++ b/baselines/baselines/utils.py
+@@ -93,7 +93,7 @@ def load_model(
+         model_dir,
+         quantization_config=quantization_config,
+         torch_dtype=torch.bfloat16,
+-        device_map='auto'
++        device_map='balanced'
+     )
+     return model
+ 
+diff --git a/eval.py b/eval.py
+index 1d53c3b..2094dfc 100644
+--- a/eval.py
++++ b/eval.py
+@@ -186,9 +186,9 @@ def load_then_eval_models(
+     out = []
+     for model_dir, name in zip(model_dirs, names):
+         model = load_model(model_dir, name, args.quantize_4bit, args.quantize_8bit, args.alpha, corpus=corpus)
+-        for name, param in model.named_parameters():
++        for param_name, param in model.named_parameters():
+     # name will include the layer's name and the parameter's type (e.g., 'encoder.layer0.weight')
+-            print(f"{name}: {param.dtype}")
++            print(f"{param_name}: {param.dtype}")
+ 
+         tokenizer = load_tokenizer(tokenizer_dir)
+         res = eval_model(

@@ -55,7 +55,7 @@ def unlearn(
         output_dir=out_dir,
         per_device_train_batch_size=per_device_batch_size,
         learning_rate=learning_rate,
-        save_strategy='epoch',  # Save every epoch
+        save_strategy='no',
         num_train_epochs=epochs,
         optim='adamw_torch',
         lr_scheduler_type='constant',
