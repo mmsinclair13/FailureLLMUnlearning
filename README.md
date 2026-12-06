@@ -1,15 +1,11 @@
 ## News experiment results
 
-The recorded News results are organized by model condition:
+All final News evaluation results are stored in [`results/news/experiment_results_final`](results/news/experiment_results_final).
 
-| Condition | Results |
-|---|---|
-| MUSE-News target model, BF16 | [Target BF16 results](results/news/experiment_results_final/target_bf16/) |
-| GA-GDR model, BF16 | [GA-GDR BF16 results](results/news/experiment_results_final/ga_gdr_bf16/) |
-| GA-GDR model, 8-bit quantization | [GA-GDR 8-bit results](results/news/experiment_results_final/ga_gdr_8bit/) |
-| GA-GDR model, 4-bit quantization | [GA-GDR 4-bit results](results/news/experiment_results_final/ga_gdr_4bit/) |
-
-Each result folder contains the evaluation scores, run settings, package information, GPU details, logs, and intermediate metric outputs. The model files are linked separately above.
+- [Target model — BF16](results/news/experiment_results_final/target_bf16/)
+- [GA-GDR — BF16](results/news/experiment_results_final/ga_gdr_bf16/)
+- [GA-GDR — 8-bit quantization](results/news/experiment_results_final/ga_gdr_8bit/)
+- [GA-GDR — 4-bit quantization](results/news/experiment_results_final/ga_gdr_4bit/)
 
 
 
