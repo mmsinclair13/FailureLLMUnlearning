@@ -1,4 +1,4 @@
-## News experiment results
+## Muse News Replication results
 
 All final News evaluation results are stored in [`results/news/experiment_results_final`](results/news/experiment_results_final).
 
