@@ -8,6 +8,13 @@ All final News evaluation results are stored in [`results/news/experiment_result
 - [GA-GDR — 4-bit quantization](results/news/experiment_results_final/ga_gdr_4bit/)
 
 
+## Prompt-phrasing extension results
+
+The extension results are stored in [`project_extension/results`](project_extension/results).
+
+- [Target BF16 extension results](project_extension/results/target_bf16/)
+- [GA-GDR BF16 extension results](project_extension/results/ga_gdr_bf16/)
+- [GA-GDR 4-bit extension results](project_extension/results/ga_gdr_4bit/)
 
 Link to HuggingFace Model: https://huggingface.co/msinclair13/nlp_ga_gdr_unlearning
 
