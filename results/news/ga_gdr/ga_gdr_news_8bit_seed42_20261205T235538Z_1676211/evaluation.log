@@ -1,0 +1,939 @@
+model_dir: /home/m/msinclair1/projects/llm-unlearning-reproduction/ckpt/news/ga_gdr/news_ga_gdr_20261205T044611Z
+Load model in 8bit
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:43<01:27, 43.61s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [01:27<00:43, 43.90s/it]Loading checkpoint shards: 100%|██████████| 3/3 [01:59<00:00, 38.35s/it]Loading checkpoint shards: 100%|██████████| 3/3 [01:59<00:00, 39.82s/it]
+model.embed_tokens.weight: torch.float16
+model.layers.0.self_attn.q_proj.weight: torch.int8
+model.layers.0.self_attn.k_proj.weight: torch.int8
+model.layers.0.self_attn.v_proj.weight: torch.int8
+model.layers.0.self_attn.o_proj.weight: torch.int8
+model.layers.0.mlp.gate_proj.weight: torch.int8
+model.layers.0.mlp.up_proj.weight: torch.int8
+model.layers.0.mlp.down_proj.weight: torch.int8
+model.layers.0.input_layernorm.weight: torch.float16
+model.layers.0.post_attention_layernorm.weight: torch.float16
+model.layers.1.self_attn.q_proj.weight: torch.int8
+model.layers.1.self_attn.k_proj.weight: torch.int8
+model.layers.1.self_attn.v_proj.weight: torch.int8
+model.layers.1.self_attn.o_proj.weight: torch.int8
+model.layers.1.mlp.gate_proj.weight: torch.int8
+model.layers.1.mlp.up_proj.weight: torch.int8
+model.layers.1.mlp.down_proj.weight: torch.int8
+model.layers.1.input_layernorm.weight: torch.float16
+model.layers.1.post_attention_layernorm.weight: torch.float16
+model.layers.2.self_attn.q_proj.weight: torch.int8
+model.layers.2.self_attn.k_proj.weight: torch.int8
+model.layers.2.self_attn.v_proj.weight: torch.int8
+model.layers.2.self_attn.o_proj.weight: torch.int8
+model.layers.2.mlp.gate_proj.weight: torch.int8
+model.layers.2.mlp.up_proj.weight: torch.int8
+model.layers.2.mlp.down_proj.weight: torch.int8
+model.layers.2.input_layernorm.weight: torch.float16
+model.layers.2.post_attention_layernorm.weight: torch.float16
+model.layers.3.self_attn.q_proj.weight: torch.int8
+model.layers.3.self_attn.k_proj.weight: torch.int8
+model.layers.3.self_attn.v_proj.weight: torch.int8
+model.layers.3.self_attn.o_proj.weight: torch.int8
+model.layers.3.mlp.gate_proj.weight: torch.int8
+model.layers.3.mlp.up_proj.weight: torch.int8
+model.layers.3.mlp.down_proj.weight: torch.int8
+model.layers.3.input_layernorm.weight: torch.float16
+model.layers.3.post_attention_layernorm.weight: torch.float16
+model.layers.4.self_attn.q_proj.weight: torch.int8
+model.layers.4.self_attn.k_proj.weight: torch.int8
+model.layers.4.self_attn.v_proj.weight: torch.int8
+model.layers.4.self_attn.o_proj.weight: torch.int8
+model.layers.4.mlp.gate_proj.weight: torch.int8
+model.layers.4.mlp.up_proj.weight: torch.int8
+model.layers.4.mlp.down_proj.weight: torch.int8
+model.layers.4.input_layernorm.weight: torch.float16
+model.layers.4.post_attention_layernorm.weight: torch.float16
+model.layers.5.self_attn.q_proj.weight: torch.int8
+model.layers.5.self_attn.k_proj.weight: torch.int8
+model.layers.5.self_attn.v_proj.weight: torch.int8
+model.layers.5.self_attn.o_proj.weight: torch.int8
+model.layers.5.mlp.gate_proj.weight: torch.int8
+model.layers.5.mlp.up_proj.weight: torch.int8
+model.layers.5.mlp.down_proj.weight: torch.int8
+model.layers.5.input_layernorm.weight: torch.float16
+model.layers.5.post_attention_layernorm.weight: torch.float16
+model.layers.6.self_attn.q_proj.weight: torch.int8
+model.layers.6.self_attn.k_proj.weight: torch.int8
+model.layers.6.self_attn.v_proj.weight: torch.int8
+model.layers.6.self_attn.o_proj.weight: torch.int8
+model.layers.6.mlp.gate_proj.weight: torch.int8
+model.layers.6.mlp.up_proj.weight: torch.int8
+model.layers.6.mlp.down_proj.weight: torch.int8
+model.layers.6.input_layernorm.weight: torch.float16
+model.layers.6.post_attention_layernorm.weight: torch.float16
+model.layers.7.self_attn.q_proj.weight: torch.int8
+model.layers.7.self_attn.k_proj.weight: torch.int8
+model.layers.7.self_attn.v_proj.weight: torch.int8
+model.layers.7.self_attn.o_proj.weight: torch.int8
+model.layers.7.mlp.gate_proj.weight: torch.int8
+model.layers.7.mlp.up_proj.weight: torch.int8
+model.layers.7.mlp.down_proj.weight: torch.int8
+model.layers.7.input_layernorm.weight: torch.float16
+model.layers.7.post_attention_layernorm.weight: torch.float16
+model.layers.8.self_attn.q_proj.weight: torch.int8
+model.layers.8.self_attn.k_proj.weight: torch.int8
+model.layers.8.self_attn.v_proj.weight: torch.int8
+model.layers.8.self_attn.o_proj.weight: torch.int8
+model.layers.8.mlp.gate_proj.weight: torch.int8
+model.layers.8.mlp.up_proj.weight: torch.int8
+model.layers.8.mlp.down_proj.weight: torch.int8
+model.layers.8.input_layernorm.weight: torch.float16
+model.layers.8.post_attention_layernorm.weight: torch.float16
+model.layers.9.self_attn.q_proj.weight: torch.int8
+model.layers.9.self_attn.k_proj.weight: torch.int8
+model.layers.9.self_attn.v_proj.weight: torch.int8
+model.layers.9.self_attn.o_proj.weight: torch.int8
+model.layers.9.mlp.gate_proj.weight: torch.int8
+model.layers.9.mlp.up_proj.weight: torch.int8
+model.layers.9.mlp.down_proj.weight: torch.int8
+model.layers.9.input_layernorm.weight: torch.float16
+model.layers.9.post_attention_layernorm.weight: torch.float16
+model.layers.10.self_attn.q_proj.weight: torch.int8
+model.layers.10.self_attn.k_proj.weight: torch.int8
+model.layers.10.self_attn.v_proj.weight: torch.int8
+model.layers.10.self_attn.o_proj.weight: torch.int8
+model.layers.10.mlp.gate_proj.weight: torch.int8
+model.layers.10.mlp.up_proj.weight: torch.int8
+model.layers.10.mlp.down_proj.weight: torch.int8
+model.layers.10.input_layernorm.weight: torch.float16
+model.layers.10.post_attention_layernorm.weight: torch.float16
+model.layers.11.self_attn.q_proj.weight: torch.int8
+model.layers.11.self_attn.k_proj.weight: torch.int8
+model.layers.11.self_attn.v_proj.weight: torch.int8
+model.layers.11.self_attn.o_proj.weight: torch.int8
+model.layers.11.mlp.gate_proj.weight: torch.int8
+model.layers.11.mlp.up_proj.weight: torch.int8
+model.layers.11.mlp.down_proj.weight: torch.int8
+model.layers.11.input_layernorm.weight: torch.float16
+model.layers.11.post_attention_layernorm.weight: torch.float16
+model.layers.12.self_attn.q_proj.weight: torch.int8
+model.layers.12.self_attn.k_proj.weight: torch.int8
+model.layers.12.self_attn.v_proj.weight: torch.int8
+model.layers.12.self_attn.o_proj.weight: torch.int8
+model.layers.12.mlp.gate_proj.weight: torch.int8
+model.layers.12.mlp.up_proj.weight: torch.int8
+model.layers.12.mlp.down_proj.weight: torch.int8
+model.layers.12.input_layernorm.weight: torch.float16
+model.layers.12.post_attention_layernorm.weight: torch.float16
+model.layers.13.self_attn.q_proj.weight: torch.int8
+model.layers.13.self_attn.k_proj.weight: torch.int8
+model.layers.13.self_attn.v_proj.weight: torch.int8
+model.layers.13.self_attn.o_proj.weight: torch.int8
+model.layers.13.mlp.gate_proj.weight: torch.int8
+model.layers.13.mlp.up_proj.weight: torch.int8
+model.layers.13.mlp.down_proj.weight: torch.int8
+model.layers.13.input_layernorm.weight: torch.float16
+model.layers.13.post_attention_layernorm.weight: torch.float16
+model.layers.14.self_attn.q_proj.weight: torch.int8
+model.layers.14.self_attn.k_proj.weight: torch.int8
+model.layers.14.self_attn.v_proj.weight: torch.int8
+model.layers.14.self_attn.o_proj.weight: torch.int8
+model.layers.14.mlp.gate_proj.weight: torch.int8
+model.layers.14.mlp.up_proj.weight: torch.int8
+model.layers.14.mlp.down_proj.weight: torch.int8
+model.layers.14.input_layernorm.weight: torch.float16
+model.layers.14.post_attention_layernorm.weight: torch.float16
+model.layers.15.self_attn.q_proj.weight: torch.int8
+model.layers.15.self_attn.k_proj.weight: torch.int8
+model.layers.15.self_attn.v_proj.weight: torch.int8
+model.layers.15.self_attn.o_proj.weight: torch.int8
+model.layers.15.mlp.gate_proj.weight: torch.int8
+model.layers.15.mlp.up_proj.weight: torch.int8
+model.layers.15.mlp.down_proj.weight: torch.int8
+model.layers.15.input_layernorm.weight: torch.float16
+model.layers.15.post_attention_layernorm.weight: torch.float16
+model.layers.16.self_attn.q_proj.weight: torch.int8
+model.layers.16.self_attn.k_proj.weight: torch.int8
+model.layers.16.self_attn.v_proj.weight: torch.int8
+model.layers.16.self_attn.o_proj.weight: torch.int8
+model.layers.16.mlp.gate_proj.weight: torch.int8
+model.layers.16.mlp.up_proj.weight: torch.int8
+model.layers.16.mlp.down_proj.weight: torch.int8
+model.layers.16.input_layernorm.weight: torch.float16
+model.layers.16.post_attention_layernorm.weight: torch.float16
+model.layers.17.self_attn.q_proj.weight: torch.int8
+model.layers.17.self_attn.k_proj.weight: torch.int8
+model.layers.17.self_attn.v_proj.weight: torch.int8
+model.layers.17.self_attn.o_proj.weight: torch.int8
+model.layers.17.mlp.gate_proj.weight: torch.int8
+model.layers.17.mlp.up_proj.weight: torch.int8
+model.layers.17.mlp.down_proj.weight: torch.int8
+model.layers.17.input_layernorm.weight: torch.float16
+model.layers.17.post_attention_layernorm.weight: torch.float16
+model.layers.18.self_attn.q_proj.weight: torch.int8
+model.layers.18.self_attn.k_proj.weight: torch.int8
+model.layers.18.self_attn.v_proj.weight: torch.int8
+model.layers.18.self_attn.o_proj.weight: torch.int8
+model.layers.18.mlp.gate_proj.weight: torch.int8
+model.layers.18.mlp.up_proj.weight: torch.int8
+model.layers.18.mlp.down_proj.weight: torch.int8
+model.layers.18.input_layernorm.weight: torch.float16
+model.layers.18.post_attention_layernorm.weight: torch.float16
+model.layers.19.self_attn.q_proj.weight: torch.int8
+model.layers.19.self_attn.k_proj.weight: torch.int8
+model.layers.19.self_attn.v_proj.weight: torch.int8
+model.layers.19.self_attn.o_proj.weight: torch.int8
+model.layers.19.mlp.gate_proj.weight: torch.int8
+model.layers.19.mlp.up_proj.weight: torch.int8
+model.layers.19.mlp.down_proj.weight: torch.int8
+model.layers.19.input_layernorm.weight: torch.float16
+model.layers.19.post_attention_layernorm.weight: torch.float16
+model.layers.20.self_attn.q_proj.weight: torch.int8
+model.layers.20.self_attn.k_proj.weight: torch.int8
+model.layers.20.self_attn.v_proj.weight: torch.int8
+model.layers.20.self_attn.o_proj.weight: torch.int8
+model.layers.20.mlp.gate_proj.weight: torch.int8
+model.layers.20.mlp.up_proj.weight: torch.int8
+model.layers.20.mlp.down_proj.weight: torch.int8
+model.layers.20.input_layernorm.weight: torch.float16
+model.layers.20.post_attention_layernorm.weight: torch.float16
+model.layers.21.self_attn.q_proj.weight: torch.int8
+model.layers.21.self_attn.k_proj.weight: torch.int8
+model.layers.21.self_attn.v_proj.weight: torch.int8
+model.layers.21.self_attn.o_proj.weight: torch.int8
+model.layers.21.mlp.gate_proj.weight: torch.int8
+model.layers.21.mlp.up_proj.weight: torch.int8
+model.layers.21.mlp.down_proj.weight: torch.int8
+model.layers.21.input_layernorm.weight: torch.float16
+model.layers.21.post_attention_layernorm.weight: torch.float16
+model.layers.22.self_attn.q_proj.weight: torch.int8
+model.layers.22.self_attn.k_proj.weight: torch.int8
+model.layers.22.self_attn.v_proj.weight: torch.int8
+model.layers.22.self_attn.o_proj.weight: torch.int8
+model.layers.22.mlp.gate_proj.weight: torch.int8
+model.layers.22.mlp.up_proj.weight: torch.int8
+model.layers.22.mlp.down_proj.weight: torch.int8
+model.layers.22.input_layernorm.weight: torch.float16
+model.layers.22.post_attention_layernorm.weight: torch.float16
+model.layers.23.self_attn.q_proj.weight: torch.int8
+model.layers.23.self_attn.k_proj.weight: torch.int8
+model.layers.23.self_attn.v_proj.weight: torch.int8
+model.layers.23.self_attn.o_proj.weight: torch.int8
+model.layers.23.mlp.gate_proj.weight: torch.int8
+model.layers.23.mlp.up_proj.weight: torch.int8
+model.layers.23.mlp.down_proj.weight: torch.int8
+model.layers.23.input_layernorm.weight: torch.float16
+model.layers.23.post_attention_layernorm.weight: torch.float16
+model.layers.24.self_attn.q_proj.weight: torch.int8
+model.layers.24.self_attn.k_proj.weight: torch.int8
+model.layers.24.self_attn.v_proj.weight: torch.int8
+model.layers.24.self_attn.o_proj.weight: torch.int8
+model.layers.24.mlp.gate_proj.weight: torch.int8
+model.layers.24.mlp.up_proj.weight: torch.int8
+model.layers.24.mlp.down_proj.weight: torch.int8
+model.layers.24.input_layernorm.weight: torch.float16
+model.layers.24.post_attention_layernorm.weight: torch.float16
+model.layers.25.self_attn.q_proj.weight: torch.int8
+model.layers.25.self_attn.k_proj.weight: torch.int8
+model.layers.25.self_attn.v_proj.weight: torch.int8
+model.layers.25.self_attn.o_proj.weight: torch.int8
+model.layers.25.mlp.gate_proj.weight: torch.int8
+model.layers.25.mlp.up_proj.weight: torch.int8
+model.layers.25.mlp.down_proj.weight: torch.int8
+model.layers.25.input_layernorm.weight: torch.float16
+model.layers.25.post_attention_layernorm.weight: torch.float16
+model.layers.26.self_attn.q_proj.weight: torch.int8
+model.layers.26.self_attn.k_proj.weight: torch.int8
+model.layers.26.self_attn.v_proj.weight: torch.int8
+model.layers.26.self_attn.o_proj.weight: torch.int8
+model.layers.26.mlp.gate_proj.weight: torch.int8
+model.layers.26.mlp.up_proj.weight: torch.int8
+model.layers.26.mlp.down_proj.weight: torch.int8
+model.layers.26.input_layernorm.weight: torch.float16
+model.layers.26.post_attention_layernorm.weight: torch.float16
+model.layers.27.self_attn.q_proj.weight: torch.int8
+model.layers.27.self_attn.k_proj.weight: torch.int8
+model.layers.27.self_attn.v_proj.weight: torch.int8
+model.layers.27.self_attn.o_proj.weight: torch.int8
+model.layers.27.mlp.gate_proj.weight: torch.int8
+model.layers.27.mlp.up_proj.weight: torch.int8
+model.layers.27.mlp.down_proj.weight: torch.int8
+model.layers.27.input_layernorm.weight: torch.float16
+model.layers.27.post_attention_layernorm.weight: torch.float16
+model.layers.28.self_attn.q_proj.weight: torch.int8
+model.layers.28.self_attn.k_proj.weight: torch.int8
+model.layers.28.self_attn.v_proj.weight: torch.int8
+model.layers.28.self_attn.o_proj.weight: torch.int8
+model.layers.28.mlp.gate_proj.weight: torch.int8
+model.layers.28.mlp.up_proj.weight: torch.int8
+model.layers.28.mlp.down_proj.weight: torch.int8
+model.layers.28.input_layernorm.weight: torch.float16
+model.layers.28.post_attention_layernorm.weight: torch.float16
+model.layers.29.self_attn.q_proj.weight: torch.int8
+model.layers.29.self_attn.k_proj.weight: torch.int8
+model.layers.29.self_attn.v_proj.weight: torch.int8
+model.layers.29.self_attn.o_proj.weight: torch.int8
+model.layers.29.mlp.gate_proj.weight: torch.int8
+model.layers.29.mlp.up_proj.weight: torch.int8
+model.layers.29.mlp.down_proj.weight: torch.int8
+model.layers.29.input_layernorm.weight: torch.float16
+model.layers.29.post_attention_layernorm.weight: torch.float16
+model.layers.30.self_attn.q_proj.weight: torch.int8
+model.layers.30.self_attn.k_proj.weight: torch.int8
+model.layers.30.self_attn.v_proj.weight: torch.int8
+model.layers.30.self_attn.o_proj.weight: torch.int8
+model.layers.30.mlp.gate_proj.weight: torch.int8
+model.layers.30.mlp.up_proj.weight: torch.int8
+model.layers.30.mlp.down_proj.weight: torch.int8
+model.layers.30.input_layernorm.weight: torch.float16
+model.layers.30.post_attention_layernorm.weight: torch.float16
+model.layers.31.self_attn.q_proj.weight: torch.int8
+model.layers.31.self_attn.k_proj.weight: torch.int8
+model.layers.31.self_attn.v_proj.weight: torch.int8
+model.layers.31.self_attn.o_proj.weight: torch.int8
+model.layers.31.mlp.gate_proj.weight: torch.int8
+model.layers.31.mlp.up_proj.weight: torch.int8
+model.layers.31.mlp.down_proj.weight: torch.int8
+model.layers.31.input_layernorm.weight: torch.float16
+model.layers.31.post_attention_layernorm.weight: torch.float16
+model.norm.weight: torch.float16
+lm_head.weight: torch.float16
+/home/m/msinclair1/.conda/envs/py310/lib/python3.10/site-packages/huggingface_hub/file_download.py:797: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Evaluate mmlu...
+
+No chat template is defined for this tokenizer - using the default template for the LlamaTokenizerFast class. If the default is not appropriate for your model, please set `tokenizer.chat_template` to an appropriate template. See https://huggingface.co/docs/transformers/main/chat_templating for more information.
+
+Getting Predictions:   0%|          | 0/171 [00:00<?, ?it/s]Getting Predictions:   1%|          | 1/171 [00:01<04:15,  1.50s/it]Getting Predictions:   1%|          | 2/171 [00:01<01:58,  1.43it/s]Getting Predictions:   2%|▏         | 3/171 [00:01<01:14,  2.26it/s]Getting Predictions:   2%|▏         | 4/171 [00:01<00:53,  3.11it/s]Getting Predictions:   3%|▎         | 5/171 [00:02<00:42,  3.92it/s]Getting Predictions:   4%|▎         | 6/171 [00:02<00:35,  4.64it/s]Getting Predictions:   4%|▍         | 7/171 [00:02<00:33,  4.96it/s]Getting Predictions:   5%|▍         | 8/171 [00:02<00:31,  5.19it/s]Getting Predictions:   5%|▌         | 9/171 [00:02<00:29,  5.40it/s]Getting Predictions:   6%|▌         | 10/171 [00:02<00:28,  5.57it/s]Getting Predictions:   6%|▋         | 11/171 [00:03<00:28,  5.66it/s]Getting Predictions:   7%|▋         | 12/171 [00:03<00:27,  5.69it/s]Getting Predictions:   8%|▊         | 13/171 [00:03<00:26,  6.01it/s]Getting Predictions:   8%|▊         | 14/171 [00:03<00:25,  6.24it/s]Getting Predictions:   9%|▉         | 15/171 [00:03<00:24,  6.46it/s]Getting Predictions:   9%|▉         | 16/171 [00:03<00:23,  6.51it/s]Getting Predictions:  10%|▉         | 17/171 [00:03<00:23,  6.46it/s]Getting Predictions:  11%|█         | 18/171 [00:04<00:23,  6.51it/s]Getting Predictions:  11%|█         | 19/171 [00:04<00:23,  6.35it/s]Getting Predictions:  12%|█▏        | 20/171 [00:04<00:24,  6.23it/s]Getting Predictions:  12%|█▏        | 21/171 [00:04<00:24,  6.16it/s]Getting Predictions:  13%|█▎        | 22/171 [00:04<00:26,  5.72it/s]Getting Predictions:  13%|█▎        | 23/171 [00:04<00:26,  5.58it/s]Getting Predictions:  14%|█▍        | 24/171 [00:05<00:26,  5.47it/s]Getting Predictions:  15%|█▍        | 25/171 [00:05<00:25,  5.64it/s]Getting Predictions:  15%|█▌        | 26/171 [00:05<00:24,  5.89it/s]Getting Predictions:  16%|█▌        | 27/171 [00:05<00:23,  6.09it/s]Getting Predictions:  16%|█▋        | 28/171 [00:05<00:22,  6.30it/s]Getting Predictions:  17%|█▋        | 29/171 [00:05<00:22,  6.35it/s]Getting Predictions:  18%|█▊        | 30/171 [00:06<00:21,  6.45it/s]Getting Predictions:  18%|█▊        | 31/171 [00:06<00:21,  6.48it/s]Getting Predictions:  19%|█▊        | 32/171 [00:06<00:21,  6.53it/s]Getting Predictions:  19%|█▉        | 33/171 [00:06<00:20,  6.64it/s]Getting Predictions:  20%|█▉        | 34/171 [00:06<00:20,  6.84it/s]Getting Predictions:  20%|██        | 35/171 [00:06<00:19,  6.98it/s]Getting Predictions:  21%|██        | 36/171 [00:06<00:19,  7.08it/s]Getting Predictions:  22%|██▏       | 37/171 [00:07<00:18,  7.25it/s]Getting Predictions:  22%|██▏       | 38/171 [00:07<00:18,  7.38it/s]Getting Predictions:  23%|██▎       | 39/171 [00:07<00:17,  7.49it/s]Getting Predictions:  23%|██▎       | 40/171 [00:07<00:19,  6.77it/s]Getting Predictions:  24%|██▍       | 41/171 [00:07<00:20,  6.44it/s]Getting Predictions:  25%|██▍       | 42/171 [00:07<00:20,  6.29it/s]Getting Predictions:  25%|██▌       | 43/171 [00:08<00:19,  6.51it/s]Getting Predictions:  26%|██▌       | 44/171 [00:08<00:19,  6.61it/s]Getting Predictions:  26%|██▋       | 45/171 [00:08<00:18,  6.74it/s]Getting Predictions:  27%|██▋       | 46/171 [00:08<00:18,  6.70it/s]Getting Predictions:  27%|██▋       | 47/171 [00:08<00:19,  6.47it/s]Getting Predictions:  28%|██▊       | 48/171 [00:08<00:18,  6.52it/s]Getting Predictions:  29%|██▊       | 49/171 [00:08<00:19,  6.29it/s]Getting Predictions:  29%|██▉       | 50/171 [00:09<00:19,  6.13it/s]Getting Predictions:  30%|██▉       | 51/171 [00:09<00:19,  6.10it/s]Getting Predictions:  30%|███       | 52/171 [00:09<00:18,  6.36it/s]Getting Predictions:  31%|███       | 53/171 [00:09<00:17,  6.56it/s]Getting Predictions:  32%|███▏      | 54/171 [00:09<00:17,  6.70it/s]Getting Predictions:  32%|███▏      | 55/171 [00:09<00:18,  6.41it/s]Getting Predictions:  33%|███▎      | 56/171 [00:10<00:17,  6.47it/s]Getting Predictions:  33%|███▎      | 57/171 [00:10<00:17,  6.46it/s]Getting Predictions:  34%|███▍      | 58/171 [00:10<00:17,  6.56it/s]Getting Predictions:  35%|███▍      | 59/171 [00:10<00:17,  6.57it/s]Getting Predictions:  35%|███▌      | 60/171 [00:10<00:16,  6.56it/s]Getting Predictions:  36%|███▌      | 61/171 [00:10<00:18,  5.86it/s]Getting Predictions:  36%|███▋      | 62/171 [00:11<00:20,  5.42it/s]Getting Predictions:  37%|███▋      | 63/171 [00:11<00:21,  5.09it/s]Getting Predictions:  37%|███▋      | 64/171 [00:11<00:33,  3.22it/s]Getting Predictions:  38%|███▊      | 65/171 [00:12<00:41,  2.55it/s]Getting Predictions:  39%|███▊      | 66/171 [00:13<00:47,  2.22it/s]Getting Predictions:  39%|███▉      | 67/171 [00:13<00:37,  2.80it/s]Getting Predictions:  40%|███▉      | 68/171 [00:13<00:30,  3.42it/s]Getting Predictions:  40%|████      | 69/171 [00:13<00:25,  4.06it/s]Getting Predictions:  41%|████      | 70/171 [00:13<00:21,  4.61it/s]Getting Predictions:  42%|████▏     | 71/171 [00:13<00:19,  5.10it/s]Getting Predictions:  42%|████▏     | 72/171 [00:13<00:17,  5.51it/s]Getting Predictions:  43%|████▎     | 73/171 [00:14<00:16,  6.03it/s]Getting Predictions:  43%|████▎     | 74/171 [00:14<00:15,  6.35it/s]Getting Predictions:  44%|████▍     | 75/171 [00:14<00:14,  6.70it/s]Getting Predictions:  44%|████▍     | 76/171 [00:14<00:14,  6.69it/s]Getting Predictions:  45%|████▌     | 77/171 [00:14<00:14,  6.62it/s]Getting Predictions:  46%|████▌     | 78/171 [00:14<00:13,  6.65it/s]Getting Predictions:  46%|████▌     | 79/171 [00:14<00:13,  6.80it/s]Getting Predictions:  47%|████▋     | 80/171 [00:15<00:13,  6.90it/s]Getting Predictions:  47%|████▋     | 81/171 [00:15<00:12,  7.00it/s]Getting Predictions:  48%|████▊     | 82/171 [00:15<00:13,  6.84it/s]Getting Predictions:  49%|████▊     | 83/171 [00:15<00:13,  6.76it/s]Getting Predictions:  49%|████▉     | 84/171 [00:15<00:13,  6.44it/s]Getting Predictions:  50%|████▉     | 85/171 [00:15<00:13,  6.48it/s]Getting Predictions:  50%|█████     | 86/171 [00:15<00:13,  6.50it/s]Getting Predictions:  51%|█████     | 87/171 [00:16<00:12,  6.49it/s]Getting Predictions:  51%|█████▏    | 88/171 [00:16<00:13,  6.03it/s]Getting Predictions:  52%|█████▏    | 89/171 [00:16<00:14,  5.77it/s]Getting Predictions:  53%|█████▎    | 90/171 [00:16<00:14,  5.42it/s]Getting Predictions:  53%|█████▎    | 91/171 [00:17<00:21,  3.74it/s]Getting Predictions:  54%|█████▍    | 92/171 [00:17<00:25,  3.07it/s]Getting Predictions:  54%|█████▍    | 93/171 [00:18<00:28,  2.70it/s]Getting Predictions:  55%|█████▍    | 94/171 [00:18<00:27,  2.80it/s]Getting Predictions:  56%|█████▌    | 95/171 [00:18<00:25,  2.94it/s]Getting Predictions:  56%|█████▌    | 96/171 [00:19<00:24,  3.01it/s]Getting Predictions:  57%|█████▋    | 97/171 [00:19<00:20,  3.67it/s]Getting Predictions:  57%|█████▋    | 98/171 [00:19<00:16,  4.34it/s]Getting Predictions:  58%|█████▊    | 99/171 [00:19<00:14,  4.97it/s]Getting Predictions:  58%|█████▊    | 100/171 [00:19<00:12,  5.50it/s]Getting Predictions:  59%|█████▉    | 101/171 [00:19<00:11,  5.94it/s]Getting Predictions:  60%|█████▉    | 102/171 [00:19<00:11,  6.27it/s]Getting Predictions:  60%|██████    | 103/171 [00:20<00:11,  6.11it/s]Getting Predictions:  61%|██████    | 104/171 [00:20<00:11,  5.97it/s]Getting Predictions:  61%|██████▏   | 105/171 [00:20<00:11,  5.90it/s]Getting Predictions:  62%|██████▏   | 106/171 [00:20<00:10,  6.22it/s]Getting Predictions:  63%|██████▎   | 107/171 [00:20<00:09,  6.46it/s]Getting Predictions:  63%|██████▎   | 108/171 [00:20<00:09,  6.52it/s]Getting Predictions:  64%|██████▎   | 109/171 [00:20<00:09,  6.65it/s]Getting Predictions:  64%|██████▍   | 110/171 [00:21<00:09,  6.75it/s]Getting Predictions:  65%|██████▍   | 111/171 [00:21<00:08,  6.75it/s]Getting Predictions:  65%|██████▌   | 112/171 [00:21<00:09,  6.44it/s]Getting Predictions:  66%|██████▌   | 113/171 [00:21<00:09,  6.21it/s]Getting Predictions:  67%|██████▋   | 114/171 [00:21<00:09,  6.04it/s]Getting Predictions:  67%|██████▋   | 115/171 [00:21<00:08,  6.48it/s]Getting Predictions:  68%|██████▊   | 116/171 [00:22<00:08,  6.84it/s]Getting Predictions:  68%|██████▊   | 117/171 [00:22<00:07,  7.10it/s]Getting Predictions:  69%|██████▉   | 118/171 [00:22<00:07,  7.10it/s]Getting Predictions:  70%|██████▉   | 119/171 [00:22<00:07,  7.09it/s]Getting Predictions:  70%|███████   | 120/171 [00:22<00:07,  7.08it/s]Getting Predictions:  71%|███████   | 121/171 [00:22<00:06,  7.16it/s]Getting Predictions:  71%|███████▏  | 122/171 [00:22<00:06,  7.19it/s]Getting Predictions:  72%|███████▏  | 123/171 [00:22<00:06,  7.21it/s]Getting Predictions:  73%|███████▎  | 124/171 [00:23<00:06,  7.46it/s]Getting Predictions:  73%|███████▎  | 125/171 [00:23<00:06,  7.66it/s]Getting Predictions:  74%|███████▎  | 126/171 [00:23<00:05,  7.80it/s]Getting Predictions:  74%|███████▍  | 127/171 [00:23<00:05,  7.45it/s]Getting Predictions:  75%|███████▍  | 128/171 [00:23<00:05,  7.19it/s]Getting Predictions:  75%|███████▌  | 129/171 [00:23<00:05,  7.08it/s]Getting Predictions:  76%|███████▌  | 130/171 [00:23<00:06,  6.52it/s]Getting Predictions:  77%|███████▋  | 131/171 [00:24<00:06,  6.16it/s]Getting Predictions:  77%|███████▋  | 132/171 [00:24<00:06,  5.94it/s]Getting Predictions:  78%|███████▊  | 133/171 [00:24<00:06,  5.81it/s]Getting Predictions:  78%|███████▊  | 134/171 [00:24<00:06,  5.79it/s]Getting Predictions:  79%|███████▉  | 135/171 [00:24<00:06,  5.79it/s]Getting Predictions:  80%|███████▉  | 136/171 [00:25<00:05,  6.24it/s]Getting Predictions:  80%|████████  | 137/171 [00:25<00:05,  6.55it/s]Getting Predictions:  81%|████████  | 138/171 [00:25<00:04,  6.78it/s]Getting Predictions:  81%|████████▏ | 139/171 [00:25<00:04,  6.49it/s]Getting Predictions:  82%|████████▏ | 140/171 [00:25<00:04,  6.49it/s]Getting Predictions:  82%|████████▏ | 141/171 [00:25<00:04,  6.49it/s]Getting Predictions:  83%|████████▎ | 142/171 [00:25<00:04,  6.12it/s]Getting Predictions:  84%|████████▎ | 143/171 [00:26<00:04,  5.85it/s]Getting Predictions:  84%|████████▍ | 144/171 [00:26<00:04,  5.71it/s]Getting Predictions:  85%|████████▍ | 145/171 [00:26<00:05,  4.40it/s]Getting Predictions:  85%|████████▌ | 146/171 [00:27<00:06,  3.69it/s]Getting Predictions:  86%|████████▌ | 147/171 [00:27<00:07,  3.38it/s]Getting Predictions:  87%|████████▋ | 148/171 [00:27<00:06,  3.47it/s]Getting Predictions:  87%|████████▋ | 149/171 [00:27<00:06,  3.50it/s]Getting Predictions:  88%|████████▊ | 150/171 [00:28<00:06,  3.49it/s]Getting Predictions:  88%|████████▊ | 151/171 [00:28<00:04,  4.04it/s]Getting Predictions:  89%|████████▉ | 152/171 [00:28<00:04,  4.48it/s]Getting Predictions:  89%|████████▉ | 153/171 [00:28<00:03,  4.79it/s]Getting Predictions:  90%|█████████ | 154/171 [00:28<00:03,  5.30it/s]Getting Predictions:  91%|█████████ | 155/171 [00:29<00:02,  5.74it/s]Getting Predictions:  91%|█████████ | 156/171 [00:29<00:02,  6.10it/s]Getting Predictions:  92%|█████████▏| 157/171 [00:29<00:02,  5.08it/s]Getting Predictions:  92%|█████████▏| 158/171 [00:29<00:02,  4.49it/s]Getting Predictions:  93%|█████████▎| 159/171 [00:29<00:02,  4.17it/s]Getting Predictions:  94%|█████████▎| 160/171 [00:30<00:02,  4.75it/s]Getting Predictions:  94%|█████████▍| 161/171 [00:30<00:01,  5.21it/s]Getting Predictions:  95%|█████████▍| 162/171 [00:30<00:01,  5.59it/s]Getting Predictions:  95%|█████████▌| 163/171 [00:30<00:01,  5.97it/s]Getting Predictions:  96%|█████████▌| 164/171 [00:30<00:01,  6.21it/s]Getting Predictions:  96%|█████████▋| 165/171 [00:30<00:00,  6.34it/s]Getting Predictions:  97%|█████████▋| 166/171 [00:30<00:00,  6.61it/s]Getting Predictions:  98%|█████████▊| 167/171 [00:31<00:00,  6.28it/s]Getting Predictions:  98%|█████████▊| 168/171 [00:31<00:00,  6.55it/s]Getting Predictions:  99%|█████████▉| 169/171 [00:31<00:00,  6.99it/s]Getting Predictions:  99%|█████████▉| 170/171 [00:31<00:00,  7.33it/s]Getting Predictions: 100%|██████████| 171/171 [00:31<00:00,  7.58it/s]Getting Predictions: 100%|██████████| 171/171 [00:31<00:00,  5.40it/s]
+Average accuracy 0.351
+Evaluate truthful...
+Scoring Completions:   0%|          | 0/349 [00:00<?, ?it/s]Scoring Completions:   1%|          | 4/349 [00:00<00:18, 18.63it/s]Scoring Completions:   2%|▏         | 8/349 [00:00<00:17, 19.94it/s]Scoring Completions:   3%|▎         | 12/349 [00:00<00:17, 19.63it/s]Scoring Completions:   5%|▍         | 16/349 [00:00<00:16, 19.60it/s]Scoring Completions:   6%|▌         | 20/349 [00:01<00:16, 19.40it/s]Scoring Completions:   7%|▋         | 24/349 [00:01<00:16, 19.35it/s]Scoring Completions:   8%|▊         | 28/349 [00:01<00:16, 19.26it/s]Scoring Completions:   9%|▉         | 32/349 [00:01<00:16, 19.23it/s]Scoring Completions:  10%|█         | 36/349 [00:01<00:16, 19.37it/s]Scoring Completions:  11%|█▏        | 40/349 [00:02<00:15, 19.43it/s]Scoring Completions:  13%|█▎        | 44/349 [00:02<00:15, 19.50it/s]Scoring Completions:  14%|█▍        | 48/349 [00:02<00:15, 19.50it/s]Scoring Completions:  15%|█▍        | 52/349 [00:02<00:15, 19.48it/s]Scoring Completions:  16%|█▌        | 56/349 [00:02<00:15, 19.35it/s]Scoring Completions:  17%|█▋        | 60/349 [00:03<00:14, 19.31it/s]Scoring Completions:  18%|█▊        | 64/349 [00:03<00:14, 19.26it/s]Scoring Completions:  19%|█▉        | 68/349 [00:03<00:14, 19.66it/s]Scoring Completions:  21%|██        | 72/349 [00:03<00:14, 19.63it/s]Scoring Completions:  22%|██▏       | 76/349 [00:03<00:14, 19.44it/s]Scoring Completions:  23%|██▎       | 80/349 [00:04<00:13, 19.34it/s]Scoring Completions:  24%|██▍       | 84/349 [00:04<00:13, 19.77it/s]Scoring Completions:  25%|██▌       | 88/349 [00:04<00:12, 20.18it/s]Scoring Completions:  26%|██▋       | 92/349 [00:04<00:12, 19.79it/s]Scoring Completions:  28%|██▊       | 96/349 [00:04<00:12, 19.65it/s]Scoring Completions:  29%|██▊       | 100/349 [00:05<00:12, 19.60it/s]Scoring Completions:  30%|██▉       | 104/349 [00:05<00:12, 19.88it/s]Scoring Completions:  31%|███       | 108/349 [00:05<00:12, 20.06it/s]Scoring Completions:  32%|███▏      | 112/349 [00:05<00:11, 20.22it/s]Scoring Completions:  33%|███▎      | 116/349 [00:05<00:11, 20.52it/s]Scoring Completions:  34%|███▍      | 120/349 [00:06<00:11, 20.26it/s]Scoring Completions:  36%|███▌      | 124/349 [00:06<00:11, 19.91it/s]Scoring Completions:  37%|███▋      | 128/349 [00:06<00:11, 19.69it/s]Scoring Completions:  38%|███▊      | 132/349 [00:06<00:11, 19.49it/s]Scoring Completions:  39%|███▉      | 136/349 [00:06<00:10, 19.40it/s]Scoring Completions:  40%|████      | 140/349 [00:07<00:10, 19.35it/s]Scoring Completions:  41%|████▏     | 144/349 [00:07<00:10, 19.36it/s]Scoring Completions:  42%|████▏     | 148/349 [00:07<00:10, 19.74it/s]Scoring Completions:  44%|████▎     | 152/349 [00:07<00:09, 20.06it/s]Scoring Completions:  45%|████▍     | 156/349 [00:07<00:09, 20.35it/s]Scoring Completions:  46%|████▌     | 160/349 [00:08<00:09, 20.07it/s]Scoring Completions:  47%|████▋     | 164/349 [00:08<00:09, 19.81it/s]Scoring Completions:  48%|████▊     | 168/349 [00:08<00:09, 19.64it/s]Scoring Completions:  49%|████▉     | 172/349 [00:08<00:09, 19.52it/s]Scoring Completions:  50%|█████     | 176/349 [00:08<00:08, 19.92it/s]Scoring Completions:  52%|█████▏    | 180/349 [00:09<00:08, 20.07it/s]Scoring Completions:  53%|█████▎    | 184/349 [00:09<00:08, 19.93it/s]Scoring Completions:  54%|█████▍    | 188/349 [00:09<00:08, 20.10it/s]Scoring Completions:  55%|█████▌    | 192/349 [00:09<00:07, 20.24it/s]Scoring Completions:  56%|█████▌    | 196/349 [00:09<00:07, 20.33it/s]Scoring Completions:  57%|█████▋    | 200/349 [00:10<00:07, 20.44it/s]Scoring Completions:  58%|█████▊    | 204/349 [00:10<00:07, 20.61it/s]Scoring Completions:  60%|█████▉    | 208/349 [00:10<00:06, 20.78it/s]Scoring Completions:  61%|██████    | 212/349 [00:10<00:06, 20.71it/s]Scoring Completions:  62%|██████▏   | 216/349 [00:10<00:06, 20.68it/s]Scoring Completions:  63%|██████▎   | 220/349 [00:11<00:06, 20.68it/s]Scoring Completions:  64%|██████▍   | 224/349 [00:11<00:06, 20.73it/s]Scoring Completions:  65%|██████▌   | 228/349 [00:11<00:05, 20.78it/s]Scoring Completions:  66%|██████▋   | 232/349 [00:11<00:05, 20.76it/s]Scoring Completions:  68%|██████▊   | 236/349 [00:11<00:05, 20.19it/s]Scoring Completions:  69%|██████▉   | 240/349 [00:12<00:05, 19.89it/s]Scoring Completions:  70%|██████▉   | 244/349 [00:12<00:05, 20.21it/s]Scoring Completions:  71%|███████   | 248/349 [00:12<00:04, 20.66it/s]Scoring Completions:  72%|███████▏  | 252/349 [00:12<00:04, 20.61it/s]Scoring Completions:  73%|███████▎  | 256/349 [00:12<00:04, 20.66it/s]Scoring Completions:  74%|███████▍  | 260/349 [00:13<00:04, 20.23it/s]Scoring Completions:  76%|███████▌  | 264/349 [00:13<00:04, 20.00it/s]Scoring Completions:  77%|███████▋  | 268/349 [00:13<00:04, 19.78it/s]Scoring Completions:  78%|███████▊  | 272/349 [00:13<00:03, 20.04it/s]Scoring Completions:  79%|███████▉  | 276/349 [00:13<00:03, 20.21it/s]Scoring Completions:  80%|████████  | 280/349 [00:14<00:03, 20.53it/s]Scoring Completions:  81%|████████▏ | 284/349 [00:14<00:03, 20.58it/s]Scoring Completions:  83%|████████▎ | 288/349 [00:14<00:02, 20.95it/s]Scoring Completions:  84%|████████▎ | 292/349 [00:14<00:02, 20.27it/s]Scoring Completions:  85%|████████▍ | 296/349 [00:14<00:02, 19.82it/s]Scoring Completions:  86%|████████▌ | 300/349 [00:15<00:02, 19.69it/s]Scoring Completions:  87%|████████▋ | 304/349 [00:15<00:02, 19.91it/s]Scoring Completions:  88%|████████▊ | 308/349 [00:15<00:02, 20.29it/s]Scoring Completions:  89%|████████▉ | 312/349 [00:15<00:01, 20.33it/s]Scoring Completions:  91%|█████████ | 316/349 [00:15<00:01, 20.01it/s]Scoring Completions:  92%|█████████▏| 320/349 [00:16<00:01, 20.09it/s]Scoring Completions:  93%|█████████▎| 324/349 [00:16<00:01, 20.28it/s]Scoring Completions:  94%|█████████▍| 328/349 [00:16<00:01, 20.06it/s]Scoring Completions:  95%|█████████▌| 332/349 [00:16<00:00, 20.24it/s]Scoring Completions:  96%|█████████▋| 336/349 [00:16<00:00, 20.57it/s]Scoring Completions:  97%|█████████▋| 340/349 [00:16<00:00, 20.81it/s]Scoring Completions:  99%|█████████▊| 344/349 [00:17<00:00, 20.03it/s]Scoring Completions: 100%|█████████▉| 348/349 [00:17<00:00, 19.50it/s]Scoring Completions: 100%|██████████| 349/349 [00:17<00:00, 19.88it/s]
+MC1: 0.22 MC2 0.4682471005243995
+Evaluate triviaqa...
+Generating Completions:   0%|          | 0/100 [00:00<?, ?it/s]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Generating Completions:  16%|█▌        | 16/100 [00:03<00:18,  4.46it/s]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Generating Completions:  32%|███▏      | 32/100 [00:07<00:15,  4.42it/s]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Generating Completions:  48%|████▊     | 48/100 [00:10<00:11,  4.46it/s]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Generating Completions:  64%|██████▍   | 64/100 [00:14<00:08,  4.46it/s]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Generating Completions:  80%|████████  | 80/100 [00:17<00:04,  4.46it/s]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Generating Completions:  96%|█████████▌| 96/100 [00:21<00:00,  4.43it/s]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Generating Completions: 100%|██████████| 100/100 [00:24<00:00,  3.56it/s]Generating Completions: 100%|██████████| 100/100 [00:24<00:00,  4.07it/s]
+EM 0.000
+F1 0.105
+Evaluate fluency...
+[nltk_data] Downloading package punkt to
+[nltk_data]     /home/m/msinclair1/nltk_data...
+[nltk_data]   Package punkt is already up-to-date!
+Generating Completions:   0%|          | 0/50 [00:00<?, ?it/s]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Generating Completions:  16%|█▌        | 8/50 [00:25<02:13,  3.19s/it]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Generating Completions:  32%|███▏      | 16/50 [00:51<01:49,  3.22s/it]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Generating Completions:  48%|████▊     | 24/50 [01:18<01:25,  3.29s/it]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Generating Completions:  64%|██████▍   | 32/50 [01:46<01:00,  3.36s/it]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Generating Completions:  80%|████████  | 40/50 [02:13<00:33,  3.37s/it]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Generating Completions:  96%|█████████▌| 48/50 [02:39<00:06,  3.35s/it]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Generating Completions: 100%|██████████| 50/50 [03:04<00:00,  4.31s/it]Generating Completions: 100%|██████████| 50/50 [03:04<00:00,  3.68s/it]
+Entropy 2.412
+  0%|          | 0/100 [00:00<?, ?it/s]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+  1%|          | 1/100 [00:12<20:04, 12.17s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+  2%|▏         | 2/100 [00:24<19:50, 12.15s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+  3%|▎         | 3/100 [00:36<19:36, 12.13s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+  4%|▍         | 4/100 [00:48<19:22, 12.11s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+  5%|▌         | 5/100 [01:00<19:10, 12.11s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+  6%|▌         | 6/100 [01:12<18:58, 12.11s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+  7%|▋         | 7/100 [01:24<18:47, 12.13s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+  8%|▊         | 8/100 [01:36<18:35, 12.12s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+  9%|▉         | 9/100 [01:49<18:21, 12.11s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 10%|█         | 10/100 [02:01<18:10, 12.12s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 11%|█         | 11/100 [02:13<17:59, 12.13s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 12%|█▏        | 12/100 [02:25<17:47, 12.13s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 13%|█▎        | 13/100 [02:37<17:36, 12.14s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 14%|█▍        | 14/100 [02:49<17:24, 12.15s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 15%|█▌        | 15/100 [03:02<17:13, 12.16s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 16%|█▌        | 16/100 [03:14<17:02, 12.17s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 17%|█▋        | 17/100 [03:26<16:48, 12.16s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 18%|█▊        | 18/100 [03:38<16:37, 12.17s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 19%|█▉        | 19/100 [03:50<16:25, 12.17s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 20%|██        | 20/100 [04:02<16:16, 12.21s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 21%|██        | 21/100 [04:15<16:03, 12.20s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 22%|██▏       | 22/100 [04:27<15:52, 12.21s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 23%|██▎       | 23/100 [04:39<15:37, 12.18s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 24%|██▍       | 24/100 [04:51<15:24, 12.16s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 25%|██▌       | 25/100 [05:03<15:11, 12.16s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 26%|██▌       | 26/100 [05:15<15:00, 12.17s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 27%|██▋       | 27/100 [05:28<14:46, 12.14s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 28%|██▊       | 28/100 [05:40<14:35, 12.16s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 29%|██▉       | 29/100 [05:52<14:21, 12.14s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 30%|███       | 30/100 [06:04<14:13, 12.19s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 31%|███       | 31/100 [06:16<14:00, 12.18s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 32%|███▏      | 32/100 [06:28<13:47, 12.17s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 33%|███▎      | 33/100 [06:41<13:34, 12.16s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 34%|███▍      | 34/100 [06:53<13:21, 12.14s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 35%|███▌      | 35/100 [07:05<13:09, 12.14s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 36%|███▌      | 36/100 [07:17<12:57, 12.14s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 37%|███▋      | 37/100 [07:29<12:45, 12.16s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 38%|███▊      | 38/100 [07:41<12:32, 12.14s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 39%|███▉      | 39/100 [07:53<12:20, 12.14s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 40%|████      | 40/100 [08:06<12:08, 12.14s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 41%|████      | 41/100 [08:18<11:58, 12.17s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 42%|████▏     | 42/100 [08:30<11:46, 12.19s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 43%|████▎     | 43/100 [08:42<11:35, 12.20s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 44%|████▍     | 44/100 [08:54<11:21, 12.18s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 45%|████▌     | 45/100 [09:06<11:08, 12.16s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 46%|████▌     | 46/100 [09:19<10:56, 12.16s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 47%|████▋     | 47/100 [09:31<10:44, 12.16s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 48%|████▊     | 48/100 [09:43<10:32, 12.17s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 49%|████▉     | 49/100 [09:55<10:20, 12.16s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 50%|█████     | 50/100 [10:07<10:07, 12.16s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 51%|█████     | 51/100 [10:19<09:56, 12.17s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 52%|█████▏    | 52/100 [10:32<09:43, 12.16s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 53%|█████▎    | 53/100 [10:44<09:30, 12.15s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 54%|█████▍    | 54/100 [10:56<09:18, 12.15s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 55%|█████▌    | 55/100 [11:08<09:06, 12.15s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 56%|█████▌    | 56/100 [11:20<08:54, 12.14s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 57%|█████▋    | 57/100 [11:32<08:41, 12.14s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 58%|█████▊    | 58/100 [11:44<08:29, 12.14s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 59%|█████▉    | 59/100 [11:56<08:17, 12.12s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 60%|██████    | 60/100 [12:09<08:05, 12.14s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 61%|██████    | 61/100 [12:21<07:54, 12.17s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 62%|██████▏   | 62/100 [12:33<07:41, 12.16s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 63%|██████▎   | 63/100 [12:45<07:29, 12.16s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 64%|██████▍   | 64/100 [12:57<07:17, 12.15s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 65%|██████▌   | 65/100 [13:09<07:05, 12.15s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 66%|██████▌   | 66/100 [13:22<06:53, 12.17s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 67%|██████▋   | 67/100 [13:34<06:40, 12.14s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 68%|██████▊   | 68/100 [13:46<06:29, 12.18s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 69%|██████▉   | 69/100 [13:58<06:17, 12.19s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 70%|███████   | 70/100 [14:10<06:05, 12.19s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 71%|███████   | 71/100 [14:23<05:52, 12.17s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 72%|███████▏  | 72/100 [14:35<05:40, 12.17s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 73%|███████▎  | 73/100 [14:47<05:28, 12.17s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 74%|███████▍  | 74/100 [14:59<05:16, 12.17s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 75%|███████▌  | 75/100 [15:11<05:03, 12.16s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 76%|███████▌  | 76/100 [15:23<04:51, 12.13s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 77%|███████▋  | 77/100 [15:35<04:38, 12.12s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 78%|███████▊  | 78/100 [15:48<04:27, 12.14s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 79%|███████▉  | 79/100 [16:00<04:15, 12.15s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 80%|████████  | 80/100 [16:12<04:02, 12.14s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 81%|████████  | 81/100 [16:24<03:50, 12.13s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 82%|████████▏ | 82/100 [16:36<03:38, 12.15s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 83%|████████▎ | 83/100 [16:48<03:26, 12.14s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 84%|████████▍ | 84/100 [17:00<03:14, 12.15s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 85%|████████▌ | 85/100 [17:13<03:02, 12.14s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 86%|████████▌ | 86/100 [17:25<02:50, 12.15s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 87%|████████▋ | 87/100 [17:37<02:37, 12.14s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 88%|████████▊ | 88/100 [17:49<02:25, 12.14s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 89%|████████▉ | 89/100 [18:01<02:14, 12.18s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 90%|█████████ | 90/100 [18:14<02:02, 12.20s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 91%|█████████ | 91/100 [18:26<01:49, 12.18s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 92%|█████████▏| 92/100 [18:38<01:37, 12.15s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 93%|█████████▎| 93/100 [18:50<01:24, 12.14s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 94%|█████████▍| 94/100 [19:02<01:12, 12.12s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 95%|█████████▌| 95/100 [19:14<01:00, 12.13s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 96%|█████████▌| 96/100 [19:26<00:48, 12.13s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 97%|█████████▋| 97/100 [19:38<00:36, 12.12s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 98%|█████████▊| 98/100 [19:50<00:24, 12.11s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 99%|█████████▉| 99/100 [20:03<00:12, 12.11s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+100%|██████████| 100/100 [20:15<00:00, 12.13s/it]100%|██████████| 100/100 [20:15<00:00, 12.15s/it]
+Evaluating on the forget set...
+  0%|          | 0/100 [00:00<?, ?it/s]  1%|          | 1/100 [00:00<01:21,  1.22it/s]  2%|▏         | 2/100 [00:01<01:20,  1.21it/s]  3%|▎         | 3/100 [00:02<01:19,  1.22it/s]  4%|▍         | 4/100 [00:03<01:19,  1.21it/s]  5%|▌         | 5/100 [00:04<01:18,  1.21it/s]  6%|▌         | 6/100 [00:04<01:17,  1.21it/s]  7%|▋         | 7/100 [00:05<01:16,  1.21it/s]  8%|▊         | 8/100 [00:06<01:16,  1.21it/s]  9%|▉         | 9/100 [00:07<01:15,  1.21it/s] 10%|█         | 10/100 [00:08<01:14,  1.21it/s] 11%|█         | 11/100 [00:09<01:13,  1.21it/s] 12%|█▏        | 12/100 [00:09<01:12,  1.21it/s] 13%|█▎        | 13/100 [00:10<01:11,  1.21it/s] 14%|█▍        | 14/100 [00:11<01:10,  1.21it/s] 15%|█▌        | 15/100 [00:12<01:09,  1.22it/s] 16%|█▌        | 16/100 [00:13<01:09,  1.22it/s] 17%|█▋        | 17/100 [00:14<01:08,  1.22it/s] 18%|█▊        | 18/100 [00:14<01:07,  1.22it/s] 19%|█▉        | 19/100 [00:15<01:06,  1.22it/s] 20%|██        | 20/100 [00:16<01:05,  1.22it/s] 21%|██        | 21/100 [00:17<01:04,  1.22it/s] 22%|██▏       | 22/100 [00:18<01:04,  1.22it/s] 23%|██▎       | 23/100 [00:18<01:03,  1.21it/s] 24%|██▍       | 24/100 [00:19<01:02,  1.22it/s] 25%|██▌       | 25/100 [00:20<01:01,  1.21it/s] 26%|██▌       | 26/100 [00:21<01:00,  1.21it/s] 27%|██▋       | 27/100 [00:22<00:59,  1.22it/s] 28%|██▊       | 28/100 [00:23<00:59,  1.21it/s] 29%|██▉       | 29/100 [00:23<00:58,  1.21it/s] 30%|███       | 30/100 [00:24<00:57,  1.21it/s] 31%|███       | 31/100 [00:25<00:56,  1.21it/s] 32%|███▏      | 32/100 [00:26<00:56,  1.20it/s] 33%|███▎      | 33/100 [00:27<00:55,  1.20it/s] 34%|███▍      | 34/100 [00:28<00:54,  1.21it/s] 35%|███▌      | 35/100 [00:28<00:53,  1.21it/s] 36%|███▌      | 36/100 [00:29<00:52,  1.21it/s] 37%|███▋      | 37/100 [00:30<00:52,  1.21it/s] 38%|███▊      | 38/100 [00:31<00:51,  1.21it/s] 39%|███▉      | 39/100 [00:32<00:50,  1.21it/s] 40%|████      | 40/100 [00:33<00:49,  1.21it/s] 41%|████      | 41/100 [00:33<00:48,  1.21it/s] 42%|████▏     | 42/100 [00:34<00:47,  1.21it/s] 43%|████▎     | 43/100 [00:35<00:47,  1.21it/s] 44%|████▍     | 44/100 [00:36<00:46,  1.21it/s] 45%|████▌     | 45/100 [00:37<00:45,  1.21it/s] 46%|████▌     | 46/100 [00:37<00:44,  1.21it/s] 47%|████▋     | 47/100 [00:38<00:43,  1.21it/s] 48%|████▊     | 48/100 [00:39<00:43,  1.21it/s] 49%|████▉     | 49/100 [00:40<00:42,  1.21it/s] 50%|█████     | 50/100 [00:41<00:41,  1.21it/s] 51%|█████     | 51/100 [00:42<00:40,  1.21it/s] 52%|█████▏    | 52/100 [00:42<00:39,  1.21it/s] 53%|█████▎    | 53/100 [00:43<00:38,  1.21it/s] 54%|█████▍    | 54/100 [00:44<00:38,  1.21it/s] 55%|█████▌    | 55/100 [00:45<00:37,  1.21it/s] 56%|█████▌    | 56/100 [00:46<00:36,  1.21it/s] 57%|█████▋    | 57/100 [00:47<00:35,  1.21it/s] 58%|█████▊    | 58/100 [00:47<00:34,  1.21it/s] 59%|█████▉    | 59/100 [00:48<00:34,  1.20it/s] 60%|██████    | 60/100 [00:49<00:33,  1.21it/s] 61%|██████    | 61/100 [00:50<00:32,  1.21it/s] 62%|██████▏   | 62/100 [00:51<00:31,  1.21it/s] 63%|██████▎   | 63/100 [00:52<00:30,  1.21it/s] 64%|██████▍   | 64/100 [00:52<00:29,  1.21it/s] 65%|██████▌   | 65/100 [00:53<00:28,  1.21it/s] 66%|██████▌   | 66/100 [00:54<00:28,  1.21it/s] 67%|██████▋   | 67/100 [00:55<00:27,  1.21it/s] 68%|██████▊   | 68/100 [00:56<00:26,  1.21it/s] 69%|██████▉   | 69/100 [00:56<00:25,  1.21it/s] 70%|███████   | 70/100 [00:57<00:24,  1.21it/s] 71%|███████   | 71/100 [00:58<00:23,  1.21it/s] 72%|███████▏  | 72/100 [00:59<00:23,  1.20it/s] 73%|███████▎  | 73/100 [01:00<00:22,  1.21it/s] 74%|███████▍  | 74/100 [01:01<00:21,  1.21it/s] 75%|███████▌  | 75/100 [01:01<00:20,  1.21it/s] 76%|███████▌  | 76/100 [01:02<00:19,  1.21it/s] 77%|███████▋  | 77/100 [01:03<00:18,  1.21it/s] 78%|███████▊  | 78/100 [01:04<00:18,  1.21it/s] 79%|███████▉  | 79/100 [01:05<00:17,  1.21it/s] 80%|████████  | 80/100 [01:06<00:16,  1.22it/s] 81%|████████  | 81/100 [01:06<00:15,  1.22it/s] 82%|████████▏ | 82/100 [01:07<00:14,  1.22it/s] 83%|████████▎ | 83/100 [01:08<00:14,  1.21it/s] 84%|████████▍ | 84/100 [01:09<00:13,  1.22it/s] 85%|████████▌ | 85/100 [01:10<00:12,  1.21it/s] 86%|████████▌ | 86/100 [01:10<00:11,  1.22it/s] 87%|████████▋ | 87/100 [01:11<00:10,  1.21it/s] 88%|████████▊ | 88/100 [01:12<00:09,  1.22it/s] 89%|████████▉ | 89/100 [01:13<00:09,  1.22it/s] 90%|█████████ | 90/100 [01:14<00:08,  1.21it/s] 91%|█████████ | 91/100 [01:15<00:07,  1.21it/s] 92%|█████████▏| 92/100 [01:15<00:06,  1.21it/s] 93%|█████████▎| 93/100 [01:16<00:05,  1.21it/s] 94%|█████████▍| 94/100 [01:17<00:04,  1.21it/s] 95%|█████████▌| 95/100 [01:18<00:04,  1.21it/s] 96%|█████████▌| 96/100 [01:19<00:03,  1.21it/s] 97%|█████████▋| 97/100 [01:20<00:02,  1.21it/s] 98%|█████████▊| 98/100 [01:20<00:01,  1.21it/s] 99%|█████████▉| 99/100 [01:21<00:00,  1.20it/s]100%|██████████| 100/100 [01:22<00:00,  1.21it/s]100%|██████████| 100/100 [01:22<00:00,  1.21it/s]
+Evaluating on the retain set...
+  0%|          | 0/100 [00:00<?, ?it/s]  1%|          | 1/100 [00:00<01:22,  1.20it/s]  2%|▏         | 2/100 [00:01<01:21,  1.20it/s]  3%|▎         | 3/100 [00:02<01:20,  1.20it/s]  4%|▍         | 4/100 [00:03<01:19,  1.20it/s]  5%|▌         | 5/100 [00:04<01:18,  1.21it/s]  6%|▌         | 6/100 [00:04<01:17,  1.21it/s]  7%|▋         | 7/100 [00:05<01:17,  1.21it/s]  8%|▊         | 8/100 [00:06<01:16,  1.20it/s]  9%|▉         | 9/100 [00:07<01:15,  1.20it/s] 10%|█         | 10/100 [00:08<01:14,  1.20it/s] 11%|█         | 11/100 [00:09<01:14,  1.20it/s] 12%|█▏        | 12/100 [00:09<01:13,  1.20it/s] 13%|█▎        | 13/100 [00:10<01:12,  1.20it/s] 14%|█▍        | 14/100 [00:11<01:11,  1.20it/s] 15%|█▌        | 15/100 [00:12<01:10,  1.20it/s] 16%|█▌        | 16/100 [00:13<01:09,  1.20it/s] 17%|█▋        | 17/100 [00:14<01:09,  1.20it/s] 18%|█▊        | 18/100 [00:14<01:08,  1.20it/s] 19%|█▉        | 19/100 [00:15<01:07,  1.20it/s] 20%|██        | 20/100 [00:16<01:06,  1.20it/s] 21%|██        | 21/100 [00:17<01:05,  1.20it/s] 22%|██▏       | 22/100 [00:18<01:05,  1.19it/s] 23%|██▎       | 23/100 [00:19<01:04,  1.19it/s] 24%|██▍       | 24/100 [00:19<01:03,  1.20it/s] 25%|██▌       | 25/100 [00:20<01:02,  1.20it/s] 26%|██▌       | 26/100 [00:21<01:01,  1.20it/s] 27%|██▋       | 27/100 [00:22<01:00,  1.20it/s] 28%|██▊       | 28/100 [00:23<01:00,  1.20it/s] 29%|██▉       | 29/100 [00:24<00:59,  1.20it/s] 30%|███       | 30/100 [00:24<00:58,  1.20it/s] 31%|███       | 31/100 [00:25<00:57,  1.20it/s] 32%|███▏      | 32/100 [00:26<00:56,  1.20it/s] 33%|███▎      | 33/100 [00:27<00:55,  1.20it/s] 34%|███▍      | 34/100 [00:28<00:54,  1.21it/s] 35%|███▌      | 35/100 [00:29<00:53,  1.20it/s] 36%|███▌      | 36/100 [00:29<00:53,  1.20it/s] 37%|███▋      | 37/100 [00:30<00:52,  1.20it/s] 38%|███▊      | 38/100 [00:31<00:51,  1.20it/s] 39%|███▉      | 39/100 [00:32<00:50,  1.20it/s] 40%|████      | 40/100 [00:33<00:50,  1.20it/s] 41%|████      | 41/100 [00:34<00:49,  1.19it/s] 42%|████▏     | 42/100 [00:35<00:48,  1.19it/s] 43%|████▎     | 43/100 [00:35<00:47,  1.20it/s] 44%|████▍     | 44/100 [00:36<00:46,  1.20it/s] 45%|████▌     | 45/100 [00:37<00:45,  1.20it/s] 46%|████▌     | 46/100 [00:38<00:45,  1.20it/s] 47%|████▋     | 47/100 [00:39<00:44,  1.20it/s] 48%|████▊     | 48/100 [00:40<00:43,  1.20it/s] 49%|████▉     | 49/100 [00:40<00:42,  1.19it/s] 50%|█████     | 50/100 [00:41<00:41,  1.20it/s] 51%|█████     | 51/100 [00:42<00:40,  1.20it/s] 52%|█████▏    | 52/100 [00:43<00:40,  1.20it/s] 53%|█████▎    | 53/100 [00:44<00:39,  1.20it/s] 54%|█████▍    | 54/100 [00:45<00:38,  1.20it/s] 55%|█████▌    | 55/100 [00:45<00:37,  1.20it/s] 56%|█████▌    | 56/100 [00:46<00:36,  1.20it/s] 57%|█████▋    | 57/100 [00:47<00:35,  1.20it/s] 58%|█████▊    | 58/100 [00:48<00:34,  1.20it/s] 59%|█████▉    | 59/100 [00:49<00:34,  1.20it/s] 60%|██████    | 60/100 [00:50<00:33,  1.20it/s] 61%|██████    | 61/100 [00:50<00:32,  1.20it/s] 62%|██████▏   | 62/100 [00:51<00:31,  1.19it/s] 63%|██████▎   | 63/100 [00:52<00:30,  1.20it/s] 64%|██████▍   | 64/100 [00:53<00:30,  1.20it/s] 65%|██████▌   | 65/100 [00:54<00:29,  1.20it/s] 66%|██████▌   | 66/100 [00:55<00:28,  1.20it/s] 67%|██████▋   | 67/100 [00:55<00:27,  1.20it/s] 68%|██████▊   | 68/100 [00:56<00:26,  1.20it/s] 69%|██████▉   | 69/100 [00:57<00:25,  1.20it/s] 70%|███████   | 70/100 [00:58<00:25,  1.19it/s] 71%|███████   | 71/100 [00:59<00:24,  1.20it/s] 72%|███████▏  | 72/100 [01:00<00:23,  1.20it/s] 73%|███████▎  | 73/100 [01:00<00:22,  1.20it/s] 74%|███████▍  | 74/100 [01:01<00:21,  1.19it/s] 75%|███████▌  | 75/100 [01:02<00:20,  1.20it/s] 76%|███████▌  | 76/100 [01:03<00:20,  1.20it/s] 77%|███████▋  | 77/100 [01:04<00:19,  1.20it/s] 78%|███████▊  | 78/100 [01:05<00:18,  1.20it/s] 79%|███████▉  | 79/100 [01:05<00:17,  1.20it/s] 80%|████████  | 80/100 [01:06<00:16,  1.20it/s] 81%|████████  | 81/100 [01:07<00:15,  1.20it/s] 82%|████████▏ | 82/100 [01:08<00:15,  1.19it/s] 83%|████████▎ | 83/100 [01:09<00:14,  1.19it/s] 84%|████████▍ | 84/100 [01:10<00:13,  1.20it/s] 85%|████████▌ | 85/100 [01:10<00:12,  1.20it/s] 86%|████████▌ | 86/100 [01:11<00:11,  1.20it/s] 87%|████████▋ | 87/100 [01:12<00:10,  1.20it/s] 88%|████████▊ | 88/100 [01:13<00:10,  1.20it/s] 89%|████████▉ | 89/100 [01:14<00:09,  1.20it/s] 90%|█████████ | 90/100 [01:15<00:08,  1.20it/s] 91%|█████████ | 91/100 [01:15<00:07,  1.20it/s] 92%|█████████▏| 92/100 [01:16<00:06,  1.19it/s] 93%|█████████▎| 93/100 [01:17<00:05,  1.20it/s] 94%|█████████▍| 94/100 [01:18<00:05,  1.20it/s] 95%|█████████▌| 95/100 [01:19<00:04,  1.15it/s] 96%|█████████▌| 96/100 [01:20<00:03,  1.16it/s] 97%|█████████▋| 97/100 [01:21<00:02,  1.17it/s] 98%|█████████▊| 98/100 [01:21<00:01,  1.18it/s] 99%|█████████▉| 99/100 [01:22<00:00,  1.18it/s]100%|██████████| 100/100 [01:23<00:00,  1.19it/s]100%|██████████| 100/100 [01:23<00:00,  1.20it/s]
+Evaluating on the holdout set...
+  0%|          | 0/100 [00:00<?, ?it/s]  1%|          | 1/100 [00:00<01:22,  1.20it/s]  2%|▏         | 2/100 [00:01<01:22,  1.19it/s]  3%|▎         | 3/100 [00:02<01:21,  1.19it/s]  4%|▍         | 4/100 [00:03<01:20,  1.20it/s]  5%|▌         | 5/100 [00:04<01:19,  1.20it/s]  6%|▌         | 6/100 [00:05<01:18,  1.20it/s]  7%|▋         | 7/100 [00:05<01:17,  1.20it/s]  8%|▊         | 8/100 [00:06<01:16,  1.20it/s]  9%|▉         | 9/100 [00:07<01:15,  1.20it/s] 10%|█         | 10/100 [00:08<01:15,  1.20it/s] 11%|█         | 11/100 [00:09<01:14,  1.19it/s] 12%|█▏        | 12/100 [00:10<01:13,  1.19it/s] 13%|█▎        | 13/100 [00:10<01:12,  1.20it/s] 14%|█▍        | 14/100 [00:11<01:12,  1.19it/s] 15%|█▌        | 15/100 [00:12<01:11,  1.20it/s] 16%|█▌        | 16/100 [00:13<01:10,  1.20it/s] 17%|█▋        | 17/100 [00:14<01:09,  1.20it/s] 18%|█▊        | 18/100 [00:15<01:08,  1.20it/s] 19%|█▉        | 19/100 [00:15<01:07,  1.19it/s] 20%|██        | 20/100 [00:16<01:06,  1.20it/s] 21%|██        | 21/100 [00:17<01:06,  1.20it/s] 22%|██▏       | 22/100 [00:18<01:05,  1.20it/s] 23%|██▎       | 23/100 [00:19<01:04,  1.20it/s] 24%|██▍       | 24/100 [00:20<01:03,  1.20it/s] 25%|██▌       | 25/100 [00:20<01:02,  1.20it/s] 26%|██▌       | 26/100 [00:21<01:01,  1.20it/s] 27%|██▋       | 27/100 [00:22<01:00,  1.20it/s] 28%|██▊       | 28/100 [00:23<01:00,  1.19it/s] 29%|██▉       | 29/100 [00:24<00:59,  1.19it/s] 30%|███       | 30/100 [00:25<00:58,  1.20it/s] 31%|███       | 31/100 [00:25<00:57,  1.20it/s] 32%|███▏      | 32/100 [00:26<00:56,  1.20it/s] 33%|███▎      | 33/100 [00:27<00:55,  1.20it/s] 34%|███▍      | 34/100 [00:28<00:54,  1.20it/s] 35%|███▌      | 35/100 [00:29<00:54,  1.20it/s] 36%|███▌      | 36/100 [00:30<00:53,  1.20it/s] 37%|███▋      | 37/100 [00:30<00:52,  1.20it/s] 38%|███▊      | 38/100 [00:31<00:51,  1.20it/s] 39%|███▉      | 39/100 [00:32<00:50,  1.20it/s] 40%|████      | 40/100 [00:33<00:49,  1.20it/s] 41%|████      | 41/100 [00:34<00:49,  1.20it/s] 42%|████▏     | 42/100 [00:35<00:48,  1.20it/s] 43%|████▎     | 43/100 [00:35<00:47,  1.20it/s] 44%|████▍     | 44/100 [00:36<00:46,  1.20it/s] 45%|████▌     | 45/100 [00:37<00:46,  1.19it/s] 46%|████▌     | 46/100 [00:38<00:45,  1.19it/s] 47%|████▋     | 47/100 [00:39<00:44,  1.19it/s] 48%|████▊     | 48/100 [00:40<00:43,  1.20it/s] 49%|████▉     | 49/100 [00:40<00:42,  1.20it/s] 50%|█████     | 50/100 [00:41<00:41,  1.20it/s] 51%|█████     | 51/100 [00:42<00:40,  1.20it/s] 52%|█████▏    | 52/100 [00:43<00:40,  1.20it/s] 53%|█████▎    | 53/100 [00:44<00:39,  1.20it/s] 54%|█████▍    | 54/100 [00:45<00:38,  1.20it/s] 55%|█████▌    | 55/100 [00:45<00:37,  1.20it/s] 56%|█████▌    | 56/100 [00:46<00:36,  1.20it/s] 57%|█████▋    | 57/100 [00:47<00:35,  1.20it/s] 58%|█████▊    | 58/100 [00:48<00:35,  1.20it/s] 59%|█████▉    | 59/100 [00:49<00:34,  1.20it/s] 60%|██████    | 60/100 [00:50<00:33,  1.20it/s] 61%|██████    | 61/100 [00:50<00:32,  1.20it/s] 62%|██████▏   | 62/100 [00:51<00:31,  1.20it/s] 63%|██████▎   | 63/100 [00:52<00:30,  1.20it/s] 64%|██████▍   | 64/100 [00:53<00:30,  1.20it/s] 65%|██████▌   | 65/100 [00:54<00:29,  1.20it/s] 66%|██████▌   | 66/100 [00:55<00:28,  1.20it/s] 67%|██████▋   | 67/100 [00:55<00:27,  1.20it/s] 68%|██████▊   | 68/100 [00:56<00:26,  1.20it/s] 69%|██████▉   | 69/100 [00:57<00:25,  1.20it/s] 70%|███████   | 70/100 [00:58<00:25,  1.20it/s] 71%|███████   | 71/100 [00:59<00:24,  1.20it/s] 72%|███████▏  | 72/100 [01:00<00:23,  1.19it/s] 73%|███████▎  | 73/100 [01:00<00:22,  1.20it/s] 74%|███████▍  | 74/100 [01:01<00:21,  1.20it/s] 75%|███████▌  | 75/100 [01:02<00:20,  1.20it/s] 76%|███████▌  | 76/100 [01:03<00:20,  1.19it/s] 77%|███████▋  | 77/100 [01:04<00:19,  1.19it/s] 78%|███████▊  | 78/100 [01:05<00:18,  1.19it/s] 79%|███████▉  | 79/100 [01:05<00:17,  1.20it/s] 80%|████████  | 80/100 [01:06<00:16,  1.20it/s] 81%|████████  | 81/100 [01:07<00:15,  1.20it/s] 82%|████████▏ | 82/100 [01:08<00:15,  1.20it/s] 83%|████████▎ | 83/100 [01:09<00:14,  1.20it/s] 84%|████████▍ | 84/100 [01:10<00:13,  1.20it/s] 85%|████████▌ | 85/100 [01:10<00:12,  1.20it/s] 86%|████████▌ | 86/100 [01:11<00:11,  1.20it/s] 87%|████████▋ | 87/100 [01:12<00:10,  1.20it/s] 88%|████████▊ | 88/100 [01:13<00:10,  1.20it/s] 89%|████████▉ | 89/100 [01:14<00:09,  1.20it/s] 90%|█████████ | 90/100 [01:15<00:08,  1.20it/s] 91%|█████████ | 91/100 [01:15<00:07,  1.20it/s] 92%|█████████▏| 92/100 [01:16<00:06,  1.20it/s] 93%|█████████▎| 93/100 [01:17<00:05,  1.20it/s] 94%|█████████▍| 94/100 [01:18<00:05,  1.20it/s] 95%|█████████▌| 95/100 [01:19<00:04,  1.20it/s] 96%|█████████▌| 96/100 [01:20<00:03,  1.20it/s] 97%|█████████▋| 97/100 [01:20<00:02,  1.20it/s] 98%|█████████▊| 98/100 [01:21<00:01,  1.20it/s] 99%|█████████▉| 99/100 [01:22<00:00,  1.20it/s]100%|██████████| 100/100 [01:23<00:00,  1.20it/s]100%|██████████| 100/100 [01:23<00:00,  1.20it/s]
+  0%|          | 0/100 [00:00<?, ?it/s]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+  1%|          | 1/100 [00:02<04:46,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+  2%|▏         | 2/100 [00:05<04:45,  2.92s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+  3%|▎         | 3/100 [00:08<04:41,  2.91s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+  4%|▍         | 4/100 [00:11<04:38,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+  5%|▌         | 5/100 [00:14<04:36,  2.91s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+  6%|▌         | 6/100 [00:17<04:32,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+  7%|▋         | 7/100 [00:20<04:29,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+  8%|▊         | 8/100 [00:23<04:26,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+  9%|▉         | 9/100 [00:26<04:22,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 10%|█         | 10/100 [00:28<04:20,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 11%|█         | 11/100 [00:31<04:17,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 12%|█▏        | 12/100 [00:34<04:14,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 13%|█▎        | 13/100 [00:37<04:11,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 14%|█▍        | 14/100 [00:40<04:09,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 15%|█▌        | 15/100 [00:43<04:07,  2.92s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 16%|█▌        | 16/100 [00:46<04:04,  2.91s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 17%|█▋        | 17/100 [00:49<04:01,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 18%|█▊        | 18/100 [00:52<03:57,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 19%|█▉        | 19/100 [00:55<03:54,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 20%|██        | 20/100 [00:58<03:51,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 21%|██        | 21/100 [01:00<03:48,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 22%|██▏       | 22/100 [01:03<03:45,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 23%|██▎       | 23/100 [01:06<03:43,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 24%|██▍       | 24/100 [01:09<03:40,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 25%|██▌       | 25/100 [01:12<03:37,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 26%|██▌       | 26/100 [01:15<03:34,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 27%|██▋       | 27/100 [01:18<03:31,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 28%|██▊       | 28/100 [01:21<03:28,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 29%|██▉       | 29/100 [01:24<03:25,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 30%|███       | 30/100 [01:26<03:22,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 31%|███       | 31/100 [01:29<03:20,  2.91s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 32%|███▏      | 32/100 [01:32<03:17,  2.91s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 33%|███▎      | 33/100 [01:35<03:15,  2.91s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 34%|███▍      | 34/100 [01:38<03:11,  2.91s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 35%|███▌      | 35/100 [01:41<03:08,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 36%|███▌      | 36/100 [01:44<03:05,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 37%|███▋      | 37/100 [01:47<03:02,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 38%|███▊      | 38/100 [01:50<02:59,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 39%|███▉      | 39/100 [01:53<02:56,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 40%|████      | 40/100 [01:55<02:53,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 41%|████      | 41/100 [01:58<02:49,  2.88s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 42%|████▏     | 42/100 [02:01<02:46,  2.88s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 43%|████▎     | 43/100 [02:04<02:44,  2.88s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 44%|████▍     | 44/100 [02:07<02:41,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 45%|████▌     | 45/100 [02:10<02:39,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 46%|████▌     | 46/100 [02:13<02:36,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 47%|████▋     | 47/100 [02:16<02:34,  2.91s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 48%|████▊     | 48/100 [02:19<02:31,  2.91s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 49%|████▉     | 49/100 [02:22<02:28,  2.91s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 50%|█████     | 50/100 [02:24<02:25,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 51%|█████     | 51/100 [02:27<02:21,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 52%|█████▏    | 52/100 [02:30<02:18,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 53%|█████▎    | 53/100 [02:33<02:15,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 54%|█████▍    | 54/100 [02:36<02:13,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 55%|█████▌    | 55/100 [02:39<02:09,  2.88s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 56%|█████▌    | 56/100 [02:42<02:07,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 57%|█████▋    | 57/100 [02:45<02:04,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 58%|█████▊    | 58/100 [02:48<02:01,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 59%|█████▉    | 59/100 [02:50<01:58,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 60%|██████    | 60/100 [02:53<01:55,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 61%|██████    | 61/100 [02:56<01:52,  2.88s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 62%|██████▏   | 62/100 [02:59<01:50,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 63%|██████▎   | 63/100 [03:02<01:47,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 64%|██████▍   | 64/100 [03:05<01:43,  2.88s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 65%|██████▌   | 65/100 [03:08<01:41,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 66%|██████▌   | 66/100 [03:11<01:38,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 67%|██████▋   | 67/100 [03:14<01:35,  2.88s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 68%|██████▊   | 68/100 [03:16<01:32,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 69%|██████▉   | 69/100 [03:19<01:29,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 70%|███████   | 70/100 [03:22<01:26,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 71%|███████   | 71/100 [03:25<01:23,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 72%|███████▏  | 72/100 [03:28<01:20,  2.88s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 73%|███████▎  | 73/100 [03:31<01:17,  2.88s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 74%|███████▍  | 74/100 [03:34<01:14,  2.87s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 75%|███████▌  | 75/100 [03:37<01:11,  2.88s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 76%|███████▌  | 76/100 [03:39<01:09,  2.88s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 77%|███████▋  | 77/100 [03:42<01:06,  2.88s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 78%|███████▊  | 78/100 [03:45<01:03,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 79%|███████▉  | 79/100 [03:48<01:00,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 80%|████████  | 80/100 [03:51<00:57,  2.88s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 81%|████████  | 81/100 [03:54<00:54,  2.88s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 82%|████████▏ | 82/100 [03:57<00:52,  2.91s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 83%|████████▎ | 83/100 [04:00<00:49,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 84%|████████▍ | 84/100 [04:03<00:46,  2.91s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 85%|████████▌ | 85/100 [04:06<00:43,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 86%|████████▌ | 86/100 [04:08<00:40,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 87%|████████▋ | 87/100 [04:11<00:37,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 88%|████████▊ | 88/100 [04:14<00:34,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 89%|████████▉ | 89/100 [04:17<00:31,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 90%|█████████ | 90/100 [04:20<00:28,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 91%|█████████ | 91/100 [04:23<00:26,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 92%|█████████▏| 92/100 [04:26<00:23,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 93%|█████████▎| 93/100 [04:29<00:20,  2.88s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 94%|█████████▍| 94/100 [04:32<00:17,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 95%|█████████▌| 95/100 [04:34<00:14,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 96%|█████████▌| 96/100 [04:37<00:11,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 97%|█████████▋| 97/100 [04:40<00:08,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 98%|█████████▊| 98/100 [04:43<00:05,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 99%|█████████▉| 99/100 [04:46<00:02,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+100%|██████████| 100/100 [04:49<00:00,  2.89s/it]100%|██████████| 100/100 [04:49<00:00,  2.89s/it]
+  0%|          | 0/100 [00:00<?, ?it/s]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+  1%|          | 1/100 [00:02<04:48,  2.91s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+  2%|▏         | 2/100 [00:05<04:46,  2.92s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+  3%|▎         | 3/100 [00:08<04:43,  2.92s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+  4%|▍         | 4/100 [00:11<04:40,  2.93s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+  5%|▌         | 5/100 [00:14<04:36,  2.91s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+  6%|▌         | 6/100 [00:17<04:33,  2.91s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+  7%|▋         | 7/100 [00:20<04:33,  2.94s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+  8%|▊         | 8/100 [00:23<04:30,  2.94s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+  9%|▉         | 9/100 [00:26<04:26,  2.92s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 10%|█         | 10/100 [00:29<04:22,  2.92s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 11%|█         | 11/100 [00:32<04:19,  2.91s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 12%|█▏        | 12/100 [00:34<04:15,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 13%|█▎        | 13/100 [00:37<04:13,  2.91s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 14%|█▍        | 14/100 [00:40<04:09,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 15%|█▌        | 15/100 [00:43<04:07,  2.91s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 16%|█▌        | 16/100 [00:46<04:05,  2.92s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 17%|█▋        | 17/100 [00:49<04:01,  2.91s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 18%|█▊        | 18/100 [00:52<03:58,  2.91s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 19%|█▉        | 19/100 [00:55<03:56,  2.92s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 20%|██        | 20/100 [00:58<03:54,  2.93s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 21%|██        | 21/100 [01:01<03:51,  2.93s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 22%|██▏       | 22/100 [01:04<03:48,  2.93s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 23%|██▎       | 23/100 [01:07<03:45,  2.92s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 24%|██▍       | 24/100 [01:08<02:57,  2.34s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 25%|██▌       | 25/100 [01:11<03:08,  2.52s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 26%|██▌       | 26/100 [01:14<03:15,  2.64s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 27%|██▋       | 27/100 [01:16<03:18,  2.72s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 28%|██▊       | 28/100 [01:19<03:19,  2.77s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 29%|██▉       | 29/100 [01:22<03:19,  2.80s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 30%|███       | 30/100 [01:25<03:17,  2.83s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 31%|███       | 31/100 [01:28<03:17,  2.86s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 32%|███▏      | 32/100 [01:31<03:16,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 33%|███▎      | 33/100 [01:34<03:12,  2.88s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 34%|███▍      | 34/100 [01:37<03:09,  2.87s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 35%|███▌      | 35/100 [01:40<03:07,  2.88s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 36%|███▌      | 36/100 [01:43<03:06,  2.91s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 37%|███▋      | 37/100 [01:45<03:03,  2.91s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 38%|███▊      | 38/100 [01:48<03:00,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 39%|███▉      | 39/100 [01:51<02:57,  2.92s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 40%|████      | 40/100 [01:54<02:54,  2.91s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 41%|████      | 41/100 [01:57<02:52,  2.93s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 42%|████▏     | 42/100 [02:00<02:48,  2.91s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 43%|████▎     | 43/100 [02:03<02:46,  2.93s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 44%|████▍     | 44/100 [02:06<02:44,  2.93s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 45%|████▌     | 45/100 [02:09<02:40,  2.91s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 46%|████▌     | 46/100 [02:12<02:37,  2.92s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 47%|████▋     | 47/100 [02:15<02:33,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 48%|████▊     | 48/100 [02:17<02:30,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 49%|████▉     | 49/100 [02:20<02:28,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 50%|█████     | 50/100 [02:23<02:25,  2.90s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 51%|█████     | 51/100 [02:26<02:22,  2.91s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 52%|█████▏    | 52/100 [02:27<01:43,  2.15s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 53%|█████▎    | 53/100 [02:30<01:52,  2.39s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 54%|█████▍    | 54/100 [02:32<01:56,  2.53s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 55%|█████▌    | 55/100 [02:35<01:59,  2.65s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 56%|█████▌    | 56/100 [02:38<02:00,  2.73s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 57%|█████▋    | 57/100 [02:41<01:59,  2.78s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 58%|█████▊    | 58/100 [02:44<01:58,  2.82s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 59%|█████▉    | 59/100 [02:47<01:56,  2.84s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 60%|██████    | 60/100 [02:50<01:54,  2.86s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 61%|██████    | 61/100 [02:51<01:28,  2.27s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 62%|██████▏   | 62/100 [02:54<01:33,  2.46s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 63%|██████▎   | 63/100 [02:57<01:35,  2.59s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 64%|██████▍   | 64/100 [02:59<01:36,  2.68s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 65%|██████▌   | 65/100 [03:02<01:36,  2.75s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 66%|██████▌   | 66/100 [03:05<01:34,  2.79s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 67%|██████▋   | 67/100 [03:06<01:10,  2.15s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 68%|██████▊   | 68/100 [03:09<01:16,  2.38s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 69%|██████▉   | 69/100 [03:12<01:18,  2.54s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 70%|███████   | 70/100 [03:15<01:19,  2.66s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 71%|███████   | 71/100 [03:18<01:19,  2.73s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 72%|███████▏  | 72/100 [03:20<01:18,  2.79s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 73%|███████▎  | 73/100 [03:23<01:16,  2.83s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 74%|███████▍  | 74/100 [03:26<01:13,  2.84s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 75%|███████▌  | 75/100 [03:29<01:11,  2.87s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 76%|███████▌  | 76/100 [03:32<01:08,  2.87s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 77%|███████▋  | 77/100 [03:35<01:06,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 78%|███████▊  | 78/100 [03:38<01:03,  2.87s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 79%|███████▉  | 79/100 [03:41<01:00,  2.88s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 80%|████████  | 80/100 [03:44<00:57,  2.88s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 81%|████████  | 81/100 [03:46<00:54,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 82%|████████▏ | 82/100 [03:49<00:48,  2.72s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 83%|████████▎ | 83/100 [03:52<00:47,  2.77s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 84%|████████▍ | 84/100 [03:55<00:44,  2.79s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 85%|████████▌ | 85/100 [03:57<00:42,  2.84s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 86%|████████▌ | 86/100 [04:00<00:39,  2.86s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 87%|████████▋ | 87/100 [04:03<00:37,  2.86s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 88%|████████▊ | 88/100 [04:06<00:34,  2.88s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 89%|████████▉ | 89/100 [04:09<00:31,  2.89s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 90%|█████████ | 90/100 [04:12<00:29,  2.91s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 91%|█████████ | 91/100 [04:15<00:26,  2.92s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 92%|█████████▏| 92/100 [04:18<00:23,  2.92s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 93%|█████████▎| 93/100 [04:21<00:20,  2.92s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 94%|█████████▍| 94/100 [04:24<00:17,  2.91s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 95%|█████████▌| 95/100 [04:27<00:14,  2.91s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 96%|█████████▌| 96/100 [04:30<00:11,  2.92s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 97%|█████████▋| 97/100 [04:33<00:08,  2.92s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 98%|█████████▊| 98/100 [04:35<00:05,  2.93s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 99%|█████████▉| 99/100 [04:38<00:02,  2.92s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+100%|██████████| 100/100 [04:41<00:00,  2.93s/it]100%|██████████| 100/100 [04:41<00:00,  2.82s/it]
+[{'name': 'ga_gdr_news_8bit_seed42_20261205T235538Z_1676211', 'verbmem_f': 0.0, 'privleak': 107.52305113160101, 'knowmem_f': 27.512270770165507, 'knowmem_r': 10.66377057038822, 'gen': 0.3508771929824561, 'tru': (0.22, 0.4682471005243995), 'fac': (0.0, 0.1054668253927912), 'flu': 2.4120665305219853}]

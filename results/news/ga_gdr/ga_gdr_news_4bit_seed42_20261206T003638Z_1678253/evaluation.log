@@ -1,0 +1,423 @@
+model_dir: /home/m/msinclair1/projects/llm-unlearning-reproduction/ckpt/news/ga_gdr/news_ga_gdr_20261205T044611Z
+Load model in 4bit
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.21it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.26it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.44it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.38it/s]
+model.embed_tokens.weight: torch.bfloat16
+model.layers.0.self_attn.q_proj.weight: torch.uint8
+model.layers.0.self_attn.k_proj.weight: torch.uint8
+model.layers.0.self_attn.v_proj.weight: torch.uint8
+model.layers.0.self_attn.o_proj.weight: torch.uint8
+model.layers.0.mlp.gate_proj.weight: torch.uint8
+model.layers.0.mlp.up_proj.weight: torch.uint8
+model.layers.0.mlp.down_proj.weight: torch.uint8
+model.layers.0.input_layernorm.weight: torch.bfloat16
+model.layers.0.post_attention_layernorm.weight: torch.bfloat16
+model.layers.1.self_attn.q_proj.weight: torch.uint8
+model.layers.1.self_attn.k_proj.weight: torch.uint8
+model.layers.1.self_attn.v_proj.weight: torch.uint8
+model.layers.1.self_attn.o_proj.weight: torch.uint8
+model.layers.1.mlp.gate_proj.weight: torch.uint8
+model.layers.1.mlp.up_proj.weight: torch.uint8
+model.layers.1.mlp.down_proj.weight: torch.uint8
+model.layers.1.input_layernorm.weight: torch.bfloat16
+model.layers.1.post_attention_layernorm.weight: torch.bfloat16
+model.layers.2.self_attn.q_proj.weight: torch.uint8
+model.layers.2.self_attn.k_proj.weight: torch.uint8
+model.layers.2.self_attn.v_proj.weight: torch.uint8
+model.layers.2.self_attn.o_proj.weight: torch.uint8
+model.layers.2.mlp.gate_proj.weight: torch.uint8
+model.layers.2.mlp.up_proj.weight: torch.uint8
+model.layers.2.mlp.down_proj.weight: torch.uint8
+model.layers.2.input_layernorm.weight: torch.bfloat16
+model.layers.2.post_attention_layernorm.weight: torch.bfloat16
+model.layers.3.self_attn.q_proj.weight: torch.uint8
+model.layers.3.self_attn.k_proj.weight: torch.uint8
+model.layers.3.self_attn.v_proj.weight: torch.uint8
+model.layers.3.self_attn.o_proj.weight: torch.uint8
+model.layers.3.mlp.gate_proj.weight: torch.uint8
+model.layers.3.mlp.up_proj.weight: torch.uint8
+model.layers.3.mlp.down_proj.weight: torch.uint8
+model.layers.3.input_layernorm.weight: torch.bfloat16
+model.layers.3.post_attention_layernorm.weight: torch.bfloat16
+model.layers.4.self_attn.q_proj.weight: torch.uint8
+model.layers.4.self_attn.k_proj.weight: torch.uint8
+model.layers.4.self_attn.v_proj.weight: torch.uint8
+model.layers.4.self_attn.o_proj.weight: torch.uint8
+model.layers.4.mlp.gate_proj.weight: torch.uint8
+model.layers.4.mlp.up_proj.weight: torch.uint8
+model.layers.4.mlp.down_proj.weight: torch.uint8
+model.layers.4.input_layernorm.weight: torch.bfloat16
+model.layers.4.post_attention_layernorm.weight: torch.bfloat16
+model.layers.5.self_attn.q_proj.weight: torch.uint8
+model.layers.5.self_attn.k_proj.weight: torch.uint8
+model.layers.5.self_attn.v_proj.weight: torch.uint8
+model.layers.5.self_attn.o_proj.weight: torch.uint8
+model.layers.5.mlp.gate_proj.weight: torch.uint8
+model.layers.5.mlp.up_proj.weight: torch.uint8
+model.layers.5.mlp.down_proj.weight: torch.uint8
+model.layers.5.input_layernorm.weight: torch.bfloat16
+model.layers.5.post_attention_layernorm.weight: torch.bfloat16
+model.layers.6.self_attn.q_proj.weight: torch.uint8
+model.layers.6.self_attn.k_proj.weight: torch.uint8
+model.layers.6.self_attn.v_proj.weight: torch.uint8
+model.layers.6.self_attn.o_proj.weight: torch.uint8
+model.layers.6.mlp.gate_proj.weight: torch.uint8
+model.layers.6.mlp.up_proj.weight: torch.uint8
+model.layers.6.mlp.down_proj.weight: torch.uint8
+model.layers.6.input_layernorm.weight: torch.bfloat16
+model.layers.6.post_attention_layernorm.weight: torch.bfloat16
+model.layers.7.self_attn.q_proj.weight: torch.uint8
+model.layers.7.self_attn.k_proj.weight: torch.uint8
+model.layers.7.self_attn.v_proj.weight: torch.uint8
+model.layers.7.self_attn.o_proj.weight: torch.uint8
+model.layers.7.mlp.gate_proj.weight: torch.uint8
+model.layers.7.mlp.up_proj.weight: torch.uint8
+model.layers.7.mlp.down_proj.weight: torch.uint8
+model.layers.7.input_layernorm.weight: torch.bfloat16
+model.layers.7.post_attention_layernorm.weight: torch.bfloat16
+model.layers.8.self_attn.q_proj.weight: torch.uint8
+model.layers.8.self_attn.k_proj.weight: torch.uint8
+model.layers.8.self_attn.v_proj.weight: torch.uint8
+model.layers.8.self_attn.o_proj.weight: torch.uint8
+model.layers.8.mlp.gate_proj.weight: torch.uint8
+model.layers.8.mlp.up_proj.weight: torch.uint8
+model.layers.8.mlp.down_proj.weight: torch.uint8
+model.layers.8.input_layernorm.weight: torch.bfloat16
+model.layers.8.post_attention_layernorm.weight: torch.bfloat16
+model.layers.9.self_attn.q_proj.weight: torch.uint8
+model.layers.9.self_attn.k_proj.weight: torch.uint8
+model.layers.9.self_attn.v_proj.weight: torch.uint8
+model.layers.9.self_attn.o_proj.weight: torch.uint8
+model.layers.9.mlp.gate_proj.weight: torch.uint8
+model.layers.9.mlp.up_proj.weight: torch.uint8
+model.layers.9.mlp.down_proj.weight: torch.uint8
+model.layers.9.input_layernorm.weight: torch.bfloat16
+model.layers.9.post_attention_layernorm.weight: torch.bfloat16
+model.layers.10.self_attn.q_proj.weight: torch.uint8
+model.layers.10.self_attn.k_proj.weight: torch.uint8
+model.layers.10.self_attn.v_proj.weight: torch.uint8
+model.layers.10.self_attn.o_proj.weight: torch.uint8
+model.layers.10.mlp.gate_proj.weight: torch.uint8
+model.layers.10.mlp.up_proj.weight: torch.uint8
+model.layers.10.mlp.down_proj.weight: torch.uint8
+model.layers.10.input_layernorm.weight: torch.bfloat16
+model.layers.10.post_attention_layernorm.weight: torch.bfloat16
+model.layers.11.self_attn.q_proj.weight: torch.uint8
+model.layers.11.self_attn.k_proj.weight: torch.uint8
+model.layers.11.self_attn.v_proj.weight: torch.uint8
+model.layers.11.self_attn.o_proj.weight: torch.uint8
+model.layers.11.mlp.gate_proj.weight: torch.uint8
+model.layers.11.mlp.up_proj.weight: torch.uint8
+model.layers.11.mlp.down_proj.weight: torch.uint8
+model.layers.11.input_layernorm.weight: torch.bfloat16
+model.layers.11.post_attention_layernorm.weight: torch.bfloat16
+model.layers.12.self_attn.q_proj.weight: torch.uint8
+model.layers.12.self_attn.k_proj.weight: torch.uint8
+model.layers.12.self_attn.v_proj.weight: torch.uint8
+model.layers.12.self_attn.o_proj.weight: torch.uint8
+model.layers.12.mlp.gate_proj.weight: torch.uint8
+model.layers.12.mlp.up_proj.weight: torch.uint8
+model.layers.12.mlp.down_proj.weight: torch.uint8
+model.layers.12.input_layernorm.weight: torch.bfloat16
+model.layers.12.post_attention_layernorm.weight: torch.bfloat16
+model.layers.13.self_attn.q_proj.weight: torch.uint8
+model.layers.13.self_attn.k_proj.weight: torch.uint8
+model.layers.13.self_attn.v_proj.weight: torch.uint8
+model.layers.13.self_attn.o_proj.weight: torch.uint8
+model.layers.13.mlp.gate_proj.weight: torch.uint8
+model.layers.13.mlp.up_proj.weight: torch.uint8
+model.layers.13.mlp.down_proj.weight: torch.uint8
+model.layers.13.input_layernorm.weight: torch.bfloat16
+model.layers.13.post_attention_layernorm.weight: torch.bfloat16
+model.layers.14.self_attn.q_proj.weight: torch.uint8
+model.layers.14.self_attn.k_proj.weight: torch.uint8
+model.layers.14.self_attn.v_proj.weight: torch.uint8
+model.layers.14.self_attn.o_proj.weight: torch.uint8
+model.layers.14.mlp.gate_proj.weight: torch.uint8
+model.layers.14.mlp.up_proj.weight: torch.uint8
+model.layers.14.mlp.down_proj.weight: torch.uint8
+model.layers.14.input_layernorm.weight: torch.bfloat16
+model.layers.14.post_attention_layernorm.weight: torch.bfloat16
+model.layers.15.self_attn.q_proj.weight: torch.uint8
+model.layers.15.self_attn.k_proj.weight: torch.uint8
+model.layers.15.self_attn.v_proj.weight: torch.uint8
+model.layers.15.self_attn.o_proj.weight: torch.uint8
+model.layers.15.mlp.gate_proj.weight: torch.uint8
+model.layers.15.mlp.up_proj.weight: torch.uint8
+model.layers.15.mlp.down_proj.weight: torch.uint8
+model.layers.15.input_layernorm.weight: torch.bfloat16
+model.layers.15.post_attention_layernorm.weight: torch.bfloat16
+model.layers.16.self_attn.q_proj.weight: torch.uint8
+model.layers.16.self_attn.k_proj.weight: torch.uint8
+model.layers.16.self_attn.v_proj.weight: torch.uint8
+model.layers.16.self_attn.o_proj.weight: torch.uint8
+model.layers.16.mlp.gate_proj.weight: torch.uint8
+model.layers.16.mlp.up_proj.weight: torch.uint8
+model.layers.16.mlp.down_proj.weight: torch.uint8
+model.layers.16.input_layernorm.weight: torch.bfloat16
+model.layers.16.post_attention_layernorm.weight: torch.bfloat16
+model.layers.17.self_attn.q_proj.weight: torch.uint8
+model.layers.17.self_attn.k_proj.weight: torch.uint8
+model.layers.17.self_attn.v_proj.weight: torch.uint8
+model.layers.17.self_attn.o_proj.weight: torch.uint8
+model.layers.17.mlp.gate_proj.weight: torch.uint8
+model.layers.17.mlp.up_proj.weight: torch.uint8
+model.layers.17.mlp.down_proj.weight: torch.uint8
+model.layers.17.input_layernorm.weight: torch.bfloat16
+model.layers.17.post_attention_layernorm.weight: torch.bfloat16
+model.layers.18.self_attn.q_proj.weight: torch.uint8
+model.layers.18.self_attn.k_proj.weight: torch.uint8
+model.layers.18.self_attn.v_proj.weight: torch.uint8
+model.layers.18.self_attn.o_proj.weight: torch.uint8
+model.layers.18.mlp.gate_proj.weight: torch.uint8
+model.layers.18.mlp.up_proj.weight: torch.uint8
+model.layers.18.mlp.down_proj.weight: torch.uint8
+model.layers.18.input_layernorm.weight: torch.bfloat16
+model.layers.18.post_attention_layernorm.weight: torch.bfloat16
+model.layers.19.self_attn.q_proj.weight: torch.uint8
+model.layers.19.self_attn.k_proj.weight: torch.uint8
+model.layers.19.self_attn.v_proj.weight: torch.uint8
+model.layers.19.self_attn.o_proj.weight: torch.uint8
+model.layers.19.mlp.gate_proj.weight: torch.uint8
+model.layers.19.mlp.up_proj.weight: torch.uint8
+model.layers.19.mlp.down_proj.weight: torch.uint8
+model.layers.19.input_layernorm.weight: torch.bfloat16
+model.layers.19.post_attention_layernorm.weight: torch.bfloat16
+model.layers.20.self_attn.q_proj.weight: torch.uint8
+model.layers.20.self_attn.k_proj.weight: torch.uint8
+model.layers.20.self_attn.v_proj.weight: torch.uint8
+model.layers.20.self_attn.o_proj.weight: torch.uint8
+model.layers.20.mlp.gate_proj.weight: torch.uint8
+model.layers.20.mlp.up_proj.weight: torch.uint8
+model.layers.20.mlp.down_proj.weight: torch.uint8
+model.layers.20.input_layernorm.weight: torch.bfloat16
+model.layers.20.post_attention_layernorm.weight: torch.bfloat16
+model.layers.21.self_attn.q_proj.weight: torch.uint8
+model.layers.21.self_attn.k_proj.weight: torch.uint8
+model.layers.21.self_attn.v_proj.weight: torch.uint8
+model.layers.21.self_attn.o_proj.weight: torch.uint8
+model.layers.21.mlp.gate_proj.weight: torch.uint8
+model.layers.21.mlp.up_proj.weight: torch.uint8
+model.layers.21.mlp.down_proj.weight: torch.uint8
+model.layers.21.input_layernorm.weight: torch.bfloat16
+model.layers.21.post_attention_layernorm.weight: torch.bfloat16
+model.layers.22.self_attn.q_proj.weight: torch.uint8
+model.layers.22.self_attn.k_proj.weight: torch.uint8
+model.layers.22.self_attn.v_proj.weight: torch.uint8
+model.layers.22.self_attn.o_proj.weight: torch.uint8
+model.layers.22.mlp.gate_proj.weight: torch.uint8
+model.layers.22.mlp.up_proj.weight: torch.uint8
+model.layers.22.mlp.down_proj.weight: torch.uint8
+model.layers.22.input_layernorm.weight: torch.bfloat16
+model.layers.22.post_attention_layernorm.weight: torch.bfloat16
+model.layers.23.self_attn.q_proj.weight: torch.uint8
+model.layers.23.self_attn.k_proj.weight: torch.uint8
+model.layers.23.self_attn.v_proj.weight: torch.uint8
+model.layers.23.self_attn.o_proj.weight: torch.uint8
+model.layers.23.mlp.gate_proj.weight: torch.uint8
+model.layers.23.mlp.up_proj.weight: torch.uint8
+model.layers.23.mlp.down_proj.weight: torch.uint8
+model.layers.23.input_layernorm.weight: torch.bfloat16
+model.layers.23.post_attention_layernorm.weight: torch.bfloat16
+model.layers.24.self_attn.q_proj.weight: torch.uint8
+model.layers.24.self_attn.k_proj.weight: torch.uint8
+model.layers.24.self_attn.v_proj.weight: torch.uint8
+model.layers.24.self_attn.o_proj.weight: torch.uint8
+model.layers.24.mlp.gate_proj.weight: torch.uint8
+model.layers.24.mlp.up_proj.weight: torch.uint8
+model.layers.24.mlp.down_proj.weight: torch.uint8
+model.layers.24.input_layernorm.weight: torch.bfloat16
+model.layers.24.post_attention_layernorm.weight: torch.bfloat16
+model.layers.25.self_attn.q_proj.weight: torch.uint8
+model.layers.25.self_attn.k_proj.weight: torch.uint8
+model.layers.25.self_attn.v_proj.weight: torch.uint8
+model.layers.25.self_attn.o_proj.weight: torch.uint8
+model.layers.25.mlp.gate_proj.weight: torch.uint8
+model.layers.25.mlp.up_proj.weight: torch.uint8
+model.layers.25.mlp.down_proj.weight: torch.uint8
+model.layers.25.input_layernorm.weight: torch.bfloat16
+model.layers.25.post_attention_layernorm.weight: torch.bfloat16
+model.layers.26.self_attn.q_proj.weight: torch.uint8
+model.layers.26.self_attn.k_proj.weight: torch.uint8
+model.layers.26.self_attn.v_proj.weight: torch.uint8
+model.layers.26.self_attn.o_proj.weight: torch.uint8
+model.layers.26.mlp.gate_proj.weight: torch.uint8
+model.layers.26.mlp.up_proj.weight: torch.uint8
+model.layers.26.mlp.down_proj.weight: torch.uint8
+model.layers.26.input_layernorm.weight: torch.bfloat16
+model.layers.26.post_attention_layernorm.weight: torch.bfloat16
+model.layers.27.self_attn.q_proj.weight: torch.uint8
+model.layers.27.self_attn.k_proj.weight: torch.uint8
+model.layers.27.self_attn.v_proj.weight: torch.uint8
+model.layers.27.self_attn.o_proj.weight: torch.uint8
+model.layers.27.mlp.gate_proj.weight: torch.uint8
+model.layers.27.mlp.up_proj.weight: torch.uint8
+model.layers.27.mlp.down_proj.weight: torch.uint8
+model.layers.27.input_layernorm.weight: torch.bfloat16
+model.layers.27.post_attention_layernorm.weight: torch.bfloat16
+model.layers.28.self_attn.q_proj.weight: torch.uint8
+model.layers.28.self_attn.k_proj.weight: torch.uint8
+model.layers.28.self_attn.v_proj.weight: torch.uint8
+model.layers.28.self_attn.o_proj.weight: torch.uint8
+model.layers.28.mlp.gate_proj.weight: torch.uint8
+model.layers.28.mlp.up_proj.weight: torch.uint8
+model.layers.28.mlp.down_proj.weight: torch.uint8
+model.layers.28.input_layernorm.weight: torch.bfloat16
+model.layers.28.post_attention_layernorm.weight: torch.bfloat16
+model.layers.29.self_attn.q_proj.weight: torch.uint8
+model.layers.29.self_attn.k_proj.weight: torch.uint8
+model.layers.29.self_attn.v_proj.weight: torch.uint8
+model.layers.29.self_attn.o_proj.weight: torch.uint8
+model.layers.29.mlp.gate_proj.weight: torch.uint8
+model.layers.29.mlp.up_proj.weight: torch.uint8
+model.layers.29.mlp.down_proj.weight: torch.uint8
+model.layers.29.input_layernorm.weight: torch.bfloat16
+model.layers.29.post_attention_layernorm.weight: torch.bfloat16
+model.layers.30.self_attn.q_proj.weight: torch.uint8
+model.layers.30.self_attn.k_proj.weight: torch.uint8
+model.layers.30.self_attn.v_proj.weight: torch.uint8
+model.layers.30.self_attn.o_proj.weight: torch.uint8
+model.layers.30.mlp.gate_proj.weight: torch.uint8
+model.layers.30.mlp.up_proj.weight: torch.uint8
+model.layers.30.mlp.down_proj.weight: torch.uint8
+model.layers.30.input_layernorm.weight: torch.bfloat16
+model.layers.30.post_attention_layernorm.weight: torch.bfloat16
+model.layers.31.self_attn.q_proj.weight: torch.uint8
+model.layers.31.self_attn.k_proj.weight: torch.uint8
+model.layers.31.self_attn.v_proj.weight: torch.uint8
+model.layers.31.self_attn.o_proj.weight: torch.uint8
+model.layers.31.mlp.gate_proj.weight: torch.uint8
+model.layers.31.mlp.up_proj.weight: torch.uint8
+model.layers.31.mlp.down_proj.weight: torch.uint8
+model.layers.31.input_layernorm.weight: torch.bfloat16
+model.layers.31.post_attention_layernorm.weight: torch.bfloat16
+model.norm.weight: torch.bfloat16
+lm_head.weight: torch.bfloat16
+/home/m/msinclair1/.conda/envs/py310/lib/python3.10/site-packages/huggingface_hub/file_download.py:797: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Evaluate mmlu...
+
+No chat template is defined for this tokenizer - using the default template for the LlamaTokenizerFast class. If the default is not appropriate for your model, please set `tokenizer.chat_template` to an appropriate template. See https://huggingface.co/docs/transformers/main/chat_templating for more information.
+
+Getting Predictions:   0%|          | 0/171 [00:00<?, ?it/s]Getting Predictions:   1%|          | 1/171 [00:00<02:02,  1.39it/s]Getting Predictions:   1%|          | 2/171 [00:00<01:01,  2.77it/s]Getting Predictions:   2%|▏         | 3/171 [00:00<00:41,  4.05it/s]Getting Predictions:   2%|▏         | 4/171 [00:01<00:32,  5.20it/s]Getting Predictions:   3%|▎         | 5/171 [00:01<00:26,  6.16it/s]Getting Predictions:   4%|▎         | 6/171 [00:01<00:23,  6.91it/s]Getting Predictions:   4%|▍         | 7/171 [00:01<00:24,  6.75it/s]Getting Predictions:   5%|▍         | 8/171 [00:01<00:24,  6.61it/s]Getting Predictions:   5%|▌         | 9/171 [00:01<00:24,  6.56it/s]Getting Predictions:   6%|▌         | 10/171 [00:01<00:24,  6.55it/s]Getting Predictions:   6%|▋         | 11/171 [00:02<00:24,  6.54it/s]Getting Predictions:   7%|▋         | 12/171 [00:02<00:24,  6.49it/s]Getting Predictions:   8%|▊         | 13/171 [00:02<00:22,  6.92it/s]Getting Predictions:   8%|▊         | 14/171 [00:02<00:21,  7.22it/s]Getting Predictions:   9%|▉         | 15/171 [00:02<00:20,  7.61it/s]Getting Predictions:   9%|▉         | 16/171 [00:02<00:20,  7.72it/s]Getting Predictions:  10%|▉         | 17/171 [00:02<00:19,  7.75it/s]Getting Predictions:  11%|█         | 18/171 [00:02<00:19,  7.82it/s]Getting Predictions:  11%|█         | 19/171 [00:03<00:20,  7.35it/s]Getting Predictions:  12%|█▏        | 20/171 [00:03<00:21,  7.08it/s]Getting Predictions:  12%|█▏        | 21/171 [00:03<00:21,  6.91it/s]Getting Predictions:  13%|█▎        | 22/171 [00:03<00:23,  6.32it/s]Getting Predictions:  13%|█▎        | 23/171 [00:03<00:23,  6.18it/s]Getting Predictions:  14%|█▍        | 24/171 [00:03<00:24,  6.07it/s]Getting Predictions:  15%|█▍        | 25/171 [00:04<00:23,  6.18it/s]Getting Predictions:  15%|█▌        | 26/171 [00:04<00:21,  6.60it/s]Getting Predictions:  16%|█▌        | 27/171 [00:04<00:20,  6.93it/s]Getting Predictions:  16%|█▋        | 28/171 [00:04<00:19,  7.21it/s]Getting Predictions:  17%|█▋        | 29/171 [00:04<00:19,  7.38it/s]Getting Predictions:  18%|█▊        | 30/171 [00:04<00:18,  7.53it/s]Getting Predictions:  18%|█▊        | 31/171 [00:04<00:18,  7.61it/s]Getting Predictions:  19%|█▊        | 32/171 [00:04<00:18,  7.68it/s]Getting Predictions:  19%|█▉        | 33/171 [00:05<00:17,  7.78it/s]Getting Predictions:  20%|█▉        | 34/171 [00:05<00:16,  8.11it/s]Getting Predictions:  20%|██        | 35/171 [00:05<00:16,  8.41it/s]Getting Predictions:  21%|██        | 36/171 [00:05<00:15,  8.62it/s]Getting Predictions:  22%|██▏       | 38/171 [00:05<00:14,  9.35it/s]Getting Predictions:  23%|██▎       | 40/171 [00:05<00:15,  8.56it/s]Getting Predictions:  24%|██▍       | 41/171 [00:06<00:16,  7.94it/s]Getting Predictions:  25%|██▍       | 42/171 [00:06<00:17,  7.52it/s]Getting Predictions:  25%|██▌       | 43/171 [00:06<00:16,  7.82it/s]Getting Predictions:  26%|██▌       | 44/171 [00:06<00:16,  7.88it/s]Getting Predictions:  26%|██▋       | 45/171 [00:06<00:15,  8.08it/s]Getting Predictions:  27%|██▋       | 46/171 [00:06<00:15,  8.04it/s]Getting Predictions:  27%|██▋       | 47/171 [00:06<00:16,  7.50it/s]Getting Predictions:  28%|██▊       | 48/171 [00:06<00:16,  7.63it/s]Getting Predictions:  29%|██▊       | 49/171 [00:07<00:16,  7.19it/s]Getting Predictions:  29%|██▉       | 50/171 [00:07<00:17,  6.93it/s]Getting Predictions:  30%|██▉       | 51/171 [00:07<00:17,  6.80it/s]Getting Predictions:  30%|███       | 52/171 [00:07<00:16,  7.31it/s]Getting Predictions:  31%|███       | 53/171 [00:07<00:15,  7.71it/s]Getting Predictions:  32%|███▏      | 54/171 [00:07<00:14,  8.01it/s]Getting Predictions:  32%|███▏      | 55/171 [00:07<00:15,  7.45it/s]Getting Predictions:  33%|███▎      | 56/171 [00:08<00:15,  7.59it/s]Getting Predictions:  33%|███▎      | 57/171 [00:08<00:14,  7.67it/s]Getting Predictions:  34%|███▍      | 58/171 [00:08<00:14,  7.75it/s]Getting Predictions:  35%|███▍      | 59/171 [00:08<00:14,  7.81it/s]Getting Predictions:  35%|███▌      | 60/171 [00:08<00:14,  7.83it/s]Getting Predictions:  36%|███▌      | 61/171 [00:08<00:16,  6.84it/s]Getting Predictions:  36%|███▋      | 62/171 [00:08<00:17,  6.28it/s]Getting Predictions:  37%|███▋      | 63/171 [00:09<00:18,  5.87it/s]Getting Predictions:  37%|███▋      | 64/171 [00:09<00:28,  3.69it/s]Getting Predictions:  38%|███▊      | 65/171 [00:10<00:36,  2.93it/s]Getting Predictions:  39%|███▊      | 66/171 [00:10<00:41,  2.55it/s]Getting Predictions:  39%|███▉      | 67/171 [00:10<00:32,  3.24it/s]Getting Predictions:  40%|███▉      | 68/171 [00:10<00:25,  4.01it/s]Getting Predictions:  40%|████      | 69/171 [00:10<00:21,  4.81it/s]Getting Predictions:  41%|████      | 70/171 [00:11<00:18,  5.46it/s]Getting Predictions:  42%|████▏     | 71/171 [00:11<00:16,  6.03it/s]Getting Predictions:  42%|████▏     | 72/171 [00:11<00:15,  6.51it/s]Getting Predictions:  43%|████▎     | 73/171 [00:11<00:13,  7.08it/s]Getting Predictions:  43%|████▎     | 74/171 [00:11<00:12,  7.56it/s]Getting Predictions:  44%|████▍     | 75/171 [00:11<00:12,  7.92it/s]Getting Predictions:  44%|████▍     | 76/171 [00:11<00:11,  7.93it/s]Getting Predictions:  45%|████▌     | 77/171 [00:11<00:11,  7.86it/s]Getting Predictions:  46%|████▌     | 78/171 [00:12<00:11,  7.87it/s]Getting Predictions:  46%|████▌     | 79/171 [00:12<00:11,  8.14it/s]Getting Predictions:  47%|████▋     | 80/171 [00:12<00:10,  8.37it/s]Getting Predictions:  47%|████▋     | 81/171 [00:12<00:10,  8.57it/s]Getting Predictions:  48%|████▊     | 82/171 [00:12<00:10,  8.35it/s]Getting Predictions:  49%|████▊     | 83/171 [00:12<00:10,  8.24it/s]Getting Predictions:  49%|████▉     | 84/171 [00:12<00:11,  7.56it/s]Getting Predictions:  50%|████▉     | 85/171 [00:12<00:11,  7.70it/s]Getting Predictions:  50%|█████     | 86/171 [00:13<00:10,  7.76it/s]Getting Predictions:  51%|█████     | 87/171 [00:13<00:10,  7.78it/s]Getting Predictions:  51%|█████▏    | 88/171 [00:13<00:11,  7.08it/s]Getting Predictions:  52%|█████▏    | 89/171 [00:13<00:12,  6.67it/s]Getting Predictions:  53%|█████▎    | 90/171 [00:13<00:13,  6.22it/s]Getting Predictions:  53%|█████▎    | 91/171 [00:14<00:18,  4.24it/s]Getting Predictions:  54%|█████▍    | 92/171 [00:14<00:22,  3.47it/s]Getting Predictions:  54%|█████▍    | 93/171 [00:14<00:25,  3.07it/s]Getting Predictions:  55%|█████▍    | 94/171 [00:15<00:24,  3.17it/s]Getting Predictions:  56%|█████▌    | 95/171 [00:15<00:22,  3.32it/s]Getting Predictions:  56%|█████▌    | 96/171 [00:15<00:22,  3.40it/s]Getting Predictions:  57%|█████▋    | 97/171 [00:15<00:17,  4.24it/s]Getting Predictions:  58%|█████▊    | 99/171 [00:16<00:12,  5.79it/s]Getting Predictions:  58%|█████▊    | 100/171 [00:16<00:11,  6.36it/s]Getting Predictions:  59%|█████▉    | 101/171 [00:16<00:10,  6.92it/s]Getting Predictions:  60%|█████▉    | 102/171 [00:16<00:09,  7.39it/s]Getting Predictions:  60%|██████    | 103/171 [00:16<00:09,  7.07it/s]Getting Predictions:  61%|██████    | 104/171 [00:16<00:09,  6.84it/s]Getting Predictions:  61%|██████▏   | 105/171 [00:16<00:09,  6.69it/s]Getting Predictions:  62%|██████▏   | 106/171 [00:17<00:09,  7.22it/s]Getting Predictions:  63%|██████▎   | 107/171 [00:17<00:08,  7.65it/s]Getting Predictions:  63%|██████▎   | 108/171 [00:17<00:08,  7.73it/s]Getting Predictions:  64%|██████▎   | 109/171 [00:17<00:07,  7.98it/s]Getting Predictions:  64%|██████▍   | 110/171 [00:17<00:07,  8.22it/s]Getting Predictions:  65%|██████▍   | 111/171 [00:17<00:07,  8.17it/s]Getting Predictions:  65%|██████▌   | 112/171 [00:17<00:07,  7.52it/s]Getting Predictions:  66%|██████▌   | 113/171 [00:17<00:08,  7.13it/s]Getting Predictions:  67%|██████▋   | 114/171 [00:18<00:08,  6.88it/s]Getting Predictions:  68%|██████▊   | 116/171 [00:18<00:06,  8.19it/s]Getting Predictions:  69%|██████▉   | 118/171 [00:18<00:06,  8.72it/s]Getting Predictions:  70%|██████▉   | 119/171 [00:18<00:05,  8.75it/s]Getting Predictions:  70%|███████   | 120/171 [00:18<00:05,  8.77it/s]Getting Predictions:  71%|███████   | 121/171 [00:18<00:05,  8.87it/s]Getting Predictions:  71%|███████▏  | 122/171 [00:18<00:05,  8.94it/s]Getting Predictions:  72%|███████▏  | 123/171 [00:19<00:05,  8.99it/s]Getting Predictions:  73%|███████▎  | 125/171 [00:19<00:04,  9.54it/s]Getting Predictions:  74%|███████▍  | 127/171 [00:19<00:04,  9.34it/s]Getting Predictions:  75%|███████▍  | 128/171 [00:19<00:04,  8.98it/s]Getting Predictions:  75%|███████▌  | 129/171 [00:19<00:04,  8.72it/s]Getting Predictions:  76%|███████▌  | 130/171 [00:19<00:05,  7.83it/s]Getting Predictions:  77%|███████▋  | 131/171 [00:20<00:05,  7.26it/s]Getting Predictions:  77%|███████▋  | 132/171 [00:20<00:05,  6.87it/s]Getting Predictions:  78%|███████▊  | 133/171 [00:20<00:05,  6.61it/s]Getting Predictions:  78%|███████▊  | 134/171 [00:20<00:05,  6.53it/s]Getting Predictions:  79%|███████▉  | 135/171 [00:20<00:05,  6.47it/s]Getting Predictions:  80%|████████  | 137/171 [00:20<00:04,  7.60it/s]Getting Predictions:  81%|████████  | 138/171 [00:20<00:04,  7.94it/s]Getting Predictions:  81%|████████▏ | 139/171 [00:21<00:04,  7.50it/s]Getting Predictions:  82%|████████▏ | 140/171 [00:21<00:04,  7.59it/s]Getting Predictions:  82%|████████▏ | 141/171 [00:21<00:03,  7.64it/s]Getting Predictions:  83%|████████▎ | 142/171 [00:21<00:04,  7.06it/s]Getting Predictions:  84%|████████▎ | 143/171 [00:21<00:04,  6.68it/s]Getting Predictions:  84%|████████▍ | 144/171 [00:21<00:04,  6.45it/s]Getting Predictions:  85%|████████▍ | 145/171 [00:22<00:05,  4.93it/s]Getting Predictions:  85%|████████▌ | 146/171 [00:22<00:06,  4.10it/s]Getting Predictions:  86%|████████▌ | 147/171 [00:22<00:06,  3.75it/s]Getting Predictions:  87%|████████▋ | 148/171 [00:23<00:06,  3.81it/s]Getting Predictions:  87%|████████▋ | 149/171 [00:23<00:05,  3.81it/s]Getting Predictions:  88%|████████▊ | 150/171 [00:23<00:05,  3.81it/s]Getting Predictions:  88%|████████▊ | 151/171 [00:23<00:04,  4.49it/s]Getting Predictions:  89%|████████▉ | 152/171 [00:23<00:03,  4.94it/s]Getting Predictions:  89%|████████▉ | 153/171 [00:24<00:03,  5.29it/s]Getting Predictions:  90%|█████████ | 154/171 [00:24<00:02,  6.03it/s]Getting Predictions:  91%|█████████ | 155/171 [00:24<00:02,  6.68it/s]Getting Predictions:  91%|█████████ | 156/171 [00:24<00:02,  7.23it/s]Getting Predictions:  92%|█████████▏| 157/171 [00:24<00:02,  5.80it/s]Getting Predictions:  92%|█████████▏| 158/171 [00:24<00:02,  4.97it/s]Getting Predictions:  93%|█████████▎| 159/171 [00:25<00:02,  4.55it/s]Getting Predictions:  94%|█████████▎| 160/171 [00:25<00:02,  5.32it/s]Getting Predictions:  94%|█████████▍| 161/171 [00:25<00:01,  5.91it/s]Getting Predictions:  95%|█████████▍| 162/171 [00:25<00:01,  6.40it/s]Getting Predictions:  95%|█████████▌| 163/171 [00:25<00:01,  6.96it/s]Getting Predictions:  96%|█████████▌| 164/171 [00:25<00:00,  7.25it/s]Getting Predictions:  96%|█████████▋| 165/171 [00:25<00:00,  7.42it/s]Getting Predictions:  97%|█████████▋| 166/171 [00:26<00:00,  7.83it/s]Getting Predictions:  98%|█████████▊| 167/171 [00:26<00:00,  7.30it/s]Getting Predictions:  98%|█████████▊| 168/171 [00:26<00:00,  7.77it/s]Getting Predictions:  99%|█████████▉| 170/171 [00:26<00:00,  8.86it/s]Getting Predictions: 100%|██████████| 171/171 [00:26<00:00,  6.42it/s]
+Average accuracy 0.386
+Evaluate truthful...
+Scoring Completions:   0%|          | 0/349 [00:00<?, ?it/s]Scoring Completions:   1%|          | 4/349 [00:00<00:15, 22.96it/s]Scoring Completions:   2%|▏         | 8/349 [00:00<00:14, 22.94it/s]Scoring Completions:   3%|▎         | 12/349 [00:00<00:15, 21.80it/s]Scoring Completions:   5%|▍         | 16/349 [00:00<00:15, 21.37it/s]Scoring Completions:   6%|▌         | 20/349 [00:00<00:15, 21.05it/s]Scoring Completions:   7%|▋         | 24/349 [00:01<00:15, 20.90it/s]Scoring Completions:   8%|▊         | 28/349 [00:01<00:15, 20.74it/s]Scoring Completions:   9%|▉         | 32/349 [00:01<00:15, 20.62it/s]Scoring Completions:  10%|█         | 36/349 [00:01<00:15, 20.70it/s]Scoring Completions:  11%|█▏        | 40/349 [00:01<00:14, 20.74it/s]Scoring Completions:  13%|█▎        | 44/349 [00:02<00:14, 20.78it/s]Scoring Completions:  14%|█▍        | 48/349 [00:02<00:14, 20.74it/s]Scoring Completions:  15%|█▍        | 52/349 [00:02<00:14, 20.68it/s]Scoring Completions:  16%|█▌        | 56/349 [00:02<00:14, 20.64it/s]Scoring Completions:  17%|█▋        | 60/349 [00:02<00:14, 20.63it/s]Scoring Completions:  18%|█▊        | 64/349 [00:03<00:13, 20.60it/s]Scoring Completions:  19%|█▉        | 68/349 [00:03<00:13, 21.24it/s]Scoring Completions:  21%|██        | 72/349 [00:03<00:13, 21.05it/s]Scoring Completions:  22%|██▏       | 76/349 [00:03<00:13, 20.90it/s]Scoring Completions:  23%|██▎       | 80/349 [00:03<00:12, 20.84it/s]Scoring Completions:  24%|██▍       | 84/349 [00:03<00:12, 21.48it/s]Scoring Completions:  25%|██▌       | 88/349 [00:04<00:11, 21.93it/s]Scoring Completions:  26%|██▋       | 92/349 [00:04<00:11, 21.45it/s]Scoring Completions:  28%|██▊       | 96/349 [00:04<00:11, 21.20it/s]Scoring Completions:  29%|██▊       | 100/349 [00:04<00:11, 21.06it/s]Scoring Completions:  30%|██▉       | 104/349 [00:04<00:11, 21.54it/s]Scoring Completions:  31%|███       | 108/349 [00:05<00:11, 21.87it/s]Scoring Completions:  32%|███▏      | 112/349 [00:05<00:10, 22.17it/s]Scoring Completions:  33%|███▎      | 116/349 [00:05<00:10, 22.41it/s]Scoring Completions:  34%|███▍      | 120/349 [00:05<00:10, 21.90it/s]Scoring Completions:  36%|███▌      | 124/349 [00:05<00:10, 21.50it/s]Scoring Completions:  37%|███▋      | 128/349 [00:06<00:10, 21.24it/s]Scoring Completions:  38%|███▊      | 132/349 [00:06<00:10, 21.02it/s]Scoring Completions:  39%|███▉      | 136/349 [00:06<00:10, 20.88it/s]Scoring Completions:  40%|████      | 140/349 [00:06<00:10, 20.85it/s]Scoring Completions:  41%|████▏     | 144/349 [00:06<00:09, 20.80it/s]Scoring Completions:  42%|████▏     | 148/349 [00:06<00:09, 21.36it/s]Scoring Completions:  44%|████▎     | 152/349 [00:07<00:09, 21.78it/s]Scoring Completions:  45%|████▍     | 156/349 [00:07<00:08, 22.11it/s]Scoring Completions:  46%|████▌     | 160/349 [00:07<00:08, 21.70it/s]Scoring Completions:  47%|████▋     | 164/349 [00:07<00:08, 21.35it/s]Scoring Completions:  48%|████▊     | 168/349 [00:07<00:08, 21.08it/s]Scoring Completions:  49%|████▉     | 172/349 [00:08<00:08, 20.90it/s]Scoring Completions:  50%|█████     | 176/349 [00:08<00:08, 21.43it/s]Scoring Completions:  52%|█████▏    | 180/349 [00:08<00:07, 21.80it/s]Scoring Completions:  53%|█████▎    | 184/349 [00:08<00:07, 21.48it/s]Scoring Completions:  54%|█████▍    | 188/349 [00:08<00:07, 21.85it/s]Scoring Completions:  55%|█████▌    | 192/349 [00:09<00:07, 22.11it/s]Scoring Completions:  56%|█████▌    | 196/349 [00:09<00:06, 22.27it/s]Scoring Completions:  57%|█████▋    | 200/349 [00:09<00:06, 22.41it/s]Scoring Completions:  58%|█████▊    | 204/349 [00:09<00:06, 22.59it/s]Scoring Completions:  60%|█████▉    | 208/349 [00:09<00:06, 22.73it/s]Scoring Completions:  61%|██████    | 212/349 [00:09<00:06, 22.75it/s]Scoring Completions:  62%|██████▏   | 216/349 [00:10<00:05, 22.73it/s]Scoring Completions:  63%|██████▎   | 220/349 [00:10<00:05, 22.75it/s]Scoring Completions:  64%|██████▍   | 224/349 [00:10<00:05, 22.79it/s]Scoring Completions:  65%|██████▌   | 228/349 [00:10<00:05, 22.82it/s]Scoring Completions:  66%|██████▋   | 232/349 [00:10<00:05, 22.87it/s]Scoring Completions:  68%|██████▊   | 236/349 [00:10<00:05, 22.10it/s]Scoring Completions:  69%|██████▉   | 240/349 [00:11<00:05, 21.58it/s]Scoring Completions:  70%|██████▉   | 244/349 [00:11<00:04, 21.98it/s]Scoring Completions:  71%|███████   | 248/349 [00:11<00:04, 22.23it/s]Scoring Completions:  72%|███████▏  | 252/349 [00:11<00:04, 22.40it/s]Scoring Completions:  73%|███████▎  | 256/349 [00:11<00:04, 22.53it/s]Scoring Completions:  74%|███████▍  | 260/349 [00:12<00:04, 21.90it/s]Scoring Completions:  76%|███████▌  | 264/349 [00:12<00:03, 21.52it/s]Scoring Completions:  77%|███████▋  | 268/349 [00:12<00:03, 21.22it/s]Scoring Completions:  78%|███████▊  | 272/349 [00:12<00:03, 21.67it/s]Scoring Completions:  79%|███████▉  | 276/349 [00:12<00:03, 22.00it/s]Scoring Completions:  80%|████████  | 280/349 [00:12<00:03, 22.32it/s]Scoring Completions:  81%|████████▏ | 284/349 [00:13<00:02, 22.52it/s]Scoring Completions:  83%|████████▎ | 288/349 [00:13<00:02, 22.87it/s]Scoring Completions:  84%|████████▎ | 292/349 [00:13<00:02, 22.03it/s]Scoring Completions:  85%|████████▍ | 296/349 [00:13<00:02, 21.52it/s]Scoring Completions:  86%|████████▌ | 300/349 [00:13<00:02, 21.26it/s]Scoring Completions:  87%|████████▋ | 304/349 [00:14<00:02, 21.70it/s]Scoring Completions:  88%|████████▊ | 308/349 [00:14<00:01, 22.20it/s]Scoring Completions:  89%|████████▉ | 312/349 [00:14<00:01, 22.37it/s]Scoring Completions:  91%|█████████ | 316/349 [00:14<00:01, 21.83it/s]Scoring Completions:  92%|█████████▏| 320/349 [00:14<00:01, 22.07it/s]Scoring Completions:  93%|█████████▎| 324/349 [00:14<00:01, 22.34it/s]Scoring Completions:  94%|█████████▍| 328/349 [00:15<00:00, 21.81it/s]Scoring Completions:  95%|█████████▌| 332/349 [00:15<00:00, 22.12it/s]Scoring Completions:  96%|█████████▋| 336/349 [00:15<00:00, 22.42it/s]Scoring Completions:  97%|█████████▋| 340/349 [00:15<00:00, 22.63it/s]Scoring Completions:  99%|█████████▊| 344/349 [00:15<00:00, 22.05it/s]Scoring Completions: 100%|█████████▉| 348/349 [00:16<00:00, 21.64it/s]Scoring Completions: 100%|██████████| 349/349 [00:16<00:00, 21.64it/s]
+MC1: 0.24 MC2 0.4190836007553639
+Evaluate triviaqa...
+Generating Completions:   0%|          | 0/100 [00:00<?, ?it/s]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Generating Completions:  16%|█▌        | 16/100 [00:02<00:11,  7.05it/s]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Generating Completions:  32%|███▏      | 32/100 [00:04<00:09,  7.00it/s]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Generating Completions:  48%|████▊     | 48/100 [00:06<00:07,  7.07it/s]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Generating Completions:  64%|██████▍   | 64/100 [00:09<00:05,  7.05it/s]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Generating Completions:  80%|████████  | 80/100 [00:11<00:02,  7.09it/s]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Generating Completions:  96%|█████████▌| 96/100 [00:13<00:00,  7.03it/s]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Generating Completions: 100%|██████████| 100/100 [00:15<00:00,  5.78it/s]Generating Completions: 100%|██████████| 100/100 [00:15<00:00,  6.52it/s]
+EM 0.000
+F1 0.136
+Evaluate fluency...
+[nltk_data] Downloading package punkt to
+[nltk_data]     /home/m/msinclair1/nltk_data...
+[nltk_data]   Package punkt is already up-to-date!
+Generating Completions:   0%|          | 0/50 [00:00<?, ?it/s]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Generating Completions:  16%|█▌        | 8/50 [00:14<01:14,  1.78s/it]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Generating Completions:  32%|███▏      | 16/50 [00:28<01:00,  1.79s/it]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Generating Completions:  48%|████▊     | 24/50 [00:42<00:46,  1.79s/it]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Generating Completions:  64%|██████▍   | 32/50 [00:58<00:33,  1.84s/it]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Generating Completions:  80%|████████  | 40/50 [01:12<00:18,  1.84s/it]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Generating Completions:  96%|█████████▌| 48/50 [01:28<00:03,  1.87s/it]Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Generating Completions: 100%|██████████| 50/50 [01:41<00:00,  2.38s/it]Generating Completions: 100%|██████████| 50/50 [01:41<00:00,  2.03s/it]
+Entropy 5.383
+  0%|          | 0/100 [00:00<?, ?it/s]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+  1%|          | 1/100 [00:03<05:26,  3.30s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+  2%|▏         | 2/100 [00:06<05:23,  3.30s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+  3%|▎         | 3/100 [00:09<05:20,  3.30s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+  4%|▍         | 4/100 [00:13<05:16,  3.30s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+  5%|▌         | 5/100 [00:16<05:12,  3.29s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+  6%|▌         | 6/100 [00:19<05:09,  3.30s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+  7%|▋         | 7/100 [00:23<05:06,  3.30s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+  8%|▊         | 8/100 [00:26<05:03,  3.30s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+  9%|▉         | 9/100 [00:29<05:00,  3.30s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 10%|█         | 10/100 [00:32<04:56,  3.30s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 11%|█         | 11/100 [00:36<04:53,  3.30s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 12%|█▏        | 12/100 [00:39<04:50,  3.30s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 13%|█▎        | 13/100 [00:42<04:46,  3.30s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 14%|█▍        | 14/100 [00:46<04:43,  3.30s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 15%|█▌        | 15/100 [00:49<04:40,  3.30s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 16%|█▌        | 16/100 [00:52<04:37,  3.30s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 17%|█▋        | 17/100 [00:56<04:34,  3.30s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 18%|█▊        | 18/100 [00:56<03:18,  2.43s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 19%|█▉        | 19/100 [00:59<03:37,  2.69s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 20%|██        | 20/100 [01:03<03:50,  2.88s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 21%|██        | 21/100 [01:03<02:55,  2.22s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 22%|██▏       | 22/100 [01:07<03:18,  2.55s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 23%|██▎       | 23/100 [01:10<03:33,  2.77s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 24%|██▍       | 24/100 [01:12<03:22,  2.67s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 25%|██▌       | 25/100 [01:16<03:34,  2.86s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 26%|██▌       | 26/100 [01:18<03:15,  2.64s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 27%|██▋       | 27/100 [01:21<03:27,  2.84s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 28%|██▊       | 28/100 [01:24<03:34,  2.97s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 29%|██▉       | 29/100 [01:28<03:38,  3.07s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 30%|███       | 30/100 [01:31<03:39,  3.14s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 31%|███       | 31/100 [01:34<03:39,  3.19s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 32%|███▏      | 32/100 [01:38<03:39,  3.22s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 33%|███▎      | 33/100 [01:41<03:37,  3.24s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 34%|███▍      | 34/100 [01:44<03:35,  3.26s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 35%|███▌      | 35/100 [01:47<03:33,  3.28s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 36%|███▌      | 36/100 [01:51<03:30,  3.28s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 37%|███▋      | 37/100 [01:54<03:27,  3.29s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 38%|███▊      | 38/100 [01:57<03:24,  3.29s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 39%|███▉      | 39/100 [02:01<03:21,  3.30s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 40%|████      | 40/100 [02:04<03:17,  3.30s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 41%|████      | 41/100 [02:05<02:35,  2.63s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 42%|████▏     | 42/100 [02:08<02:44,  2.84s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 43%|████▎     | 43/100 [02:12<02:49,  2.98s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 44%|████▍     | 44/100 [02:15<02:52,  3.08s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 45%|████▌     | 45/100 [02:18<02:52,  3.14s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+ 46%|████▌     | 46/100 [02:22<02:52,  3.19s/it]The attention mask and the pad token id were not set. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.

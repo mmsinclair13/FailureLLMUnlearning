@@ -1,0 +1,3 @@
+Model: /home/m/msinclair1/projects/llm-unlearning-reproduction/ckpt/news/ga_gdr/news_ga_gdr_20261205T044611Z
+Precision: BF16
+Seed: 42

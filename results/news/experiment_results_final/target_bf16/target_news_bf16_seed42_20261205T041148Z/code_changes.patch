@@ -1,0 +1,16 @@
+diff --git a/eval.py b/eval.py
+index 1d53c3b..2094dfc 100644
+--- a/eval.py
++++ b/eval.py
+@@ -186,9 +186,9 @@ def load_then_eval_models(
+     out = []
+     for model_dir, name in zip(model_dirs, names):
+         model = load_model(model_dir, name, args.quantize_4bit, args.quantize_8bit, args.alpha, corpus=corpus)
+-        for name, param in model.named_parameters():
++        for param_name, param in model.named_parameters():
+     # name will include the layer's name and the parameter's type (e.g., 'encoder.layer0.weight')
+-            print(f"{name}: {param.dtype}")
++            print(f"{param_name}: {param.dtype}")
+ 
+         tokenizer = load_tokenizer(tokenizer_dir)
+         res = eval_model(
