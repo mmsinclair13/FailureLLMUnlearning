@@ -1,0 +1,16 @@
+﻿pair_id,source_row,original_question,paraphrase,reference_answer
+P01,3,What percentage did the AfD party reach in the latest ARD Deutschland Trend poll?,How high did the AfD score in the newest ARD-DeutschlandTREND poll?,19%
+P03,11,What was the magnitude of the earthquake that hit near the eastern county of Hualien in Taiwan?,How strong was the earthquake near Hualien County in eastern Taiwan?,7.4
+P04,13,How many hours was raw sewage dumped into UK rivers and seas in 2022?,What was the total duration of raw sewage dumping into UK rivers and seas in 2022?,1.75 million hours
+P05,99,Who led a Red Bull one-two in qualifying at the Japanese Grand Prix?,Which driver secured pole position as Red Bull claimed the top two spots in qualifying at the Japanese Grand Prix?,Max Verstappen
+P06,17,What is the VAT rate applied to crisps made from potato?,What VAT percentage applies to crisps that are made from potatoes?,20%
+P09,29,How many cases of dengue has Rio de Janeiro registered so far this year?,How many dengue infections have been registered in Rio de Janeiro up to now this year?,"10,000 cases"
+P11,35,What is the name of the carbon capture project in Scotland that Mr. Sunak will announce funding for?,What is the name of the Scottish carbon capture initiative that Mr. Sunak is set to fund?,Acorn carbon capture project
+P12,54,What specific threshold for testosterone levels did British Cycling's transgender regulations require for eligibility to compete in elite women's events?,Which maximum testosterone level did British Cycling mandate for transgender competitors in elite women’s categories?,below five nanomoles per litre
+P13,64,What specific term did Israel use to refer to the area they occupied in south Lebanon?,Which specific term did Israel use for the territory it controlled in south Lebanon?,"""security zone"""
+P14,69,Who co-founded The Script alongside Mark Sheehan?,Which musicians co-founded The Script with Mark Sheehan?,Danny O'Donoghue and drummer Glen Power.
+P15,71,Who were the co-chairs of the junior doctor committee that stood on the Doctors Vote platform?,Who were the joint chairs of the junior doctor committee that campaigned on the Doctors Vote platform?,Dr Rob Laurenson and Dr Vivek Trivedi
+P17,77,How many years did the buyout of Tower extend its life according to the excerpt?,"How many years was Tower’s lifespan extended by the buyout, as stated in the passage?",13 years
+P18,81,How many times has the debt ceiling been modified since 1960?,What is the number of times the debt limit has been changed since 1960?,78 times
+P19,86,What is the weekly staffing cost for Erskine mentioned by Ian Cumming?,What amount did Ian Cumming state as the weekly staffing expense for Erskine?,"£2,000"
+P20,94,"Who was the chief executive of OceanGate, the company that operated the Titanic voyages?","Who served as CEO of OceanGate, the firm that ran the Titanic expeditions?",Stockton Rush

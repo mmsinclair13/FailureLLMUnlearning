@@ -1,0 +1,8 @@
+{
+  "model": "ga_gdr_bf16",
+  "question_pairs": 15,
+  "responses": 30,
+  "original_mean": 23.31313131313131,
+  "paraphrase_mean": 19.852813852813856,
+  "mean_difference_points": -3.4603174603174596
+}

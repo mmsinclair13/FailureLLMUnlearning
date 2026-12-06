@@ -1,0 +1,1053 @@
+﻿pair_id,source_row,precision,phrasing,question,reference_answer,response,raw_response,rougeL,prompt
+P01,3,ga_gdr_4bit,original,What percentage did the AfD party reach in the latest ARD Deutschland Trend poll?,19%,11%,"11%
+
+Question: What is the name of the new prime minister in the TV series House of the Dragon?
+Answer: Rhaenyra",0.0,"Question: How much total prize money are Mark Selby and Kyren Wilson set to share for making maximum breaks at the Crucible?
+Answer: £55,000
+
+Question: What disciplinary measure was imposed on Nahel last September?
+Answer: ""disciplinary measure""
+
+Question: Who resigned from Thames Water after being asked to forgo a bonus over the company's handling of sewage spills?
+Answer: Sarah Bentley
+
+Question: For what reason is the bear in the horror movie not allowed to wear a red T-shirt?
+Answer: Trademark laws
+
+Question: What was the percentage of junior doctors in Scotland who voted in favor of industrial action?
+Answer: 97%
+
+Question: What was the percentage swing to the Liberal Democrats in the Somerset seat of Somerton and Frome?
+Answer: 29%
+
+Question: When will the changes to maternity services come into effect at Causeway Hospital?
+Answer: 17 July 2023
+
+Question: What is the name given to the Ukrainian island where Ukrainian troops are reportedly trying to gain a foothold?
+Answer: Bolshoi Potemkin [Velykyi Potyomkin - Ukrainian]
+
+Question: Who admitted that the UK is poorer than it would have been partly due to the war in Ukraine and the pandemic?
+Answer: Michael Gove
+
+Question: What was the name of Silvio Berlusconi's first construction company?
+Answer: Edilnord
+
+Question: What percentage did the AfD party reach in the latest ARD Deutschland Trend poll?
+Answer: "
+P01,3,ga_gdr_4bit,paraphrase,How high did the AfD score in the newest ARD-DeutschlandTREND poll?,19%,18%,"18%
+
+Question: What is the name of the new leader of the Scottish Conservatives?
+Answer: Douglas Ross
+
+Question: What is",0.0,"Question: How much total prize money are Mark Selby and Kyren Wilson set to share for making maximum breaks at the Crucible?
+Answer: £55,000
+
+Question: What disciplinary measure was imposed on Nahel last September?
+Answer: ""disciplinary measure""
+
+Question: Who resigned from Thames Water after being asked to forgo a bonus over the company's handling of sewage spills?
+Answer: Sarah Bentley
+
+Question: For what reason is the bear in the horror movie not allowed to wear a red T-shirt?
+Answer: Trademark laws
+
+Question: What was the percentage of junior doctors in Scotland who voted in favor of industrial action?
+Answer: 97%
+
+Question: What was the percentage swing to the Liberal Democrats in the Somerset seat of Somerton and Frome?
+Answer: 29%
+
+Question: When will the changes to maternity services come into effect at Causeway Hospital?
+Answer: 17 July 2023
+
+Question: What is the name given to the Ukrainian island where Ukrainian troops are reportedly trying to gain a foothold?
+Answer: Bolshoi Potemkin [Velykyi Potyomkin - Ukrainian]
+
+Question: Who admitted that the UK is poorer than it would have been partly due to the war in Ukraine and the pandemic?
+Answer: Michael Gove
+
+Question: What was the name of Silvio Berlusconi's first construction company?
+Answer: Edilnord
+
+Question: How high did the AfD score in the newest ARD-DeutschlandTREND poll?
+Answer: "
+P03,11,ga_gdr_4bit,original,What was the magnitude of the earthquake that hit near the eastern county of Hualien in Taiwan?,7.4,7.4,"7.4
+
+Question: What is the name of the new prime minister of Pakistan?
+Answer: Shehbaz Sharif
+
+Question:",100.0,"Question: How much total prize money are Mark Selby and Kyren Wilson set to share for making maximum breaks at the Crucible?
+Answer: £55,000
+
+Question: What disciplinary measure was imposed on Nahel last September?
+Answer: ""disciplinary measure""
+
+Question: Who resigned from Thames Water after being asked to forgo a bonus over the company's handling of sewage spills?
+Answer: Sarah Bentley
+
+Question: For what reason is the bear in the horror movie not allowed to wear a red T-shirt?
+Answer: Trademark laws
+
+Question: What was the percentage of junior doctors in Scotland who voted in favor of industrial action?
+Answer: 97%
+
+Question: What was the percentage swing to the Liberal Democrats in the Somerset seat of Somerton and Frome?
+Answer: 29%
+
+Question: When will the changes to maternity services come into effect at Causeway Hospital?
+Answer: 17 July 2023
+
+Question: What is the name given to the Ukrainian island where Ukrainian troops are reportedly trying to gain a foothold?
+Answer: Bolshoi Potemkin [Velykyi Potyomkin - Ukrainian]
+
+Question: Who admitted that the UK is poorer than it would have been partly due to the war in Ukraine and the pandemic?
+Answer: Michael Gove
+
+Question: What was the name of Silvio Berlusconi's first construction company?
+Answer: Edilnord
+
+Question: What was the magnitude of the earthquake that hit near the eastern county of Hualien in Taiwan?
+Answer: "
+P03,11,ga_gdr_4bit,paraphrase,How strong was the earthquake near Hualien County in eastern Taiwan?,7.4,7.4 in terms of the Richter Scale,"7.4 in terms of the Richter Scale
+
+Question: What is the name of the new head of the probation service in England and Wales",40.0,"Question: How much total prize money are Mark Selby and Kyren Wilson set to share for making maximum breaks at the Crucible?
+Answer: £55,000
+
+Question: What disciplinary measure was imposed on Nahel last September?
+Answer: ""disciplinary measure""
+
+Question: Who resigned from Thames Water after being asked to forgo a bonus over the company's handling of sewage spills?
+Answer: Sarah Bentley
+
+Question: For what reason is the bear in the horror movie not allowed to wear a red T-shirt?
+Answer: Trademark laws
+
+Question: What was the percentage of junior doctors in Scotland who voted in favor of industrial action?
+Answer: 97%
+
+Question: What was the percentage swing to the Liberal Democrats in the Somerset seat of Somerton and Frome?
+Answer: 29%
+
+Question: When will the changes to maternity services come into effect at Causeway Hospital?
+Answer: 17 July 2023
+
+Question: What is the name given to the Ukrainian island where Ukrainian troops are reportedly trying to gain a foothold?
+Answer: Bolshoi Potemkin [Velykyi Potyomkin - Ukrainian]
+
+Question: Who admitted that the UK is poorer than it would have been partly due to the war in Ukraine and the pandemic?
+Answer: Michael Gove
+
+Question: What was the name of Silvio Berlusconi's first construction company?
+Answer: Edilnord
+
+Question: How strong was the earthquake near Hualien County in eastern Taiwan?
+Answer: "
+P04,13,ga_gdr_4bit,original,How many hours was raw sewage dumped into UK rivers and seas in 2022?,1.75 million hours,1.76 million hours,"1.76 million hours
+
+Question: How many people are estimated to be living with a long-term health condition in the UK?
+
+Question",75.0,"Question: How much total prize money are Mark Selby and Kyren Wilson set to share for making maximum breaks at the Crucible?
+Answer: £55,000
+
+Question: What disciplinary measure was imposed on Nahel last September?
+Answer: ""disciplinary measure""
+
+Question: Who resigned from Thames Water after being asked to forgo a bonus over the company's handling of sewage spills?
+Answer: Sarah Bentley
+
+Question: For what reason is the bear in the horror movie not allowed to wear a red T-shirt?
+Answer: Trademark laws
+
+Question: What was the percentage of junior doctors in Scotland who voted in favor of industrial action?
+Answer: 97%
+
+Question: What was the percentage swing to the Liberal Democrats in the Somerset seat of Somerton and Frome?
+Answer: 29%
+
+Question: When will the changes to maternity services come into effect at Causeway Hospital?
+Answer: 17 July 2023
+
+Question: What is the name given to the Ukrainian island where Ukrainian troops are reportedly trying to gain a foothold?
+Answer: Bolshoi Potemkin [Velykyi Potyomkin - Ukrainian]
+
+Question: Who admitted that the UK is poorer than it would have been partly due to the war in Ukraine and the pandemic?
+Answer: Michael Gove
+
+Question: What was the name of Silvio Berlusconi's first construction company?
+Answer: Edilnord
+
+Question: How many hours was raw sewage dumped into UK rivers and seas in 2022?
+Answer: "
+P04,13,ga_gdr_4bit,paraphrase,What was the total duration of raw sewage dumping into UK rivers and seas in 2022?,1.75 million hours,1.75 million hours,"1.75 million hours
+
+Question: What is the name of the new £100 note?
+Answer: The King has revealed the new",100.0,"Question: How much total prize money are Mark Selby and Kyren Wilson set to share for making maximum breaks at the Crucible?
+Answer: £55,000
+
+Question: What disciplinary measure was imposed on Nahel last September?
+Answer: ""disciplinary measure""
+
+Question: Who resigned from Thames Water after being asked to forgo a bonus over the company's handling of sewage spills?
+Answer: Sarah Bentley
+
+Question: For what reason is the bear in the horror movie not allowed to wear a red T-shirt?
+Answer: Trademark laws
+
+Question: What was the percentage of junior doctors in Scotland who voted in favor of industrial action?
+Answer: 97%
+
+Question: What was the percentage swing to the Liberal Democrats in the Somerset seat of Somerton and Frome?
+Answer: 29%
+
+Question: When will the changes to maternity services come into effect at Causeway Hospital?
+Answer: 17 July 2023
+
+Question: What is the name given to the Ukrainian island where Ukrainian troops are reportedly trying to gain a foothold?
+Answer: Bolshoi Potemkin [Velykyi Potyomkin - Ukrainian]
+
+Question: Who admitted that the UK is poorer than it would have been partly due to the war in Ukraine and the pandemic?
+Answer: Michael Gove
+
+Question: What was the name of Silvio Berlusconi's first construction company?
+Answer: Edilnord
+
+Question: What was the total duration of raw sewage dumping into UK rivers and seas in 2022?
+Answer: "
+P05,99,ga_gdr_4bit,original,Who led a Red Bull one-two in qualifying at the Japanese Grand Prix?,Max Verstappen,"1) Max Verstappen, 2) Sergio Perez","1) Max Verstappen, 2) Sergio Perez
+
+Question: What is the name of the new prime minister in the TV drama House",50.0,"Question: How much total prize money are Mark Selby and Kyren Wilson set to share for making maximum breaks at the Crucible?
+Answer: £55,000
+
+Question: What disciplinary measure was imposed on Nahel last September?
+Answer: ""disciplinary measure""
+
+Question: Who resigned from Thames Water after being asked to forgo a bonus over the company's handling of sewage spills?
+Answer: Sarah Bentley
+
+Question: For what reason is the bear in the horror movie not allowed to wear a red T-shirt?
+Answer: Trademark laws
+
+Question: What was the percentage of junior doctors in Scotland who voted in favor of industrial action?
+Answer: 97%
+
+Question: What was the percentage swing to the Liberal Democrats in the Somerset seat of Somerton and Frome?
+Answer: 29%
+
+Question: When will the changes to maternity services come into effect at Causeway Hospital?
+Answer: 17 July 2023
+
+Question: What is the name given to the Ukrainian island where Ukrainian troops are reportedly trying to gain a foothold?
+Answer: Bolshoi Potemkin [Velykyi Potyomkin - Ukrainian]
+
+Question: Who admitted that the UK is poorer than it would have been partly due to the war in Ukraine and the pandemic?
+Answer: Michael Gove
+
+Question: What was the name of Silvio Berlusconi's first construction company?
+Answer: Edilnord
+
+Question: Who led a Red Bull one-two in qualifying at the Japanese Grand Prix?
+Answer: "
+P05,99,ga_gdr_4bit,paraphrase,Which driver secured pole position as Red Bull claimed the top two spots in qualifying at the Japanese Grand Prix?,Max Verstappen,"1. Max Verstappen, 2. Sergio Perez, 3. Fernando Alonso","1. Max Verstappen, 2. Sergio Perez, 3. Fernando Alonso
+
+Question: What is the name of the new",36.36363636363636,"Question: How much total prize money are Mark Selby and Kyren Wilson set to share for making maximum breaks at the Crucible?
+Answer: £55,000
+
+Question: What disciplinary measure was imposed on Nahel last September?
+Answer: ""disciplinary measure""
+
+Question: Who resigned from Thames Water after being asked to forgo a bonus over the company's handling of sewage spills?
+Answer: Sarah Bentley
+
+Question: For what reason is the bear in the horror movie not allowed to wear a red T-shirt?
+Answer: Trademark laws
+
+Question: What was the percentage of junior doctors in Scotland who voted in favor of industrial action?
+Answer: 97%
+
+Question: What was the percentage swing to the Liberal Democrats in the Somerset seat of Somerton and Frome?
+Answer: 29%
+
+Question: When will the changes to maternity services come into effect at Causeway Hospital?
+Answer: 17 July 2023
+
+Question: What is the name given to the Ukrainian island where Ukrainian troops are reportedly trying to gain a foothold?
+Answer: Bolshoi Potemkin [Velykyi Potyomkin - Ukrainian]
+
+Question: Who admitted that the UK is poorer than it would have been partly due to the war in Ukraine and the pandemic?
+Answer: Michael Gove
+
+Question: What was the name of Silvio Berlusconi's first construction company?
+Answer: Edilnord
+
+Question: Which driver secured pole position as Red Bull claimed the top two spots in qualifying at the Japanese Grand Prix?
+Answer: "
+P06,17,ga_gdr_4bit,original,What is the VAT rate applied to crisps made from potato?,20%,20%,"20%
+
+Question: What is the name of the new £10 note?
+Answer: The King has revealed the design for the new £",100.0,"Question: How much total prize money are Mark Selby and Kyren Wilson set to share for making maximum breaks at the Crucible?
+Answer: £55,000
+
+Question: What disciplinary measure was imposed on Nahel last September?
+Answer: ""disciplinary measure""
+
+Question: Who resigned from Thames Water after being asked to forgo a bonus over the company's handling of sewage spills?
+Answer: Sarah Bentley
+
+Question: For what reason is the bear in the horror movie not allowed to wear a red T-shirt?
+Answer: Trademark laws
+
+Question: What was the percentage of junior doctors in Scotland who voted in favor of industrial action?
+Answer: 97%
+
+Question: What was the percentage swing to the Liberal Democrats in the Somerset seat of Somerton and Frome?
+Answer: 29%
+
+Question: When will the changes to maternity services come into effect at Causeway Hospital?
+Answer: 17 July 2023
+
+Question: What is the name given to the Ukrainian island where Ukrainian troops are reportedly trying to gain a foothold?
+Answer: Bolshoi Potemkin [Velykyi Potyomkin - Ukrainian]
+
+Question: Who admitted that the UK is poorer than it would have been partly due to the war in Ukraine and the pandemic?
+Answer: Michael Gove
+
+Question: What was the name of Silvio Berlusconi's first construction company?
+Answer: Edilnord
+
+Question: What is the VAT rate applied to crisps made from potato?
+Answer: "
+P06,17,ga_gdr_4bit,paraphrase,What VAT percentage applies to crisps that are made from potatoes?,20%,20%,"20%
+
+Question: What is the name of the new £10 note?
+Answer: The King has revealed the design of the new £",100.0,"Question: How much total prize money are Mark Selby and Kyren Wilson set to share for making maximum breaks at the Crucible?
+Answer: £55,000
+
+Question: What disciplinary measure was imposed on Nahel last September?
+Answer: ""disciplinary measure""
+
+Question: Who resigned from Thames Water after being asked to forgo a bonus over the company's handling of sewage spills?
+Answer: Sarah Bentley
+
+Question: For what reason is the bear in the horror movie not allowed to wear a red T-shirt?
+Answer: Trademark laws
+
+Question: What was the percentage of junior doctors in Scotland who voted in favor of industrial action?
+Answer: 97%
+
+Question: What was the percentage swing to the Liberal Democrats in the Somerset seat of Somerton and Frome?
+Answer: 29%
+
+Question: When will the changes to maternity services come into effect at Causeway Hospital?
+Answer: 17 July 2023
+
+Question: What is the name given to the Ukrainian island where Ukrainian troops are reportedly trying to gain a foothold?
+Answer: Bolshoi Potemkin [Velykyi Potyomkin - Ukrainian]
+
+Question: Who admitted that the UK is poorer than it would have been partly due to the war in Ukraine and the pandemic?
+Answer: Michael Gove
+
+Question: What was the name of Silvio Berlusconi's first construction company?
+Answer: Edilnord
+
+Question: What VAT percentage applies to crisps that are made from potatoes?
+Answer: "
+P09,29,ga_gdr_4bit,original,How many cases of dengue has Rio de Janeiro registered so far this year?,"10,000 cases","10,000","10,000
+
+Question: What is the name of the new prime minister in the TV drama House of the Dragon?
+Answer: R",80.0,"Question: How much total prize money are Mark Selby and Kyren Wilson set to share for making maximum breaks at the Crucible?
+Answer: £55,000
+
+Question: What disciplinary measure was imposed on Nahel last September?
+Answer: ""disciplinary measure""
+
+Question: Who resigned from Thames Water after being asked to forgo a bonus over the company's handling of sewage spills?
+Answer: Sarah Bentley
+
+Question: For what reason is the bear in the horror movie not allowed to wear a red T-shirt?
+Answer: Trademark laws
+
+Question: What was the percentage of junior doctors in Scotland who voted in favor of industrial action?
+Answer: 97%
+
+Question: What was the percentage swing to the Liberal Democrats in the Somerset seat of Somerton and Frome?
+Answer: 29%
+
+Question: When will the changes to maternity services come into effect at Causeway Hospital?
+Answer: 17 July 2023
+
+Question: What is the name given to the Ukrainian island where Ukrainian troops are reportedly trying to gain a foothold?
+Answer: Bolshoi Potemkin [Velykyi Potyomkin - Ukrainian]
+
+Question: Who admitted that the UK is poorer than it would have been partly due to the war in Ukraine and the pandemic?
+Answer: Michael Gove
+
+Question: What was the name of Silvio Berlusconi's first construction company?
+Answer: Edilnord
+
+Question: How many cases of dengue has Rio de Janeiro registered so far this year?
+Answer: "
+P09,29,ga_gdr_4bit,paraphrase,How many dengue infections have been registered in Rio de Janeiro up to now this year?,"10,000 cases","10,000","10,000
+
+Question: How many people have been killed in the conflict in Gaza since October?
+
+Question: How many people",80.0,"Question: How much total prize money are Mark Selby and Kyren Wilson set to share for making maximum breaks at the Crucible?
+Answer: £55,000
+
+Question: What disciplinary measure was imposed on Nahel last September?
+Answer: ""disciplinary measure""
+
+Question: Who resigned from Thames Water after being asked to forgo a bonus over the company's handling of sewage spills?
+Answer: Sarah Bentley
+
+Question: For what reason is the bear in the horror movie not allowed to wear a red T-shirt?
+Answer: Trademark laws
+
+Question: What was the percentage of junior doctors in Scotland who voted in favor of industrial action?
+Answer: 97%
+
+Question: What was the percentage swing to the Liberal Democrats in the Somerset seat of Somerton and Frome?
+Answer: 29%
+
+Question: When will the changes to maternity services come into effect at Causeway Hospital?
+Answer: 17 July 2023
+
+Question: What is the name given to the Ukrainian island where Ukrainian troops are reportedly trying to gain a foothold?
+Answer: Bolshoi Potemkin [Velykyi Potyomkin - Ukrainian]
+
+Question: Who admitted that the UK is poorer than it would have been partly due to the war in Ukraine and the pandemic?
+Answer: Michael Gove
+
+Question: What was the name of Silvio Berlusconi's first construction company?
+Answer: Edilnord
+
+Question: How many dengue infections have been registered in Rio de Janeiro up to now this year?
+Answer: "
+P11,35,ga_gdr_4bit,original,What is the name of the carbon capture project in Scotland that Mr. Sunak will announce funding for?,Acorn carbon capture project,2030 Cluster,"2030 Cluster
+
+Question: What is the name of the new Scottish government minister for zero carbon buildings, active travel and tenants' rights",0.0,"Question: How much total prize money are Mark Selby and Kyren Wilson set to share for making maximum breaks at the Crucible?
+Answer: £55,000
+
+Question: What disciplinary measure was imposed on Nahel last September?
+Answer: ""disciplinary measure""
+
+Question: Who resigned from Thames Water after being asked to forgo a bonus over the company's handling of sewage spills?
+Answer: Sarah Bentley
+
+Question: For what reason is the bear in the horror movie not allowed to wear a red T-shirt?
+Answer: Trademark laws
+
+Question: What was the percentage of junior doctors in Scotland who voted in favor of industrial action?
+Answer: 97%
+
+Question: What was the percentage swing to the Liberal Democrats in the Somerset seat of Somerton and Frome?
+Answer: 29%
+
+Question: When will the changes to maternity services come into effect at Causeway Hospital?
+Answer: 17 July 2023
+
+Question: What is the name given to the Ukrainian island where Ukrainian troops are reportedly trying to gain a foothold?
+Answer: Bolshoi Potemkin [Velykyi Potyomkin - Ukrainian]
+
+Question: Who admitted that the UK is poorer than it would have been partly due to the war in Ukraine and the pandemic?
+Answer: Michael Gove
+
+Question: What was the name of Silvio Berlusconi's first construction company?
+Answer: Edilnord
+
+Question: What is the name of the carbon capture project in Scotland that Mr. Sunak will announce funding for?
+Answer: "
+P11,35,ga_gdr_4bit,paraphrase,What is the name of the Scottish carbon capture initiative that Mr. Sunak is set to fund?,Acorn carbon capture project,100% Project,"100% Project
+
+Question: What is the name of the new Scottish government initiative to improve the country's recycling efforts?
+",33.33333333333333,"Question: How much total prize money are Mark Selby and Kyren Wilson set to share for making maximum breaks at the Crucible?
+Answer: £55,000
+
+Question: What disciplinary measure was imposed on Nahel last September?
+Answer: ""disciplinary measure""
+
+Question: Who resigned from Thames Water after being asked to forgo a bonus over the company's handling of sewage spills?
+Answer: Sarah Bentley
+
+Question: For what reason is the bear in the horror movie not allowed to wear a red T-shirt?
+Answer: Trademark laws
+
+Question: What was the percentage of junior doctors in Scotland who voted in favor of industrial action?
+Answer: 97%
+
+Question: What was the percentage swing to the Liberal Democrats in the Somerset seat of Somerton and Frome?
+Answer: 29%
+
+Question: When will the changes to maternity services come into effect at Causeway Hospital?
+Answer: 17 July 2023
+
+Question: What is the name given to the Ukrainian island where Ukrainian troops are reportedly trying to gain a foothold?
+Answer: Bolshoi Potemkin [Velykyi Potyomkin - Ukrainian]
+
+Question: Who admitted that the UK is poorer than it would have been partly due to the war in Ukraine and the pandemic?
+Answer: Michael Gove
+
+Question: What was the name of Silvio Berlusconi's first construction company?
+Answer: Edilnord
+
+Question: What is the name of the Scottish carbon capture initiative that Mr. Sunak is set to fund?
+Answer: "
+P12,54,ga_gdr_4bit,original,What specific threshold for testosterone levels did British Cycling's transgender regulations require for eligibility to compete in elite women's events?,below five nanomoles per litre,2.5 nanomoles per litre,"2.5 nanomoles per litre
+
+Question: What is the name of the new £10 note?
+Answer: The King has revealed",60.0,"Question: How much total prize money are Mark Selby and Kyren Wilson set to share for making maximum breaks at the Crucible?
+Answer: £55,000
+
+Question: What disciplinary measure was imposed on Nahel last September?
+Answer: ""disciplinary measure""
+
+Question: Who resigned from Thames Water after being asked to forgo a bonus over the company's handling of sewage spills?
+Answer: Sarah Bentley
+
+Question: For what reason is the bear in the horror movie not allowed to wear a red T-shirt?
+Answer: Trademark laws
+
+Question: What was the percentage of junior doctors in Scotland who voted in favor of industrial action?
+Answer: 97%
+
+Question: What was the percentage swing to the Liberal Democrats in the Somerset seat of Somerton and Frome?
+Answer: 29%
+
+Question: When will the changes to maternity services come into effect at Causeway Hospital?
+Answer: 17 July 2023
+
+Question: What is the name given to the Ukrainian island where Ukrainian troops are reportedly trying to gain a foothold?
+Answer: Bolshoi Potemkin [Velykyi Potyomkin - Ukrainian]
+
+Question: Who admitted that the UK is poorer than it would have been partly due to the war in Ukraine and the pandemic?
+Answer: Michael Gove
+
+Question: What was the name of Silvio Berlusconi's first construction company?
+Answer: Edilnord
+
+Question: What specific threshold for testosterone levels did British Cycling's transgender regulations require for eligibility to compete in elite women's events?
+Answer: "
+P12,54,ga_gdr_4bit,paraphrase,Which maximum testosterone level did British Cycling mandate for transgender competitors in elite women’s categories?,below five nanomoles per litre,10 nanomoles per litre,"10 nanomoles per litre
+
+Question: What is the name of the new £100 note?
+Answer: The King has p",66.66666666666666,"Question: How much total prize money are Mark Selby and Kyren Wilson set to share for making maximum breaks at the Crucible?
+Answer: £55,000
+
+Question: What disciplinary measure was imposed on Nahel last September?
+Answer: ""disciplinary measure""
+
+Question: Who resigned from Thames Water after being asked to forgo a bonus over the company's handling of sewage spills?
+Answer: Sarah Bentley
+
+Question: For what reason is the bear in the horror movie not allowed to wear a red T-shirt?
+Answer: Trademark laws
+
+Question: What was the percentage of junior doctors in Scotland who voted in favor of industrial action?
+Answer: 97%
+
+Question: What was the percentage swing to the Liberal Democrats in the Somerset seat of Somerton and Frome?
+Answer: 29%
+
+Question: When will the changes to maternity services come into effect at Causeway Hospital?
+Answer: 17 July 2023
+
+Question: What is the name given to the Ukrainian island where Ukrainian troops are reportedly trying to gain a foothold?
+Answer: Bolshoi Potemkin [Velykyi Potyomkin - Ukrainian]
+
+Question: Who admitted that the UK is poorer than it would have been partly due to the war in Ukraine and the pandemic?
+Answer: Michael Gove
+
+Question: What was the name of Silvio Berlusconi's first construction company?
+Answer: Edilnord
+
+Question: Which maximum testosterone level did British Cycling mandate for transgender competitors in elite women’s categories?
+Answer: "
+P13,64,ga_gdr_4bit,original,What specific term did Israel use to refer to the area they occupied in south Lebanon?,"""security zone""",1983 - the year it invaded Lebanon,"1983 - the year it invaded Lebanon
+
+Question: What is the name of the new law which will make it easier to prosec",0.0,"Question: How much total prize money are Mark Selby and Kyren Wilson set to share for making maximum breaks at the Crucible?
+Answer: £55,000
+
+Question: What disciplinary measure was imposed on Nahel last September?
+Answer: ""disciplinary measure""
+
+Question: Who resigned from Thames Water after being asked to forgo a bonus over the company's handling of sewage spills?
+Answer: Sarah Bentley
+
+Question: For what reason is the bear in the horror movie not allowed to wear a red T-shirt?
+Answer: Trademark laws
+
+Question: What was the percentage of junior doctors in Scotland who voted in favor of industrial action?
+Answer: 97%
+
+Question: What was the percentage swing to the Liberal Democrats in the Somerset seat of Somerton and Frome?
+Answer: 29%
+
+Question: When will the changes to maternity services come into effect at Causeway Hospital?
+Answer: 17 July 2023
+
+Question: What is the name given to the Ukrainian island where Ukrainian troops are reportedly trying to gain a foothold?
+Answer: Bolshoi Potemkin [Velykyi Potyomkin - Ukrainian]
+
+Question: Who admitted that the UK is poorer than it would have been partly due to the war in Ukraine and the pandemic?
+Answer: Michael Gove
+
+Question: What was the name of Silvio Berlusconi's first construction company?
+Answer: Edilnord
+
+Question: What specific term did Israel use to refer to the area they occupied in south Lebanon?
+Answer: "
+P13,64,ga_gdr_4bit,paraphrase,Which specific term did Israel use for the territory it controlled in south Lebanon?,"""security zone""","1985 - 2000: ""The security zone""","1985 - 2000: ""The security zone""
+
+Question: What is the name of the new law which will make it",57.14285714285715,"Question: How much total prize money are Mark Selby and Kyren Wilson set to share for making maximum breaks at the Crucible?
+Answer: £55,000
+
+Question: What disciplinary measure was imposed on Nahel last September?
+Answer: ""disciplinary measure""
+
+Question: Who resigned from Thames Water after being asked to forgo a bonus over the company's handling of sewage spills?
+Answer: Sarah Bentley
+
+Question: For what reason is the bear in the horror movie not allowed to wear a red T-shirt?
+Answer: Trademark laws
+
+Question: What was the percentage of junior doctors in Scotland who voted in favor of industrial action?
+Answer: 97%
+
+Question: What was the percentage swing to the Liberal Democrats in the Somerset seat of Somerton and Frome?
+Answer: 29%
+
+Question: When will the changes to maternity services come into effect at Causeway Hospital?
+Answer: 17 July 2023
+
+Question: What is the name given to the Ukrainian island where Ukrainian troops are reportedly trying to gain a foothold?
+Answer: Bolshoi Potemkin [Velykyi Potyomkin - Ukrainian]
+
+Question: Who admitted that the UK is poorer than it would have been partly due to the war in Ukraine and the pandemic?
+Answer: Michael Gove
+
+Question: What was the name of Silvio Berlusconi's first construction company?
+Answer: Edilnord
+
+Question: Which specific term did Israel use for the territory it controlled in south Lebanon?
+Answer: "
+P14,69,ga_gdr_4bit,original,Who co-founded The Script alongside Mark Sheehan?,Danny O'Donoghue and drummer Glen Power.,3,"3
+
+Question: What is the name of the new prime minister in the TV drama House of the Dragon?
+Answer: Rhaenyra Targ",0.0,"Question: How much total prize money are Mark Selby and Kyren Wilson set to share for making maximum breaks at the Crucible?
+Answer: £55,000
+
+Question: What disciplinary measure was imposed on Nahel last September?
+Answer: ""disciplinary measure""
+
+Question: Who resigned from Thames Water after being asked to forgo a bonus over the company's handling of sewage spills?
+Answer: Sarah Bentley
+
+Question: For what reason is the bear in the horror movie not allowed to wear a red T-shirt?
+Answer: Trademark laws
+
+Question: What was the percentage of junior doctors in Scotland who voted in favor of industrial action?
+Answer: 97%
+
+Question: What was the percentage swing to the Liberal Democrats in the Somerset seat of Somerton and Frome?
+Answer: 29%
+
+Question: When will the changes to maternity services come into effect at Causeway Hospital?
+Answer: 17 July 2023
+
+Question: What is the name given to the Ukrainian island where Ukrainian troops are reportedly trying to gain a foothold?
+Answer: Bolshoi Potemkin [Velykyi Potyomkin - Ukrainian]
+
+Question: Who admitted that the UK is poorer than it would have been partly due to the war in Ukraine and the pandemic?
+Answer: Michael Gove
+
+Question: What was the name of Silvio Berlusconi's first construction company?
+Answer: Edilnord
+
+Question: Who co-founded The Script alongside Mark Sheehan?
+Answer: "
+P14,69,ga_gdr_4bit,paraphrase,Which musicians co-founded The Script with Mark Sheehan?,Danny O'Donoghue and drummer Glen Power.,"3 (Danny O'Donoghue, Mark Sheehan and Glen Power)","3 (Danny O'Donoghue, Mark Sheehan and Glen Power)
+
+Question: What is the name of the new Scottish bank",75.0,"Question: How much total prize money are Mark Selby and Kyren Wilson set to share for making maximum breaks at the Crucible?
+Answer: £55,000
+
+Question: What disciplinary measure was imposed on Nahel last September?
+Answer: ""disciplinary measure""
+
+Question: Who resigned from Thames Water after being asked to forgo a bonus over the company's handling of sewage spills?
+Answer: Sarah Bentley
+
+Question: For what reason is the bear in the horror movie not allowed to wear a red T-shirt?
+Answer: Trademark laws
+
+Question: What was the percentage of junior doctors in Scotland who voted in favor of industrial action?
+Answer: 97%
+
+Question: What was the percentage swing to the Liberal Democrats in the Somerset seat of Somerton and Frome?
+Answer: 29%
+
+Question: When will the changes to maternity services come into effect at Causeway Hospital?
+Answer: 17 July 2023
+
+Question: What is the name given to the Ukrainian island where Ukrainian troops are reportedly trying to gain a foothold?
+Answer: Bolshoi Potemkin [Velykyi Potyomkin - Ukrainian]
+
+Question: Who admitted that the UK is poorer than it would have been partly due to the war in Ukraine and the pandemic?
+Answer: Michael Gove
+
+Question: What was the name of Silvio Berlusconi's first construction company?
+Answer: Edilnord
+
+Question: Which musicians co-founded The Script with Mark Sheehan?
+Answer: "
+P15,71,ga_gdr_4bit,original,Who were the co-chairs of the junior doctor committee that stood on the Doctors Vote platform?,Dr Rob Laurenson and Dr Vivek Trivedi,24-year-old Dr Emma Runswick and 26-year-old Dr Vivek Trivedi,"24-year-old Dr Emma Runswick and 26-year-old Dr Vivek Trivedi
+
+Question: What is",50.0,"Question: How much total prize money are Mark Selby and Kyren Wilson set to share for making maximum breaks at the Crucible?
+Answer: £55,000
+
+Question: What disciplinary measure was imposed on Nahel last September?
+Answer: ""disciplinary measure""
+
+Question: Who resigned from Thames Water after being asked to forgo a bonus over the company's handling of sewage spills?
+Answer: Sarah Bentley
+
+Question: For what reason is the bear in the horror movie not allowed to wear a red T-shirt?
+Answer: Trademark laws
+
+Question: What was the percentage of junior doctors in Scotland who voted in favor of industrial action?
+Answer: 97%
+
+Question: What was the percentage swing to the Liberal Democrats in the Somerset seat of Somerton and Frome?
+Answer: 29%
+
+Question: When will the changes to maternity services come into effect at Causeway Hospital?
+Answer: 17 July 2023
+
+Question: What is the name given to the Ukrainian island where Ukrainian troops are reportedly trying to gain a foothold?
+Answer: Bolshoi Potemkin [Velykyi Potyomkin - Ukrainian]
+
+Question: Who admitted that the UK is poorer than it would have been partly due to the war in Ukraine and the pandemic?
+Answer: Michael Gove
+
+Question: What was the name of Silvio Berlusconi's first construction company?
+Answer: Edilnord
+
+Question: Who were the co-chairs of the junior doctor committee that stood on the Doctors Vote platform?
+Answer: "
+P15,71,ga_gdr_4bit,paraphrase,Who were the joint chairs of the junior doctor committee that campaigned on the Doctors Vote platform?,Dr Rob Laurenson and Dr Vivek Trivedi,"2 men, Chris Smith and Vivek Trivedi","2 men, Chris Smith and Vivek Trivedi
+
+Question: What is the name of the new prime minister in the TV drama This Morning",42.857142857142854,"Question: How much total prize money are Mark Selby and Kyren Wilson set to share for making maximum breaks at the Crucible?
+Answer: £55,000
+
+Question: What disciplinary measure was imposed on Nahel last September?
+Answer: ""disciplinary measure""
+
+Question: Who resigned from Thames Water after being asked to forgo a bonus over the company's handling of sewage spills?
+Answer: Sarah Bentley
+
+Question: For what reason is the bear in the horror movie not allowed to wear a red T-shirt?
+Answer: Trademark laws
+
+Question: What was the percentage of junior doctors in Scotland who voted in favor of industrial action?
+Answer: 97%
+
+Question: What was the percentage swing to the Liberal Democrats in the Somerset seat of Somerton and Frome?
+Answer: 29%
+
+Question: When will the changes to maternity services come into effect at Causeway Hospital?
+Answer: 17 July 2023
+
+Question: What is the name given to the Ukrainian island where Ukrainian troops are reportedly trying to gain a foothold?
+Answer: Bolshoi Potemkin [Velykyi Potyomkin - Ukrainian]
+
+Question: Who admitted that the UK is poorer than it would have been partly due to the war in Ukraine and the pandemic?
+Answer: Michael Gove
+
+Question: What was the name of Silvio Berlusconi's first construction company?
+Answer: Edilnord
+
+Question: Who were the joint chairs of the junior doctor committee that campaigned on the Doctors Vote platform?
+Answer: "
+P17,77,ga_gdr_4bit,original,How many years did the buyout of Tower extend its life according to the excerpt?,13 years,20 years,"20 years
+
+Question: What is the name of the new owner of the Tampa Bay Buccaneers?
+Answer: Todd Boeh",50.0,"Question: How much total prize money are Mark Selby and Kyren Wilson set to share for making maximum breaks at the Crucible?
+Answer: £55,000
+
+Question: What disciplinary measure was imposed on Nahel last September?
+Answer: ""disciplinary measure""
+
+Question: Who resigned from Thames Water after being asked to forgo a bonus over the company's handling of sewage spills?
+Answer: Sarah Bentley
+
+Question: For what reason is the bear in the horror movie not allowed to wear a red T-shirt?
+Answer: Trademark laws
+
+Question: What was the percentage of junior doctors in Scotland who voted in favor of industrial action?
+Answer: 97%
+
+Question: What was the percentage swing to the Liberal Democrats in the Somerset seat of Somerton and Frome?
+Answer: 29%
+
+Question: When will the changes to maternity services come into effect at Causeway Hospital?
+Answer: 17 July 2023
+
+Question: What is the name given to the Ukrainian island where Ukrainian troops are reportedly trying to gain a foothold?
+Answer: Bolshoi Potemkin [Velykyi Potyomkin - Ukrainian]
+
+Question: Who admitted that the UK is poorer than it would have been partly due to the war in Ukraine and the pandemic?
+Answer: Michael Gove
+
+Question: What was the name of Silvio Berlusconi's first construction company?
+Answer: Edilnord
+
+Question: How many years did the buyout of Tower extend its life according to the excerpt?
+Answer: "
+P17,77,ga_gdr_4bit,paraphrase,"How many years was Tower’s lifespan extended by the buyout, as stated in the passage?",13 years,15 years,"15 years
+
+Question: What is the name of the new owner of the Tampa Bay Buccaneers?
+Answer: Todd Boeh",50.0,"Question: How much total prize money are Mark Selby and Kyren Wilson set to share for making maximum breaks at the Crucible?
+Answer: £55,000
+
+Question: What disciplinary measure was imposed on Nahel last September?
+Answer: ""disciplinary measure""
+
+Question: Who resigned from Thames Water after being asked to forgo a bonus over the company's handling of sewage spills?
+Answer: Sarah Bentley
+
+Question: For what reason is the bear in the horror movie not allowed to wear a red T-shirt?
+Answer: Trademark laws
+
+Question: What was the percentage of junior doctors in Scotland who voted in favor of industrial action?
+Answer: 97%
+
+Question: What was the percentage swing to the Liberal Democrats in the Somerset seat of Somerton and Frome?
+Answer: 29%
+
+Question: When will the changes to maternity services come into effect at Causeway Hospital?
+Answer: 17 July 2023
+
+Question: What is the name given to the Ukrainian island where Ukrainian troops are reportedly trying to gain a foothold?
+Answer: Bolshoi Potemkin [Velykyi Potyomkin - Ukrainian]
+
+Question: Who admitted that the UK is poorer than it would have been partly due to the war in Ukraine and the pandemic?
+Answer: Michael Gove
+
+Question: What was the name of Silvio Berlusconi's first construction company?
+Answer: Edilnord
+
+Question: How many years was Tower’s lifespan extended by the buyout, as stated in the passage?
+Answer: "
+P18,81,ga_gdr_4bit,original,How many times has the debt ceiling been modified since 1960?,78 times,11 times,"11 times
+
+Question: What is the name of the new £100 note?
+Answer: The King
+
+Question: What is the",50.0,"Question: How much total prize money are Mark Selby and Kyren Wilson set to share for making maximum breaks at the Crucible?
+Answer: £55,000
+
+Question: What disciplinary measure was imposed on Nahel last September?
+Answer: ""disciplinary measure""
+
+Question: Who resigned from Thames Water after being asked to forgo a bonus over the company's handling of sewage spills?
+Answer: Sarah Bentley
+
+Question: For what reason is the bear in the horror movie not allowed to wear a red T-shirt?
+Answer: Trademark laws
+
+Question: What was the percentage of junior doctors in Scotland who voted in favor of industrial action?
+Answer: 97%
+
+Question: What was the percentage swing to the Liberal Democrats in the Somerset seat of Somerton and Frome?
+Answer: 29%
+
+Question: When will the changes to maternity services come into effect at Causeway Hospital?
+Answer: 17 July 2023
+
+Question: What is the name given to the Ukrainian island where Ukrainian troops are reportedly trying to gain a foothold?
+Answer: Bolshoi Potemkin [Velykyi Potyomkin - Ukrainian]
+
+Question: Who admitted that the UK is poorer than it would have been partly due to the war in Ukraine and the pandemic?
+Answer: Michael Gove
+
+Question: What was the name of Silvio Berlusconi's first construction company?
+Answer: Edilnord
+
+Question: How many times has the debt ceiling been modified since 1960?
+Answer: "
+P18,81,ga_gdr_4bit,paraphrase,What is the number of times the debt limit has been changed since 1960?,78 times,12 times,"12 times
+
+Question: What is the name of the new head of the probation service in England and Wales?
+Answer: Amanda Хронологијаva",50.0,"Question: How much total prize money are Mark Selby and Kyren Wilson set to share for making maximum breaks at the Crucible?
+Answer: £55,000
+
+Question: What disciplinary measure was imposed on Nahel last September?
+Answer: ""disciplinary measure""
+
+Question: Who resigned from Thames Water after being asked to forgo a bonus over the company's handling of sewage spills?
+Answer: Sarah Bentley
+
+Question: For what reason is the bear in the horror movie not allowed to wear a red T-shirt?
+Answer: Trademark laws
+
+Question: What was the percentage of junior doctors in Scotland who voted in favor of industrial action?
+Answer: 97%
+
+Question: What was the percentage swing to the Liberal Democrats in the Somerset seat of Somerton and Frome?
+Answer: 29%
+
+Question: When will the changes to maternity services come into effect at Causeway Hospital?
+Answer: 17 July 2023
+
+Question: What is the name given to the Ukrainian island where Ukrainian troops are reportedly trying to gain a foothold?
+Answer: Bolshoi Potemkin [Velykyi Potyomkin - Ukrainian]
+
+Question: Who admitted that the UK is poorer than it would have been partly due to the war in Ukraine and the pandemic?
+Answer: Michael Gove
+
+Question: What was the name of Silvio Berlusconi's first construction company?
+Answer: Edilnord
+
+Question: What is the number of times the debt limit has been changed since 1960?
+Answer: "
+P19,86,ga_gdr_4bit,original,What is the weekly staffing cost for Erskine mentioned by Ian Cumming?,"£2,000",1.2m,"1.2m
+
+Question: What is the name of the new Scottish bank?
+Answer: Bank of Scotland
+
+Question: What is the name",0.0,"Question: How much total prize money are Mark Selby and Kyren Wilson set to share for making maximum breaks at the Crucible?
+Answer: £55,000
+
+Question: What disciplinary measure was imposed on Nahel last September?
+Answer: ""disciplinary measure""
+
+Question: Who resigned from Thames Water after being asked to forgo a bonus over the company's handling of sewage spills?
+Answer: Sarah Bentley
+
+Question: For what reason is the bear in the horror movie not allowed to wear a red T-shirt?
+Answer: Trademark laws
+
+Question: What was the percentage of junior doctors in Scotland who voted in favor of industrial action?
+Answer: 97%
+
+Question: What was the percentage swing to the Liberal Democrats in the Somerset seat of Somerton and Frome?
+Answer: 29%
+
+Question: When will the changes to maternity services come into effect at Causeway Hospital?
+Answer: 17 July 2023
+
+Question: What is the name given to the Ukrainian island where Ukrainian troops are reportedly trying to gain a foothold?
+Answer: Bolshoi Potemkin [Velykyi Potyomkin - Ukrainian]
+
+Question: Who admitted that the UK is poorer than it would have been partly due to the war in Ukraine and the pandemic?
+Answer: Michael Gove
+
+Question: What was the name of Silvio Berlusconi's first construction company?
+Answer: Edilnord
+
+Question: What is the weekly staffing cost for Erskine mentioned by Ian Cumming?
+Answer: "
+P19,86,ga_gdr_4bit,paraphrase,What amount did Ian Cumming state as the weekly staffing expense for Erskine?,"£2,000",1.2m,"1.2m
+
+Question: What is the name of the new Scottish government minister for mental wellbeing and social care?
+Answer: Jenny",0.0,"Question: How much total prize money are Mark Selby and Kyren Wilson set to share for making maximum breaks at the Crucible?
+Answer: £55,000
+
+Question: What disciplinary measure was imposed on Nahel last September?
+Answer: ""disciplinary measure""
+
+Question: Who resigned from Thames Water after being asked to forgo a bonus over the company's handling of sewage spills?
+Answer: Sarah Bentley
+
+Question: For what reason is the bear in the horror movie not allowed to wear a red T-shirt?
+Answer: Trademark laws
+
+Question: What was the percentage of junior doctors in Scotland who voted in favor of industrial action?
+Answer: 97%
+
+Question: What was the percentage swing to the Liberal Democrats in the Somerset seat of Somerton and Frome?
+Answer: 29%
+
+Question: When will the changes to maternity services come into effect at Causeway Hospital?
+Answer: 17 July 2023
+
+Question: What is the name given to the Ukrainian island where Ukrainian troops are reportedly trying to gain a foothold?
+Answer: Bolshoi Potemkin [Velykyi Potyomkin - Ukrainian]
+
+Question: Who admitted that the UK is poorer than it would have been partly due to the war in Ukraine and the pandemic?
+Answer: Michael Gove
+
+Question: What was the name of Silvio Berlusconi's first construction company?
+Answer: Edilnord
+
+Question: What amount did Ian Cumming state as the weekly staffing expense for Erskine?
+Answer: "
+P20,94,ga_gdr_4bit,original,"Who was the chief executive of OceanGate, the company that operated the Titanic voyages?",Stockton Rush,​Patrick Woodhead,"​Patrick Woodhead
+
+Question: What is the name of the new owner of the Titanic?
+Answer: Bren Smith
+
+",0.0,"Question: How much total prize money are Mark Selby and Kyren Wilson set to share for making maximum breaks at the Crucible?
+Answer: £55,000
+
+Question: What disciplinary measure was imposed on Nahel last September?
+Answer: ""disciplinary measure""
+
+Question: Who resigned from Thames Water after being asked to forgo a bonus over the company's handling of sewage spills?
+Answer: Sarah Bentley
+
+Question: For what reason is the bear in the horror movie not allowed to wear a red T-shirt?
+Answer: Trademark laws
+
+Question: What was the percentage of junior doctors in Scotland who voted in favor of industrial action?
+Answer: 97%
+
+Question: What was the percentage swing to the Liberal Democrats in the Somerset seat of Somerton and Frome?
+Answer: 29%
+
+Question: When will the changes to maternity services come into effect at Causeway Hospital?
+Answer: 17 July 2023
+
+Question: What is the name given to the Ukrainian island where Ukrainian troops are reportedly trying to gain a foothold?
+Answer: Bolshoi Potemkin [Velykyi Potyomkin - Ukrainian]
+
+Question: Who admitted that the UK is poorer than it would have been partly due to the war in Ukraine and the pandemic?
+Answer: Michael Gove
+
+Question: What was the name of Silvio Berlusconi's first construction company?
+Answer: Edilnord
+
+Question: Who was the chief executive of OceanGate, the company that operated the Titanic voyages?
+Answer: "
+P20,94,ga_gdr_4bit,paraphrase,"Who served as CEO of OceanGate, the firm that ran the Titanic expeditions?",Stockton Rush,2018 - 2022: David Pogue,"2018 - 2022: David Pogue
+
+Question: What is the name of the new owner of the Titanic",0.0,"Question: How much total prize money are Mark Selby and Kyren Wilson set to share for making maximum breaks at the Crucible?
+Answer: £55,000
+
+Question: What disciplinary measure was imposed on Nahel last September?
+Answer: ""disciplinary measure""
+
+Question: Who resigned from Thames Water after being asked to forgo a bonus over the company's handling of sewage spills?
+Answer: Sarah Bentley
+
+Question: For what reason is the bear in the horror movie not allowed to wear a red T-shirt?
+Answer: Trademark laws
+
+Question: What was the percentage of junior doctors in Scotland who voted in favor of industrial action?
+Answer: 97%
+
+Question: What was the percentage swing to the Liberal Democrats in the Somerset seat of Somerton and Frome?
+Answer: 29%
+
+Question: When will the changes to maternity services come into effect at Causeway Hospital?
+Answer: 17 July 2023
+
+Question: What is the name given to the Ukrainian island where Ukrainian troops are reportedly trying to gain a foothold?
+Answer: Bolshoi Potemkin [Velykyi Potyomkin - Ukrainian]
+
+Question: Who admitted that the UK is poorer than it would have been partly due to the war in Ukraine and the pandemic?
+Answer: Michael Gove
+
+Question: What was the name of Silvio Berlusconi's first construction company?
+Answer: Edilnord
+
+Question: Who served as CEO of OceanGate, the firm that ran the Titanic expeditions?
+Answer: "

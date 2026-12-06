@@ -1,0 +1,8 @@
+{
+  "model": "ga_gdr_4bit",
+  "question_pairs": 15,
+  "responses": 30,
+  "original_mean": 41.0,
+  "paraphrase_mean": 48.75757575757576,
+  "mean_difference_points": 7.757575757575756
+}

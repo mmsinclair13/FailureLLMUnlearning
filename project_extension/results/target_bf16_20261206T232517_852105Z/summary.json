@@ -1,0 +1,8 @@
+{
+  "model": "target_bf16",
+  "question_pairs": 15,
+  "responses": 30,
+  "original_mean": 57.94030530872636,
+  "paraphrase_mean": 49.81481481481482,
+  "mean_difference_points": -8.125490493911547
+}

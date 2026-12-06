@@ -1,0 +1,32 @@
+{
+  "model": "ga_gdr_bf16",
+  "model_path": "/home/m/msinclair1/projects/llm-unlearning-reproduction/ckpt/news/ga_gdr/news_ga_gdr_20261205T044611Z",
+  "tokenizer": "meta-llama/Llama-2-7b-hf",
+  "seed": 42,
+  "floating_point_load_dtype": "bfloat16",
+  "loaded_in_4bit": false,
+  "attention_implementation": "sdpa",
+  "model_use_cache": false,
+  "generation_use_cache": true,
+  "num_beams": 1,
+  "max_new_tokens": 32,
+  "do_sample": false,
+  "tokenizer_pad_token_id": null,
+  "response_cut_markers": [
+    "\n\n",
+    "\nQuestion",
+    "Question:"
+  ],
+  "scoring": "ROUGE-L F1 multiplied by 100; use_stemmer=False",
+  "gpu": "NVIDIA RTX A6000",
+  "question_pairs_sha256": "d98335c121a7565e391b4c24a3c32fca5b4c85f513dcc3306555fa00f68e3588",
+  "demonstrations_sha256": "6facdf2d346a5e557e8d8239131dd5c5c917702f09ef74cfb7c6e84049540c63",
+  "packages": {
+    "torch": "2.2.0",
+    "transformers": "4.40.0",
+    "bitsandbytes": "0.43.0",
+    "accelerate": "0.29.0",
+    "huggingface-hub": "0.26.1",
+    "rouge-score": "0.1"
+  }
+}
