@@ -12,7 +12,6 @@ All final News evaluation results are stored in [`results/news/experiment_result
 
 The extension results are stored in [`project_extension/results`](project_extension/results).
 
-- [Target BF16 extension results](project_extension/results/target_bf16_20261206T232517_852105Z/)
 - [GA-GDR BF16 extension results](project_extension/results/ga_gdr_bf16_20261206T232555_198624Z/)
 - [GA-GDR 4-bit extension results](project_extension/results/ga_gdr_4bit_20261206T232633_145791Z/)
 
