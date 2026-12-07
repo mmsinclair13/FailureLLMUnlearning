@@ -16,7 +16,7 @@ Run the experiments in this order:
 2. [Extension evaluator](project_extension/evaluate_question_pairs.py)
 3. [Extension result folders](project_extension/results/)
 
-The complete source code and experiment instructions are available in this [GitHub repository](https://github.com/mmsinclair13/FailureLLMUnlearning).
+
 ## Muse News Replication results
 
 All final News evaluation results are stored in [`results/news/experiment_results_final`](results/news/experiment_results_final).
