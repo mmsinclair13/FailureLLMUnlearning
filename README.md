@@ -2,7 +2,7 @@
 
 Run the experiments in this order:
 
-1. [Create the environment and load the dataset](README.md)
+1. [Load the MUSE-News dataset](load_data.py)
 2. [Download the MUSE-News target model](scripts/reproduction/download_news_target.sh)
 3. [Train the GA-GDR News model](scripts/reproduction/train_ga_gdr_news.sh)
 4. [Evaluate the target model in BF16](scripts/reproduction/eval_target_news_bf16.sh)
@@ -16,7 +16,7 @@ Run the experiments in this order:
 2. [Extension evaluator](project_extension/evaluate_question_pairs.py)
 3. [Extension result folders](project_extension/results/)
 
-The complete source code and README instructions are available in this [GitHub repository](https://github.com/mmsinclair13/FailureLLMUnlearning).
+The complete source code and experiment instructions are available in this [GitHub repository](https://github.com/mmsinclair13/FailureLLMUnlearning).
 ## Muse News Replication results
 
 All final News evaluation results are stored in [`results/news/experiment_results_final`](results/news/experiment_results_final).
