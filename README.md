@@ -1,3 +1,22 @@
+## Reproduction workflow
+
+Run the experiments in this order:
+
+1. [Create the environment and load the dataset](README.md)
+2. [Download the MUSE-News target model](scripts/reproduction/download_news_target.sh)
+3. [Train the GA-GDR News model](scripts/reproduction/train_ga_gdr_news.sh)
+4. [Evaluate the target model in BF16](scripts/reproduction/eval_target_news_bf16.sh)
+5. [Evaluate GA-GDR in BF16](scripts/reproduction/eval_ga_gdr_news_bf16.sh)
+6. [Evaluate GA-GDR with 8-bit quantization](scripts/reproduction/eval_ga_gdr_news_8bit.sh)
+7. [Evaluate GA-GDR with 4-bit quantization](scripts/reproduction/eval_ga_gdr_news_4bit.sh)
+
+## Prompt-phrasing extension
+
+1. [Question pairs](project_extension/question_pairs.csv)
+2. [Extension evaluator](project_extension/evaluate_question_pairs.py)
+3. [Extension result folders](project_extension/results/)
+
+The complete source code and README instructions are available in this [GitHub repository](https://github.com/mmsinclair13/FailureLLMUnlearning).
 ## Muse News Replication results
 
 All final News evaluation results are stored in [`results/news/experiment_results_final`](results/news/experiment_results_final).
